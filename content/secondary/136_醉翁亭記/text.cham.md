@@ -1,6 +1,7 @@
 ---
 id: 136
 title: 醉翁亭記
+title-en: Account of the Old Drunkard's Pavilion
 contributors:
   - ref: A038
     role: author
@@ -24,10 +25,7 @@ genre: prose
 
 {1} pron type:pinyin lang:cmn [chú]
 
-{1} meaning [
-環繞着滁州城的四面都是山。滁︰滁州即今日安徽省滁
-縣。
-]
+{1} meaning [環繞着滁州城的四面都是山。滁︰滁州即今日安徽省滁縣。]
 
 {2} pron type:hom lang:yue [確；kok3]
 
@@ -35,10 +33,7 @@ genre: prose
 
 {2} meaning [樹林和山谷尤其優美。壑︰山谷。]
 
-{3} meaning [
-遠望上去，樹木茂盛，幽深而又秀麗的。蔚然︰草
-木茂盛貌
-]
+{3} meaning [遠望上去，樹木茂盛，幽深而又秀麗的。蔚然︰草木茂盛貌]
 
 {4} pron type:hom lang:yue [椰；je4]
 
@@ -46,10 +41,7 @@ genre: prose
 
 {4} meaning [即瑯琊山。在今滁縣西南十里。邪︰]
 
-{5} meaning [
-有一座亭子四角翹起，像鳥張開翅膀一樣座落在
-泉水之上
-]
+{5} meaning [有一座亭子四角翹起，像鳥張開翅膀一樣座落在泉水之上]
 
 {6} meaning [是山裏的和尚智仙。僊︰音義同「仙」]
 
@@ -61,19 +53,13 @@ genre: prose
 
 {8} meaning [歐陽修謫居滁州時，自號「醉翁」]
 
-{9} meaning [
-像那太陽出來而林間的霧氣散了。若夫︰文言發語
-詞，相當於「要說那……」，「像那……」。霏︰霧氣
-]
+{9} meaning [像那太陽出來而林間的霧氣散了。若夫︰文言發語詞，相當於「要說那……」，「像那……」。霏︰霧氣]
 
 {10} pron type:hom lang:yue [名；ming4]
 
 {10} pron type:pinyin lang:cmn [míng]
 
-{10} meaning [
-煙雲聚攏起來，山谷就變得昏暗了。巖穴︰山谷洞穴。
-暝︰昏暗。
-]
+{10} meaning [煙雲聚攏起來，山谷就變得昏暗了。巖穴︰山谷洞穴。 暝︰昏暗。]
 
 {11} meaning [這或暗或明、交替變化的景象。晦︰暗]
 
@@ -81,20 +67,13 @@ genre: prose
 
 {12} pron type:pinyin lang:cmn [yǔ]
 
-{12} meaning [
-老人彎着腰，小孩由大人牽着抱着。傴僂︰特指脊樑彎曲、
-駝背，這裏指老人。傴︰駝背。；。僂︰脊背彎
-曲。；。提攜︰由大人扶着走路的孩童
-]
+{12} meaning [老人彎着腰，小孩由大人牽着抱着。傴僂︰特指脊樑彎曲、 駝背，這裏指老人。傴︰駝背。；。僂︰脊背彎曲。；。提攜︰由大人扶着走路的孩童]
 
 {13} pron type:hom lang:yue [列；lit6]
 
 {13} pron type:pinyin lang:cmn [liè]
 
-{13} meaning [
-一作「泉洌而酒香」。泉水清澄，美酒香醇。洌︰水清澄
-貌。
-]
+{13} meaning [一作「泉洌而酒香」。泉水清澄，美酒香醇。洌︰水清澄貌。]
 
 {14} pron type:hom lang:yue [速；cuk1]
 
@@ -102,10 +81,7 @@ genre: prose
 
 {14} meaning [野味野菜。蔌︰蔬菜的總稱。]
 
-{15} meaning [
-古代宴飲時的一種投壺遊戲，賓主依次序投箭於壺內，投中的按規
-定的杯數喝酒
-]
+{15} meaning [古代宴飲時的一種投壺遊戲，賓主依次序投箭於壺內，投中的按規定的杯數喝酒]
 
 {16} pron type:hom lang:yue [亦；yik6]
 
@@ -115,20 +91,15 @@ genre: prose
 
 {17} pron type:hom lang:yue [轟；gwang1]
 
+{17} pron type:hom lang:yue [錯；cok3]
+
 {17} pron type:pinyin lang:cmn [gōng]
 
-{17} meaning [
-酒杯和酒籌交互錯雜。觥︰酒杯。；
-。籌︰酒籌，古代宴會上行酒令時飲酒計數用的籤子。錯︰交
-叉着。○粵[cok3]
-]
+{17} meaning [酒杯和酒籌交互錯雜。觥︰酒杯。； 。籌︰酒籌，古代宴會上行酒令時飲酒計數用的籤子。錯︰交叉着。]
 
 {18} meaning [是眾位賓客歡樂的樣子。懽︰同「歡」]
 
-{19} meaning [
-醉醺醺地坐在人群中間，這是太守喝醉了。頹然︰原指
-精神不振貌，這裏形容醉態
-]
+{19} meaning [醉醺醺地坐在人群中間，這是太守喝醉了。頹然︰原指精神不振貌，這裏形容醉態]
 
 {20} pron type:hom lang:yue [縊；ngai3]
 

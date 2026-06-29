@@ -1,9 +1,13 @@
 ---
 id: 17
 title: 卷五
+title-en: Scroll Five
 date:
   dynasty: 宋
 genre: prose
+hierarchy:
+  volume: 5
+  type: content
 ---
 
 欽定四庫全書

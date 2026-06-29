@@ -1,9 +1,8 @@
 ---
-type: secondary
 base: text.cham.md
 contributor: A201
-role: commentator
-nature: commentary
+role: annotator
+nature: zhu
 ---
 
 ## 注釋
@@ -22,5 +21,3 @@ nature: commentary
 {3} commentary [好欲雖微，爭尚為之，興難得之貨雖細，貪盜為之起也。]
 
 {4} commentary [不學而能者，自然也，喻於不學者，過也。故學不學，以復眾人之過。]
-
-{4} commentary []

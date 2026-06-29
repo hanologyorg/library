@@ -1,6 +1,7 @@
 ---
 id: 14
 title: 春江花月夜
+title-en: Spring River in the Flower Moon Night
 contributors:
   - ref: A012
     role: author
@@ -52,22 +53,19 @@ genre: poetry
 
 {3} pron type:hom lang:yue [驗；jim6]
 
-{3} pron type:pinyin lang:cmn [yɑ̀n]
+{3} pron type:pinyin lang:cmn [yàn]
 
-{3} meaning [水面動蕩閃光貌。灩：]
+{3} meaning [水面動蕩閃光貌。灩：水波閃動的樣子]
 
 {4} meaning [曲折。遶：圍繞。芳甸：鮮花盛開的郊野，郊外地叫甸]
 
 {5} pron type:hom lang:yue [線；sin3]
 
-{5} pron type:pinyin lang:cmn [xiɑ̀n]
+{5} pron type:pinyin lang:cmn [xiàn]
 
-{5} meaning [雪珠。霰：]
+{5} meaning [雪珠。霰：小冰粒]
 
-{6} meaning [
-古人以為霜亦如雪，由空中飄落，故有「飛霜」之說，此處指月
-光如霜在空中流動，不覺其飛
-]
+{6} meaning [古人以為霜亦如雪，由空中飄落，故有「飛霜」之說，此處指月光如霜在空中流動，不覺其飛]
 
 {7} meaning [沙灘。看不見：白沙、月色難區別，故云看不見]
 
@@ -75,19 +73,13 @@ genre: poetry
 
 {8} pron type:pinyin lang:cmn [pǔ]
 
-{8} meaning [
-又名雙楓浦，在湖南省瀏陽縣，此處泛指遙遠荒僻水邊，浦：
-水口，江水分岔處。浦：
-]
+{8} meaning [又名雙楓浦，在湖南省瀏陽縣，此處泛指遙遠荒僻水邊，浦： 水口，江水分岔處。浦：]
 
 {9} meaning [乘小舟在外漂泊的人]
 
 {10} meaning [明月照臨的樓頭，上有思念遠人的少婦]
 
-{11} meaning [
-通「搗衣」，古人洗衣以棍棒捶打墊石的衣物。砧：墊石。拂還
-來：月光拂去了又再回來
-]
+{11} meaning [通「搗衣」，古人洗衣以棍棒捶打墊石的衣物。砧：墊石。拂還來：月光拂去了又再回來]
 
 {12} meaning [大雁。長飛光不度：鴻雁長飛也不能度越那片月光照射的空間]
 
@@ -101,9 +93,6 @@ genre: poetry
 
 {16} pron type:pinyin lang:cmn [jié]
 
-{16} meaning [
-山名，在河北省昌黎縣西北。碣：；。瀟
-湘：即瀟水、湘水，在湖南省
-]
+{16} meaning [山名，在河北省昌黎縣西北。碣：；。瀟湘：即瀟水、湘水，在湖南省]
 
 {17} meaning [牽動人的情懷]

@@ -1,6 +1,7 @@
 ---
 id: 43
 title: 第四十三章（徧用）
+title-en: Chapter 43: Universal Use
 contributors:
   - ref: Laozi
     role: author

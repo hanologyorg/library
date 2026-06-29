@@ -1,6 +1,7 @@
 ---
 id: 75
 title: 第七十五章（貴生）
+title-en: Chapter 75: Valuing Life
 contributors:
   - ref: Laozi
     role: author
@@ -22,4 +23,3 @@ boshuTitle: 貴生
 {3}民之輕死 以亓求生之厚也 是以輕死{/3}
 
 {4}夫唯无以生為者 是賢貴生{/4}
-

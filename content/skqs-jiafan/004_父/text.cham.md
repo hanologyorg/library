@@ -1,9 +1,14 @@
 ---
 id: 4
 title: 父
+title-en: Fathers
 date:
   dynasty: 宋
 genre: prose
+hierarchy:
+  volume: 2
+  chapter: 父
+  chapterNumber: 1
 ---
 
 {1}陳亢問於伯魚曰子亦有異聞乎對曰未也嘗獨立鯉趨而過庭曰學詩乎對曰未也不學詩無以言鯉退而學詩他日又獨立鯉趨而過庭曰學禮乎對曰未也不學禮無以立鯉退而學禮聞斯二者陳亢退而喜曰問一得三聞詩聞禮又聞君子之逺其子也{/1}

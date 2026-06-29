@@ -1,6 +1,7 @@
 ---
 id: 18
 title: 歸園田居（其三）
+title-en: Returning to Dwell in the Countryside, No. 3
 contributors:
   - ref: A006
     role: author

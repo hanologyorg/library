@@ -1,6 +1,7 @@
 ---
 id: 45
 title: 第四十五章（洪德）
+title-en: Chapter 45: Great Virtue
 contributors:
   - ref: Laozi
     role: author
@@ -31,4 +32,3 @@ source:
 {9}靜勝熱，{/9}
 
 {10}清靜能為天下正。{/10}
-

@@ -1,6 +1,7 @@
 ---
 id: 113
 title: 大學（節錄）
+title-en: The Great Learning (Excerpt)
 contributors:
   - ref: A153
     role: author

@@ -1,6 +1,7 @@
 ---
 id: 45
 title: 第四十五章（請靚）
+title-en: Chapter 45: Clarity and Stillness
 contributors:
   - ref: Laozi
     role: author
@@ -28,4 +29,3 @@ boshuTitle: 請靚
 {2}躁勝寒。靜勝炅。
 
 清靜可以為天下正。{/2}
-

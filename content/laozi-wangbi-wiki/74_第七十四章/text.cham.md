@@ -1,6 +1,7 @@
 ---
 id: 74
 title: 第七十四章
+title-en: Chapter 74
 contributors:
   - ref: Laozi
     role: author
@@ -16,4 +17,3 @@ source:
 
 {2}常有司殺者殺，夫代司殺者殺，是謂代大匠斲。
 夫代大匠斲者，希有不傷其手矣。{/2}
-

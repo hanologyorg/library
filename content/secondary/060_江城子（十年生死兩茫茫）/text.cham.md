@@ -1,6 +1,7 @@
 ---
 id: 60
 title: 江城子（十年生死兩茫茫）
+title-en: Jiang Cheng Zi (Ten Years, Living and Dead, Both Boundless)
 contributors:
   - ref: A041
     role: author

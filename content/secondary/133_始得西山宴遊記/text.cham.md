@@ -1,6 +1,7 @@
 ---
 id: 133
 title: 始得西山宴遊記
+title-en: Account of First Discovering the West Mountain
 contributors:
   - ref: A030
     role: author

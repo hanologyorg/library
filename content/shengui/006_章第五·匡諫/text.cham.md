@@ -1,15 +1,19 @@
 ---
 id: 6
 title: 章第五·匡諫
+title-en: Chapter 5: Rectifying Admonition
 contributors:
-  - ref: C004
-    role: author
+- ref: C004
+  role: author
 date:
   dynasty: 唐
 genre: prose
 source:
   textRef: shengui
   relation: section
+hierarchy:
+  chapter: 匡諫
+  chapterNumber: 5
 ---
 夫匡諫者，臣之至忠也。君有過失，臣不諫爭，是謂阿諛。阿諛之臣，國之賊也。
 
@@ -25,12 +29,12 @@ source:
 
 ## 注釋
 
-{1} person [魏徵][魏徵（580—643），字玄成，唐太宗諫臣。封鄭國公，以直諫聞名。]
+{1} person ref:A209 [魏徵][魏徵（580—643），字玄成，唐太宗諫臣。封鄭國公，以直諫聞名。]
 
-{2} person [太宗][唐太宗李世民（598—649），以虛心納諫著稱。]
+{2} person ref:C003 [太宗][唐太宗李世民（598—649），以虛心納諫著稱。]
 
-{3} person [太宗][唐太宗李世民。]
+{3} person ref:C003 [太宗][唐太宗李世民。]
 
-{4} person [蕭瑀][蕭瑀（574—648），字時文，唐初宰相。]
+{4} person ref:A223 [蕭瑀][蕭瑀（574—648），字時文，唐初宰相。]
 
-{5} person [太宗][唐太宗李世民。弓矢之喻見《貞觀政要》。]
+{5} person ref:C003 [太宗][唐太宗李世民。弓矢之喻見《貞觀政要》。]

@@ -1,18 +1,18 @@
 ---
 base: text.cham.md
-contributor: 四庫全書館臣
-role: commentator
-nature: commentary
+contributor: C010
+role: annotator
+nature: shu
 ---
 
 
 
 ## 注釋
 
-{1} meaning [音宜]
+{1} zhiyin [宜]
 
-{2} meaning [音岐]
+{2} zhiyin [岐]
 
-{3} meaning [音饒]
+{3} zhiyin [饒]
 
-{4} meaning [音瘡]
+{4} zhiyin [瘡]

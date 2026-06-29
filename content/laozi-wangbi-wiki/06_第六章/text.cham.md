@@ -1,6 +1,7 @@
 ---
 id: 6
 title: 第六章
+title-en: Chapter 6
 contributors:
   - ref: Laozi
     role: author
@@ -13,4 +14,3 @@ source:
   relation: section
 ---
 {1}神不死，是謂玄牝。玄牝之門，是謂天地根。緜緜若存，用之不勤。{/1}
-

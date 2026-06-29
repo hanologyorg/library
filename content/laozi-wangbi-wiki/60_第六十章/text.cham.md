@@ -1,6 +1,7 @@
 ---
 id: 60
 title: 第六十章
+title-en: Chapter 60
 contributors:
   - ref: Laozi
     role: author
@@ -21,4 +22,3 @@ source:
 {4}非其神不傷人，聖人亦不傷人。{/4}
 
 {5}夫兩不相傷，故德交歸焉。{/5}
-

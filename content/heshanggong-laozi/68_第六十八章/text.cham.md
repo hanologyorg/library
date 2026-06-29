@@ -1,6 +1,7 @@
 ---
 id: 68
 title: 第六十八章（配天）
+title-en: Chapter 68: Matching Heaven
 contributors:
   - ref: Laozi
     role: author

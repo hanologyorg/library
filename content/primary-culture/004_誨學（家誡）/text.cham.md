@@ -1,6 +1,7 @@
 ---
 id: 4
 title: 誨學（家誡）
+title-en: On Learning (Family Admonition)
 contributors:
   - ref: A167
     role: author

@@ -1,6 +1,7 @@
 ---
 id: 35
 title: 第三十五章（仁德）
+title-en: Chapter 35: Benevolent Virtue
 contributors:
   - ref: Laozi
     role: author

@@ -1,6 +1,7 @@
 ---
 id: 47
 title: 第四十七章
+title-en: Chapter 47
 contributors:
   - ref: Laozi
     role: author
@@ -19,4 +20,3 @@ source:
 {3}是以聖人不行而知，不見而名，{/3}
 
 {4}不為而成。{/4}
-

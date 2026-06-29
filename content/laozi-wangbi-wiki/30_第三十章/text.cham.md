@@ -1,6 +1,7 @@
 ---
 id: 30
 title: 第三十章
+title-en: Chapter 30
 contributors:
   - ref: Laozi
     role: author
@@ -25,4 +26,3 @@ source:
 {6}果而不得已，果而勿強。{/6}
 
 {7}物壯則老，是謂不道，不道早已。{/7}
-

@@ -1,9 +1,8 @@
 ---
-type: secondary
 base: text.cham.md
 contributor: A201
-role: commentator
-nature: commentary
+role: annotator
+nature: zhu
 ---
 
 ## 注釋
@@ -22,5 +21,3 @@ nature: commentary
 @verse:1:11:15 commentary [生不可益，益之則夭也。]
 
 @verse:1:17:22 commentary [心宜無有，使氣則強。]
-
-{3} commentary []

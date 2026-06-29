@@ -1,6 +1,7 @@
 ---
 id: 13
 title: 送杜少府之任蜀州
+title-en: Farewell to Vice Magistrate Du on His Departure for Shuzhou
 contributors:
   - ref: A010
     role: author

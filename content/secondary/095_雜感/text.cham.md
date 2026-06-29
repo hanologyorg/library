@@ -1,6 +1,7 @@
 ---
 id: 95
 title: 雜感
+title-en: Miscellaneous Reflections
 contributors:
   - ref: A140
     role: author
@@ -32,4 +33,4 @@ genre: poetry
 
 {6} pron type:pinyin lang:cmn [chèn]
 
-{6} meaning [讖語，預測災異吉凶之言。此謂詩讖。讖：]
+{6} meaning [讖語，預測災異吉凶之言。此謂詩讖。讖：預言]

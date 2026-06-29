@@ -1,9 +1,8 @@
 ---
-type: secondary
 base: text.cham.md
 contributor: A201
-role: commentator
-nature: commentary
+role: annotator
+nature: zhu
 ---
 
 ## 注釋
@@ -14,5 +13,3 @@ nature: commentary
 {1} commentary [不與爭也。]
 
 {1} commentary [用人而不為之下，則力不為用也。]
-
-{2} commentary []

@@ -1,6 +1,7 @@
 ---
 id: 29
 title: 第二十九章（自然）
+title-en: Chapter 29: Naturalness
 contributors:
   - ref: Laozi
     role: author
@@ -28,4 +29,3 @@ boshuTitle: 自然
 {4}物或行或隨，或炅或吹，或強或䂳，或培或橢。{/4}
 
 {5}是以聖人：去甚，去大，去楮。{/5}
-

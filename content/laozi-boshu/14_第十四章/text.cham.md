@@ -1,6 +1,7 @@
 ---
 id: 14
 title: 第十四章（道紀）
+title-en: Chapter 14: The Thread of the Way
 contributors:
   - ref: Laozi
     role: author
@@ -42,4 +43,3 @@ boshuTitle: 道紀
 {4}執今之道，以御今之有。
 
 以知古始，是謂道紀。{/4}
-

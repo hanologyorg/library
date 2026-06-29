@@ -1,6 +1,7 @@
 ---
 id: 42
 title: 示兒
+title-en: To My Sons
 contributors:
   - ref: A117
     role: author

@@ -1,6 +1,7 @@
 ---
 id: 76
 title: 第七十六章（戒強）
+title-en: Chapter 76: Warning Against Strength
 contributors:
   - ref: Laozi
     role: author
@@ -27,4 +28,3 @@ source:
 {7}木強則共。{/7}
 
 {8}強大處下，柔弱處上。{/8}
-

@@ -1,6 +1,7 @@
 ---
 id: 49
 title: 第四十九章（德善）
+title-en: Chapter 49: Virtuous Goodness
 contributors:
   - ref: Laozi
     role: author
@@ -36,4 +37,3 @@ boshuTitle: 德善
 為天下渾心，百姓皆屬耳目焉。
 
 聖人皆孩之。{/4}
-

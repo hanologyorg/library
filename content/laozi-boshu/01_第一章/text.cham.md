@@ -1,6 +1,7 @@
 ---
 id: 1
 title: 第一章（觀道）
+title-en: Chapter 1: Observing the Way
 contributors:
   - ref: Laozi
     role: author

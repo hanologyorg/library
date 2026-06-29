@@ -1,6 +1,7 @@
 ---
 id: 27
 title: 楊震暮夜卻金
+title-en: Yang Zhen Declines Gold at Night
 contributors:
   - ref: A102
     role: author

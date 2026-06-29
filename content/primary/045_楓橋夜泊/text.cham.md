@@ -1,6 +1,7 @@
 ---
 id: 45
 title: 楓橋夜泊
+title-en: Night Mooring by Maple Bridge
 contributors:
   - ref: A021
     role: author
@@ -12,7 +13,7 @@ genre: poetry
 
 {1}月落{/1}烏啼霜滿天，
 
-{2}江楓{3}{/2}漁火{4}{/3}對愁眠{/4}。
+{2}江楓{/2}{3}漁火{/3}{4}對愁眠{/4}。
 
 姑蘇城外寒山寺，
 

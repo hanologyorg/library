@@ -1,6 +1,7 @@
 ---
 id: 69
 title: 第六十九章（用兵）
+title-en: Chapter 69: Using Weapons
 contributors:
   - ref: Laozi
     role: author
@@ -38,4 +39,3 @@ boshuTitle: 用兵
 {4}故稱兵相若，
 
 則哀者勝矣。{/4}
-

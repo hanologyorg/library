@@ -1,12 +1,15 @@
 ---
 id: 5
 title: 孟子題辭解
+title-en: Explanation of the Title Inscription of Mencius
 contributors:
-  - ref: 趙岐
-    role: annotator
+- ref: A201
+  role: annotator
 date:
   dynasty: 東漢
 genre: prose
+hierarchy:
+  type: supplementary
 ---
 
 孟子題辭解考證

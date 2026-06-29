@@ -1,6 +1,7 @@
 ---
 id: 53
 title: 蘇幕遮（碧雲天）
+title-en: Su Mu Zhe (Azure Clouds Fill the Sky)
 contributors:
   - ref: A119
     role: author

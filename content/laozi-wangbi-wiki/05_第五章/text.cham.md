@@ -1,6 +1,7 @@
 ---
 id: 5
 title: 第五章
+title-en: Chapter 5
 contributors:
   - ref: Laozi
     role: author
@@ -19,4 +20,3 @@ source:
 {3}天地之間，其猶橐籥乎？虛而不屈，動而愈出。{/3}
 
 {4}多言數窮，不如守中。{/4}
-

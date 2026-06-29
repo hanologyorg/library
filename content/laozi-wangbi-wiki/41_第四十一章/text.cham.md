@@ -1,6 +1,7 @@
 ---
 id: 41
 title: 第四十一章
+title-en: Chapter 41
 contributors:
   - ref: Laozi
     role: author
@@ -41,4 +42,3 @@ source:
 {14}大象無形，{/14}
 
 {15}道隱無名。夫唯道，善貸且成。{/15}
-

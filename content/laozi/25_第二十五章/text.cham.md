@@ -1,6 +1,7 @@
 ---
 id: 25
 title: 第二十五章
+title-en: Chapter 25
 contributors:
   - ref: Laozi
     role: author
@@ -21,3 +22,6 @@ source:
 {4}故道大，天大，地大，王亦大。域中有四大，而王居其一焉。{/4}
 
 {5}人法地，地法天，天法道，道法自然。{/5}
+
+## 注釋
+

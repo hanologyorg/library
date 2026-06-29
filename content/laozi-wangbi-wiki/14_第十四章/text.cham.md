@@ -1,6 +1,7 @@
 ---
 id: 14
 title: 第十四章
+title-en: Chapter 14
 contributors:
   - ref: Laozi
     role: author
@@ -21,4 +22,3 @@ source:
 {4}迎之不見其首，隨之不見其後。執古之道，以御今之有。{/4}
 
 {5}能知古始，是謂道紀。{/5}
-

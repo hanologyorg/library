@@ -1,0 +1,28 @@
+# Scholar Map for skqs-shanhaijing
+#
+# This map is specific to this book's edition of 山海經廣注.
+# Each key is a scholar prefix found in commentary values.
+# The migration tool uses this map to split commentary.cham.md
+# into per-scholar files.
+#
+# Scholars in this edition:
+#   郭璞 (Guo Pu, 276–324, Eastern Jin) — the original 山海經 annotator
+#   吳任臣 (Wu Renchen, Qing) — author of 山海經廣注
+
+郭曰:
+  file: guopu
+  contributor: C020
+  role: annotator
+  nature: zhu
+  label: 郭璞注
+  shortLabel: 郭
+  stripPrefix: true
+
+任臣案:
+  file: wurenchen
+  contributor: C030
+  role: annotator
+  nature: jian
+  label: 吳任臣廣注
+  shortLabel: 吳
+  stripPrefix: true

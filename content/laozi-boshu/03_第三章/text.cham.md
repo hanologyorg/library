@@ -1,6 +1,7 @@
 ---
 id: 3
 title: 第三章（安民）
+title-en: Chapter 3: Pacifying the People
 contributors:
   - ref: Laozi
     role: author
@@ -28,4 +29,3 @@ boshuTitle: 安民
 {3}恆使民无知无欲也，使夫知不敢。
 
 弗為而已，則无不治矣。{/3}
-

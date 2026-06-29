@@ -1,6 +1,7 @@
 ---
 id: 46
 title: 第四十六章（知足）
+title-en: Chapter 46: Knowing Contentment
 contributors:
   - ref: Laozi
     role: author
@@ -26,4 +27,3 @@ boshuTitle: 知足
 咎莫憯於欲得。{/2}
 
 {3}故知足之足，恆足矣。{/3}
-

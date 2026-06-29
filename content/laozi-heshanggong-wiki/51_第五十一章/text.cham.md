@@ -1,6 +1,7 @@
 ---
 id: 51
 title: 第五十一章（養德）
+title-en: Chapter 51: Nourishing Virtue
 contributors:
   - ref: Laozi
     role: author
@@ -33,4 +34,3 @@ source:
 {10}長而不宰，{/10}
 
 {11}是謂玄德。{/11}
-

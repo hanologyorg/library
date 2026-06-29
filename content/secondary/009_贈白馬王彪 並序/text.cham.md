@@ -1,6 +1,7 @@
 ---
 id: 9
 title: 贈白馬王彪 並序
+title-en: To Biao, Prince of Baima, with Preface
 contributors:
   - ref: A005
     role: author
@@ -30,17 +31,9 @@ genre: poetry
 
 {1} meaning [指洛陽。曹丕稱帝以後定都洛陽]
 
-{2} meaning [
-魏國制度，諸侯藩王每年在立春、立夏、立秋、立冬四個節氣
-前十八天，來京師行迎氣之禮，並舉行朝會。黃初四年六月二十四日立
-秋，所以三人五月動身
-]
+{2} meaning [魏國制度，諸侯藩王每年在立春、立夏、立秋、立冬四個節氣前十八天，來京師行迎氣之禮，並舉行朝會。黃初四年六月二十四日立秋，所以三人五月動身]
 
-{3} meaning [
-據《世說新語．尤悔》篇說，任城王曹彰之死是由於曹丕忌
-恨他的驍勇，給他吃了毒棗。這段記載僅供參考。薨：古代稱諸侯或有
-爵位的大官死去為「薨」
-]
+{3} meaning [據《世說新語．尤悔》篇說，任城王曹彰之死是由於曹丕忌恨他的驍勇，給他吃了毒棗。這段記載僅供參考。薨：古代稱諸侯或有爵位的大官死去為「薨」]
 
 {4} meaning [藩王回自己的封地]
 
@@ -52,14 +45,11 @@ genre: poetry
 
 {8} meaning [剖白自己的內心]
 
+{9} pron type:hom lang:yue [揭；kit3]
 {9} pron type:hom lang:yue [咽；jit3]
-
 {9} pron type:pinyin lang:cmn [yè]
 
-{9} meaning [
-朝見。承明廬：長安漢代宮殿名，借指皇帝接見的宮殿。
-謁：；亦讀作[揭]，[kit3]
-]
+{9} meaning [朝見。承明廬：長安漢代宮殿名，借指皇帝接見的宮殿。]
 
 {10} meaning [往。舊疆：自己的封地]
 
@@ -67,10 +57,7 @@ genre: poetry
 
 {12} meaning [山名。在洛陽東北二十里]
 
-{13} meaning [
-水名，源出河南熊耳山，至偃師縣入洛水。洛：洛水。源出陜西冢
-嶺山，至河南鞏縣入黃河
-]
+{13} meaning [水名，源出河南熊耳山，至偃師縣入洛水。洛：洛水。源出陜西冢嶺山，至河南鞏縣入黃河]
 
 {14} meaning [渡河。梁：橋]
 
@@ -82,19 +69,13 @@ genre: poetry
 
 {18} meaning [伸長脖子，極目遠望]
 
-{19} meaning [
-舊名「通谷」，在洛陽東南五十里。一說為山谷名，一說為關
-名。寥廓：空闊
-]
+{19} meaning [舊名「通谷」，在洛陽東南五十里。一說為山谷名，一說為關名。寥廓：空闊]
 
-{20} meaning [
-連續不斷的大雨。泥我途：使我走的道路泥濘不堪。史載黃初四
-年六月大雨，伊、洛泛濫
-]
+{20} meaning [連續不斷的大雨。泥我途：使我走的道路泥濘不堪。史載黃初四年六月大雨，伊、洛泛濫]
 
 {21} pron type:hom lang:yue [老；lou5]
 
-{21} pron type:pinyin lang:cmn [lɑ̌o]
+{21} pron type:pinyin lang:cmn [lǎo]
 
 {21} meaning [流水淤積。潦：；。浩縱橫：浩漫橫溢]
 
@@ -106,10 +87,7 @@ genre: poetry
 
 {24} meaning [長長的斜坡。造：到達，]
 
-{25} meaning [
-馬病變色。《 詩經．周南．卷耳》：「陟彼高岡，我馬玄
-黃。」
-]
+{25} meaning [馬病變色。《 詩經．周南．卷耳》：「陟彼高岡，我馬玄黃。」]
 
 {26} meaning [心情鬱結]
 
@@ -121,20 +99,13 @@ genre: poetry
 
 {29} pron type:pinyin lang:cmn [gēng]
 
-{29} meaning [
-中途變更。更：；。不克：不能。俱：在
-一起
-]
+{29} meaning [中途變更。更：；。不克：不能。俱：在一起]
 
 {30} pron type:hom lang:yue [雌；ci1]
 
 {30} pron type:pinyin lang:cmn [chī]
 
-{30} meaning [
-鳥類的一種，頭大，嘴短而彎曲。吃鼠、兔、昆蟲等，古人認為
-是不祥之鳥。衡：車轅上的橫木。軛：衡兩旁下面用以扼住馬頸的曲
-木。這句比喻小人在皇帝身邊搬弄口舌。鴟：
-]
+{30} meaning [鳥類的一種，頭大，嘴短而彎曲。吃鼠、兔、昆蟲等，古人認為是不祥之鳥。衡：車轅上的橫木。軛：衡兩旁下面用以扼住馬頸的曲木。這句比喻小人在皇帝身邊搬弄口舌。鴟：]
 
 {31} meaning [用豺狼當道比喻壞人掌權]
 
@@ -152,7 +123,7 @@ genre: poetry
 
 {38} pron type:hom lang:yue [摵；saak3]
 
-{38} meaning [尋找同伴。索：]
+{38} meaning [尋找同伴。索：尋求]
 
 {39} meaning [沒有閑暇]
 
@@ -170,10 +141,7 @@ genre: poetry
 
 {46} meaning [曬乾]
 
-{47} meaning [
-桑、榆為二星名，都在西方。日暮時分，太陽運行位置在
-桑榆二星之間，古人據此觀察時辰。日在桑榆，比喻人到老年
-]
+{47} meaning [桑、榆為二星名，都在西方。日暮時分，太陽運行位置在桑榆二星之間，古人據此觀察時辰。日在桑榆，比喻人到老年]
 
 {48} meaning [指日光。響：指聲音。這句比喻時光快得連光和聲都追不上]
 
@@ -181,16 +149,14 @@ genre: poetry
 
 {50} pron type:hom lang:yue [胐責；deot1zaak3]
 
+{50} pron type:hom lang:yue [綴責；zyut3zaak3]
 {50} pron type:pinyin lang:cmn [duōjiè]
 
-{50} meaning [
-悲嘆聲。咄唶：；亦讀作[綴責]，
-[zyut3zaak3]；；亦讀作[duōjiē]
-]
+{50} meaning [悲嘆聲。]
 
 {51} pron type:hom lang:yue [備；bei6]
 
-{51} meaning [貼近的鄰居。比：]
+{51} meaning [貼近的鄰居。比：靠近]
 
 {52} meaning [兄弟恩情如果沒有減弱]
 
@@ -200,16 +166,13 @@ genre: poetry
 
 {54} pron type:pinyin lang:cmn [qīn]
 
-{54} meaning [
-共同起居。《漢書．姜肱傳》說姜肱兄弟三人友愛，常同被而
-眠。衾：；。幬：
-]
+{54} meaning [共同起居。《漢書．姜肱傳》說姜肱兄弟三人友愛，常同被而眠。衾：；。幬：]
 
+{55} pron type:hom lang:yue [疹；can2]
 {55} pron type:hom lang:yue [趁；can3]
-
 {55} pron type:pinyin lang:cmn [chèn]
 
-{55} meaning [熱病。疢：，亦讀作[疹]，[can2]]
+{55} meaning [熱病。]
 
 {56} meaning [豈不是小兒女之愛嗎？]
 

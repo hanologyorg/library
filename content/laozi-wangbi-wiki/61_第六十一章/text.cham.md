@@ -1,6 +1,7 @@
 ---
 id: 61
 title: 第六十一章
+title-en: Chapter 61
 contributors:
   - ref: Laozi
     role: author
@@ -29,4 +30,3 @@ source:
 {8}故或下以取，或下而取。{/8}
 
 {9}大國不過欲兼畜人，小國不過欲入事人。夫兩者各得其所欲，大者宜為下。{/9}
-

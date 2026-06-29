@@ -1,6 +1,7 @@
 ---
 id: 2
 title: 魚我所欲也
+title-en: Fish Is What I Want (Mencius 6A:10)
 contributors:
   - ref: A182
     role: author

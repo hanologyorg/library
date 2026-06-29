@@ -1,6 +1,7 @@
 ---
 id: 32
 title: 第三十二章（知止）
+title-en: Chapter 32: Knowing When to Stop
 contributors:
   - ref: Laozi
     role: author
@@ -34,4 +35,3 @@ boshuTitle: 知止
 {5}俾道之在天下也。
 
 猶小浴之與江海也。{/5}
-

@@ -1,0 +1,44 @@
+---
+id: skqs-fayan
+title: 揚子法言
+title-en: Yangzi Fayan (Siku Quanshu Edition)
+subtitle: 四庫全書本
+genre: prose
+date:
+  dynasty: 漢
+layers:
+  - id: yanshigu
+    label: 顏師古注
+    shortLabel: 顏
+    contributor: C040
+    role: annotator
+    nature: gu
+    displayOrder: 1
+  - id: songxian
+    label: 宋咸注
+    shortLabel: 咸
+    contributor: C041
+    role: annotator
+    nature: zhu
+    displayOrder: 2
+  - id: wumi
+    label: 吳祕注
+    shortLabel: 祕
+    contributor: C042
+    role: annotator
+    nature: zhu
+    displayOrder: 3
+  - id: simaguang
+    label: 司馬光注
+    shortLabel: 光
+    contributor: A258
+    role: annotator
+    nature: zhu
+    displayOrder: 4
+  - id: liuzongyuan
+    label: 柳宗元注
+    shortLabel: 柳
+    contributor: C043
+    role: annotator
+    nature: zhu
+    displayOrder: 5

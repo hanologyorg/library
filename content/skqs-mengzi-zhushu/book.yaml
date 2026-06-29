@@ -1,9 +1,39 @@
 id: skqs-mengzi-zhushu
 title: 孟子注疏
+title-en: Mencius with Commentary and Sub-commentary (Siku Quanshu Edition)
 subtitle: 四庫全書本
 genre: prose
 contributors:
-  - ref: 趙岐
-    role: annotator
+  - ref: A182
+    role: author
 date:
-  dynasty: 東漢
+  dynasty: 戰國
+layers:
+  - id: zhaoqi
+    label: 趙岐注
+    shortLabel: 注
+    contributor: A201
+    role: annotator
+    nature: zhu
+    displayOrder: 1
+  - id: zhengyi
+    label: 正義
+    shortLabel: 疏
+    contributor: C010
+    role: annotator
+    nature: shu
+    displayOrder: 2
+  - id: yinyi
+    label: 音義
+    shortLabel: 音
+    contributor: C010
+    role: annotator
+    nature: yinyi
+    displayOrder: 3
+  - id: kaozheng
+    label: 考證
+    shortLabel: 考
+    contributor: C010
+    role: annotator
+    nature: kaozheng
+    displayOrder: 4

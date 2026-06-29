@@ -1,6 +1,7 @@
 ---
 id: 34
 title: 第三十四章（成大）
+title-en: Chapter 34: Becoming Great
 contributors:
   - ref: Laozi
     role: author
@@ -31,4 +32,3 @@ boshuTitle: 成大
 {4}是以聖人之能成大也，
 
 以亓不為大也，故能成大。{/4}
-

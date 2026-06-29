@@ -1,6 +1,7 @@
 ---
 id: 81
 title: 第八十一章（不積）
+title-en: Chapter 81: Not Accumulating
 contributors:
   - ref: Laozi
     role: author
@@ -38,4 +39,3 @@ boshuTitle: 不積
 天之道，利而不害。
 
 人之道，為而弗爭。{/3}
-

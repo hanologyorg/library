@@ -1,6 +1,7 @@
 ---
 id: 29
 title: 登高
+title-en: Climbing High
 contributors:
   - ref: A020
     role: author
@@ -22,6 +23,6 @@ genre: poetry
 
 {1} pron type:pinyin lang:cmn [zhǔ]
 
-{1} meaning [江上小洲。迴：迴旋。渚：]
+{1} meaning [江上小洲。迴：迴旋。渚：水中的小洲]
 
 {2} meaning [落葉]

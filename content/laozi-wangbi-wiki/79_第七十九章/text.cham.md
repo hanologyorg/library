@@ -1,6 +1,7 @@
 ---
 id: 79
 title: 第七十九章
+title-en: Chapter 79
 contributors:
   - ref: Laozi
     role: author
@@ -21,4 +22,3 @@ source:
 {4}無德司徹。{/4}
 
 {5}天道無親，常與善人。{/5}
-

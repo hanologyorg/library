@@ -1,6 +1,7 @@
 ---
 id: 12
 title: 山居秋暝
+title-en: Autumn Evening in the Mountains
 contributors:
   - ref: A192
     role: author

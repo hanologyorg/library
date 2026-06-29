@@ -69,7 +69,7 @@ nature: commentary
 
 {30} meaning [醜衆也夷同儕也]
 
-{31} meaning [案驗以比之猶今貌閲也]
+{31} commentary [案驗以比之猶今貌閲也]
 
 {32} meaning [憂不為容也]
 

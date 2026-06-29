@@ -1,6 +1,7 @@
 ---
 id: 19
 title: 第十九章（還淳）
+title-en: Chapter 19: Returning to Simplicity
 contributors:
   - ref: Laozi
     role: author

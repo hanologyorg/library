@@ -1,6 +1,7 @@
 ---
 id: 51
 title: 雨霖鈴（寒蟬淒切）
+title-en: Yu Lin Ling (Mournful Chirping of Autumn Cicadas)
 contributors:
   - ref: A118
     role: author
@@ -22,10 +23,7 @@ genre: poetry
 
 {1} meaning [入秋以後，天氣漸涼，蟬的鳴叫聲漸漸低微，因此稱為寒蟬]
 
-{2} meaning [
-古時候路邊供行人歇腳休息的地方。相傳十里一長亭，五里一短
-亭。後來逐漸演變成送別之地
-]
+{2} meaning [古時候路邊供行人歇腳休息的地方。相傳十里一長亭，五里一短亭。後來逐漸演變成送別之地]
 
 {3} meaning [京都的城門]
 
@@ -37,21 +35,21 @@ genre: poetry
 
 {7} pron type:hom lang:yue [刊；hon1]
 
-{7} pron type:pinyin lang:cmn [kɑ̄n]
+{7} pron type:pinyin lang:cmn [kān]
 
 {8} pron type:hom lang:yue [謁；jit3]
 
 {8} pron type:pinyin lang:cmn [yē]
 
-{8} meaning [由於悲痛而氣結，說不出話來。噎：]
+{8} meaning [由於悲痛而氣結，說不出話來。噎：食物堵住喉嚨]
 
 {9} meaning [表示行程非常遙遠]
 
 {10} pron type:hom lang:yue [噯；oi2]
 
-{10} pron type:pinyin lang:cmn [ɑ̌i]
+{10} pron type:pinyin lang:cmn [ǎi]
 
-{10} meaning [傍晚的雲氣。靄：]
+{10} meaning [傍晚的雲氣。靄：雲霧]
 
 {11} meaning [楚國在長江中下游，這裏泛指南方]
 

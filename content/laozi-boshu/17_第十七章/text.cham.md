@@ -1,6 +1,7 @@
 ---
 id: 17
 title: 第十七章（知有）
+title-en: Chapter 17: Knowing Existence
 contributors:
   - ref: Laozi
     role: author
@@ -28,4 +29,3 @@ boshuTitle: 知有
 猶呵，亓貴言也。{/2}
 
 {3}成功遂事，而百姓謂我自然。{/3}
-

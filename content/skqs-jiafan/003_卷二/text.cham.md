@@ -1,9 +1,13 @@
 ---
 id: 3
 title: 卷二
+title-en: Scroll Two
 date:
   dynasty: 宋
 genre: prose
+hierarchy:
+  volume: 2
+  type: volume-marker
 ---
 
 欽定四庫全書

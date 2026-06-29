@@ -1,0 +1,16 @@
+---
+id: skqs-heguanzi
+title: 鶡冠子
+title-en: Heguanzi (Siku Quanshu Edition)
+subtitle: 四庫全書本
+genre: prose
+date:
+  dynasty: 周
+layers:
+  - id: commentary
+    label: 四庫全書注釋
+    shortLabel: 注
+    contributor: C010
+    role: annotator
+    nature: shu
+    displayOrder: 1

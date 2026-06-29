@@ -1,6 +1,7 @@
 ---
 id: 121
 title: 陳情表
+title-en: Memorial Expressing My Feelings
 contributors:
   - ref: A175
     role: author

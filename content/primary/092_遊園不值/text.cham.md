@@ -1,6 +1,7 @@
 ---
 id: 92
 title: 遊園不值
+title-en: Visiting a Garden Without Success
 contributors:
   - ref: A048
     role: author
@@ -10,11 +11,9 @@ date:
 genre: poetry
 ---
 
-應{1}憐{2}{/1}屐齒{/2}印{3}蒼苔{/3}，{4}小扣{5}{/4}柴扉{/5}久不開。
+應{1}憐{/1}{2}屐齒{/2}印{3}蒼苔{/3}，{4}小扣{/4}{5}柴扉{/5}久不開。
 
 春色滿園關不住，一枝紅杏出牆來。
-
-
 
 ## 注釋
 
@@ -26,10 +25,7 @@ genre: poetry
 
 {2} pron type:pinyin lang:cmn [jī]
 
-{2} meaning [
-木鞋鞋底的一釘齒，便於泥地行走。
-屐：。
-]
+{2} meaning [木鞋鞋底的一釘齒，便於泥地行走。屐：木鞋。]
 
 {3} meaning [青苔。]
 
@@ -39,7 +35,4 @@ genre: poetry
 
 {5} pron type:pinyin lang:cmn [fēi]
 
-{5} meaning [
-柴門。
-扉：。
-]
+{5} meaning [柴門。扉：門扇。]

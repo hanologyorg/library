@@ -1,6 +1,7 @@
 ---
 id: 70
 title: 釵頭鳳（紅酥手）
+title-en: Chai Tou Feng (Pink Soft Hands)
 contributors:
   - ref: A117
     role: author
@@ -20,12 +21,11 @@ genre: poetry
 
 {1} meaning [紅潤柔嫩的手]
 
+{2} pron type:hom lang:yue [藤；tang4]
+
 {2} pron type:pinyin lang:cmn [téng]
 
-{2} meaning [
-縢是緘封的意思，黃縢酒是黃封的官酒。縢：○粵[藤]，
-[tang4]
-]
+{2} meaning [縢是緘封的意思，黃縢酒是黃封的官酒。縢：]
 
 {3} meaning [紹興是越國的故都，南宋時也是陪都]
 
@@ -39,12 +39,9 @@ genre: poetry
 
 {7} pron type:hom lang:yue [交；gaau1]
 
-{7} pron type:pinyin lang:cmn [jiɑ̄o]
+{7} pron type:pinyin lang:cmn [jiāo]
 
-{7} meaning [
-絲織的手帕。相傳南海有鮫人，像魚一樣住在水裏，鮫人織出來
-的東西就叫鮫綃。鮫：
-]
+{7} meaning [絲織的手帕。相傳南海有鮫人，像魚一樣住在水裏，鮫人織出來的東西就叫鮫綃。鮫：]
 
 {8} meaning [古人往往指山盟誓]
 

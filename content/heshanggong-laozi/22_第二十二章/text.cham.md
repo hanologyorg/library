@@ -1,6 +1,7 @@
 ---
 id: 22
 title: 第二十二章（益謙）
+title-en: Chapter 22: Increasing Humility
 contributors:
   - ref: Laozi
     role: author

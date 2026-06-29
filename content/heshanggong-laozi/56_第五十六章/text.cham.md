@@ -1,6 +1,7 @@
 ---
 id: 56
 title: 第五十六章（玄德）
+title-en: Chapter 56: Mysterious Virtue
 contributors:
   - ref: Laozi
     role: author

@@ -1,6 +1,7 @@
 ---
 id: 36
 title: 第三十六章（微明）
+title-en: Chapter 36: Subtle Light
 contributors:
   - ref: Laozi
     role: author

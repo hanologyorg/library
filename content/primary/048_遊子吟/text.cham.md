@@ -1,6 +1,7 @@
 ---
 id: 48
 title: 遊子吟
+title-en: Song of the Wanderer
 contributors:
   - ref: A024
     role: author

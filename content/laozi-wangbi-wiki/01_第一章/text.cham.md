@@ -1,6 +1,7 @@
 ---
 id: 1
 title: 第一章
+title-en: Chapter 1
 contributors:
   - ref: Laozi
     role: author
@@ -21,4 +22,3 @@ source:
 {4}常有欲，以觀其徼；{/4}
 
 {5}此兩者，同出而異名，同謂之玄。玄之又玄，眾妙之門。{/5}
-

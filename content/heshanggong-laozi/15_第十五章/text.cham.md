@@ -1,6 +1,7 @@
 ---
 id: 15
 title: 第十五章（顯德）
+title-en: Chapter 15: Manifesting Virtue
 contributors:
   - ref: Laozi
     role: author

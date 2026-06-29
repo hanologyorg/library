@@ -1,6 +1,7 @@
 ---
 id: 46
 title: 第四十六章（儉欲）
+title-en: Chapter 46: Restraining Desire
 contributors:
   - ref: Laozi
     role: author

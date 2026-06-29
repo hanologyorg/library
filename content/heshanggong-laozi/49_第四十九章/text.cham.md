@@ -1,6 +1,7 @@
 ---
 id: 49
 title: 第四十九章（任德）
+title-en: Chapter 49: Trusting Virtue
 contributors:
   - ref: Laozi
     role: author

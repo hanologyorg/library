@@ -1,6 +1,7 @@
 ---
 id: 66
 title: 第六十六章（江海）
+title-en: Chapter 66: Rivers and Seas
 contributors:
   - ref: Laozi
     role: author
@@ -38,4 +39,3 @@ boshuTitle: 江海
 非以亓无諍與，
 
 故天下莫能與諍{/2}
-

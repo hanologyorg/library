@@ -1,6 +1,7 @@
 ---
 id: 80
 title: 第八十章（獨立）
+title-en: Chapter 80: Standing Alone
 contributors:
   - ref: Laozi
     role: author
@@ -39,4 +40,3 @@ source:
 {13}鄰國相望，雞犬之聲相聞，{/13}
 
 {14}民至老死不相往來。{/14}
-

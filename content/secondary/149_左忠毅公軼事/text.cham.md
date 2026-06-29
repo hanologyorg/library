@@ -1,6 +1,7 @@
 ---
 id: 149
 title: 左忠毅公軼事
+title-en: Anecdotes of Lord Zuo Zhongyi
 contributors:
   - ref: A180
     role: author

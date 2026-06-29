@@ -1,6 +1,7 @@
 ---
 id: 40
 title: 第四十章（去用）
+title-en: Chapter 40: Eliminating the Useful
 contributors:
   - ref: Laozi
     role: author
@@ -19,4 +20,3 @@ source:
 {3}天下萬物生於有，{/3}
 
 {4}有生於無。{/4}
-

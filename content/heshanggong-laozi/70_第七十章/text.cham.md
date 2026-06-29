@@ -1,6 +1,7 @@
 ---
 id: 70
 title: 第七十章（知難）
+title-en: Chapter 70: Knowing Difficulty
 contributors:
   - ref: Laozi
     role: author

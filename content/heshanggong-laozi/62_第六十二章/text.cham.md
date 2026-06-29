@@ -1,6 +1,7 @@
 ---
 id: 62
 title: 第六十二章（為道）
+title-en: Chapter 62: Practicing the Way
 contributors:
   - ref: Laozi
     role: author

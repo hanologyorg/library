@@ -1,8 +1,8 @@
 ---
 base: text.cham.md
-contributor: 四庫全書館臣
-role: commentator
-nature: commentary
+contributor: C010
+role: annotator
+nature: shu
 ---
 
 
@@ -32,6 +32,8 @@ nature: commentary
 {10} meaning [爽鳩鷹也鷙故為司寇主盜賊]
 
 {11} meaning [鶻鳩鶻鵃也春來冬去故為司事]
+
+{12} meaning [五鳩聚民之官也，見{11}]
 
 {13} meaning [鳩聚也治民上聚故以鳩為名]
 

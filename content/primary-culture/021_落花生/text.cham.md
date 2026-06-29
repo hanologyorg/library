@@ -1,6 +1,7 @@
 ---
 id: 21
 title: 落花生
+title-en: The Peanut
 contributors:
   - ref: A170
     role: author

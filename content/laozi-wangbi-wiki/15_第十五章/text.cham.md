@@ -1,6 +1,7 @@
 ---
 id: 15
 title: 第十五章
+title-en: Chapter 15
 contributors:
   - ref: Laozi
     role: author
@@ -23,4 +24,3 @@ source:
 {5}保此道者不欲盈，{/5}
 
 {6}夫唯不盈，故能蔽不新成。{/6}
-

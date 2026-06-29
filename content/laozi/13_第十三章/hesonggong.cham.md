@@ -1,9 +1,8 @@
 ---
-type: secondary
 base: text.cham.md
 contributor: C002
-role: commentator
-nature: commentary
+role: annotator
+nature: zhu
 ---
 
 ## 注釋

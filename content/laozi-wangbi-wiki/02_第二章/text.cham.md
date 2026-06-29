@@ -1,6 +1,7 @@
 ---
 id: 2
 title: 第二章
+title-en: Chapter 2
 contributors:
   - ref: Laozi
     role: author
@@ -21,4 +22,3 @@ source:
 {4}功成而弗居。{/4}
 
 {5}夫唯弗居，是以不去。{/5}
-

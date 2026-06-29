@@ -1,6 +1,7 @@
 ---
 id: 4
 title: 古詩十九首（選二）
+title-en: Nineteen Old Poems (Selection of Two)
 contributors:
   - ref: A003
     role: author
@@ -39,7 +40,7 @@ genre: poetry
 ## 注釋
 
 {1} pron type:hom lang:yue [仲；zung6]
-{1} pron type:pinyin lang:cmn [chónɡ]
+{1} pron type:pinyin lang:cmn [chóng]
 {1} meaning [走啊走啊，不停地走]
 
 {2} meaning [點出彼此正當生別離，暗用《楚辭‧少司命》「悲莫悲兮生別離」的語意，強調離別之悲]
@@ -47,7 +48,7 @@ genre: poetry
 {3} meaning [距、距離]
 
 {4} pron type:hom lang:yue [捱；ngaai4]
-{4} pron type:pinyin lang:cmn [yɑ́]
+{4} pron type:pinyin lang:cmn [yá]
 {4} meaning [天各一方]
 
 {5} meaning [路難走、險阻]
@@ -67,7 +68,7 @@ genre: poetry
 {12} meaning [不再說了]
 
 {13} pron type:hom lang:yue [條；tiu4]
-{13} pron type:pinyin lang:cmn [tiɑ́o]
+{13} pron type:pinyin lang:cmn [tiáo]
 {13} meaning [遙遠的樣子]
 
 {14} meaning [指織女星。河漢：銀河]
@@ -77,7 +78,7 @@ genre: poetry
 {16} meaning [擺動。素：潔白]
 
 {17} pron type:hom lang:yue [軋；zaat3]
-{17} pron type:pinyin lang:cmn [zhɑ́]
+{17} pron type:pinyin lang:cmn [zhá]
 {17} meaning [織布機的響聲]
 
 {18} pron type:hom lang:yue [柱；cyu5]

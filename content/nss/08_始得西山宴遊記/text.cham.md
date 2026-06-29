@@ -1,6 +1,7 @@
 ---
 id: 8
 title: 始得西山宴遊記
+title-en: Account of a Banquet on West Mountain, First Discovered
 contributors:
   - ref: A188
     role: author

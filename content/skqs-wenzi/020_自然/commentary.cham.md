@@ -1,16 +1,16 @@
 ---
 base: text.cham.md
-contributor: 四庫全書館臣
-role: commentator
-nature: commentary
+contributor: C010
+role: annotator
+nature: shu
 ---
 
 
 
 ## 注釋
 
-{1} meaning [乃鳥切]
+{1} fanqie upper:乃 lower:鳥 [音][乃鳥切]
 
-{2} meaning [敕倫切]
+{2} fanqie upper:敕 lower:倫 [音][敕倫切]
 
-{3} meaning [音羸]
+{3} zhiyin [羸]

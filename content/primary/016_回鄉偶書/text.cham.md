@@ -1,6 +1,7 @@
 ---
 id: 16
 title: 回鄉偶書
+title-en: Impromptu on Returning Home
 contributors:
   - ref: A011
     role: author
@@ -12,7 +13,7 @@ genre: poetry
 
 少小離家老大回，
 
-{1}鄉音{/1}無改{2}鬢毛{3}{/2}衰{/3}。
+{1}鄉音{/1}無改{2}鬢毛{/2}{3}衰{/3}。
 
 兒童相見不相識，
 

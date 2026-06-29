@@ -1,0 +1,75 @@
+# Scholar Map for skqs-fayan
+#
+# This map is specific to this book's edition of 揚子法言.
+# Each key is a scholar prefix found in commentary values.
+# The migration tool uses this map to split commentary.cham.md
+# into per-scholar files.
+#
+# Scholars in this edition:
+#   顏師古 (Yan Shigu, Tang) — original glosses (顔曰 / 顔師古曰 / no prefix)
+#   宋咸 (Song Xian, Song) — 咸曰
+#   吳祕 (Wu Mi, Song) — 祐曰
+#   司馬光 (Sima Guang, Song) — 光曰
+#   柳宗元 (Liu Zongyuan, Tang) — 宗元曰 (rare)
+
+# Annotations without any scholar prefix are 顏師古's initial glosses
+# (he was the original annotator of 法言; his glosses have no prefix
+# because he IS the baseline commentary).
+default: yanshigu
+
+# Note: 顔曰 and 顔師古曰 both map to the same output file (yanshigu).
+# The migration tool merges annotations from both prefixes.
+
+顔師古曰:
+  file: yanshigu
+  contributor: C040
+  role: annotator
+  nature: gu
+  label: 顏師古注
+  shortLabel: 顏
+  stripPrefix: true
+
+顔曰:
+  file: yanshigu
+  contributor: C040
+  role: annotator
+  nature: gu
+  label: 顏師古注
+  shortLabel: 顏
+  stripPrefix: true
+
+咸曰:
+  file: songxian
+  contributor: C041
+  role: annotator
+  nature: zhu
+  label: 宋咸注
+  shortLabel: 咸
+  stripPrefix: true
+
+祕曰:
+  file: wumi
+  contributor: C042
+  role: annotator
+  nature: zhu
+  label: 吳祕注
+  shortLabel: 祕
+  stripPrefix: true
+
+光曰:
+  file: simaguang
+  contributor: A258
+  role: annotator
+  nature: zhu
+  label: 司馬光注
+  shortLabel: 光
+  stripPrefix: true
+
+宗元曰:
+  file: liuzongyuan
+  contributor: C043
+  role: annotator
+  nature: zhu
+  label: 柳宗元注
+  shortLabel: 柳
+  stripPrefix: true

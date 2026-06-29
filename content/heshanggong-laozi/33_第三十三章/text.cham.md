@@ -1,6 +1,7 @@
 ---
 id: 33
 title: 第三十三章（辯德）
+title-en: Chapter 33: Distinguishing Virtue
 contributors:
   - ref: Laozi
     role: author

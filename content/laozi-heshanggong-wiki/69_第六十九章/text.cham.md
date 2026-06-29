@@ -1,6 +1,7 @@
 ---
 id: 69
 title: 第六十九章（玄用）
+title-en: Chapter 69: Mysterious Application
 contributors:
   - ref: Laozi
     role: author
@@ -35,4 +36,3 @@ source:
 {11}故抗兵相加，{/11}
 
 {12}哀者勝矣。{/12}
-

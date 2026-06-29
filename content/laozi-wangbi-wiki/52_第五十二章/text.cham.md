@@ -1,6 +1,7 @@
 ---
 id: 52
 title: 第五十二章
+title-en: Chapter 52
 contributors:
   - ref: Laozi
     role: author
@@ -29,4 +30,3 @@ source:
 {8}復歸其明，{/8}
 
 {9}無遺身殃，是為習常。{/9}
-

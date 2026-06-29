@@ -1,6 +1,7 @@
 ---
 id: 96
 title: 石灰吟
+title-en: Ode to Lime
 contributors:
   - ref: A051
     role: author
@@ -22,10 +23,7 @@ genre: poetry
 
 ## 注釋
 
-@title meaning [
-此處指石灰石，可燒製成粉狀的生石灰或熟石灰，廣泛用於建築、
-農業和醫藥等方面。
-]
+@title meaning [此處指石灰石，可燒製成粉狀的生石灰或熟石灰，廣泛用於建築、 農業和醫藥等方面。]
 
 {1} pron type:hom lang:yue [槌；ceoi4]
 

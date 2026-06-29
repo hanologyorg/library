@@ -1,6 +1,7 @@
 ---
 id: 20
 title: 第二十章（異俗）
+title-en: Chapter 20: Different from the Crowd
 contributors:
   - ref: Laozi
     role: author
@@ -65,4 +66,3 @@ source:
 {26}我獨異於人，{/26}
 
 {27}而貴食母。{/27}
-

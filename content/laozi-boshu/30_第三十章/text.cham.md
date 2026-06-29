@@ -1,6 +1,7 @@
 ---
 id: 30
 title: 第三十章（不強）
+title-en: Chapter 30: Not Forcing
 contributors:
   - ref: Laozi
     role: author
@@ -34,4 +35,3 @@ boshuTitle: 不強
 {5}物壯而老，是謂之不道。
 
 不道蚤已。{/5}
-

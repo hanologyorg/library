@@ -1,6 +1,7 @@
 ---
 id: 10
 title: 飲酒（其五）
+title-en: Drinking Wine, No. 5
 contributors:
   - ref: A105
     role: author
@@ -40,7 +41,4 @@ genre: poetry
 
 {10} meaning [人生的真正意趣]
 
-{11} meaning [
-當要辨析自己的這種領會時，卻又不知如何用言語來表達。《莊子‧外
-物》：「言者所以在意，得意而忘言。」
-]
+{11} meaning [當要辨析自己的這種領會時，卻又不知如何用言語來表達。《莊子‧外物》：「言者所以在意，得意而忘言。」]

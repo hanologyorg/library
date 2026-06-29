@@ -1,6 +1,7 @@
 ---
 id: 6
 title: 怨歌行
+title-en: Song of Resentment
 contributors:
   - ref: A103
     role: author
@@ -26,11 +27,8 @@ genre: poetry
 
 {3} meaning [疾風。奪炎熱：秋天的涼風驅趕了夏天的炎熱]
 
+{4} pron type:hom lang:yue [協；hip3]
 {4} pron type:hom lang:yue [狎；haap6]
-
 {4} pron type:pinyin lang:cmn [qiè]
 
-{4} meaning [
-長方形竹箱；；亦讀作[協]，[hip3]；。
-笥：方形竹製盛器；
-]
+{4} meaning [長方形竹箱。笥：方形竹製盛器；]

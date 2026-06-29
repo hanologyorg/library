@@ -1,9 +1,14 @@
 ---
 id: 15
 title: 符言
+title-en: Talismanic Words
 date:
   dynasty: 周
 genre: prose
+hierarchy:
+  volume: 上
+  chapter: 符言
+  chapterNumber: 13
 ---
 
 老子曰道至髙無上至深無下平乎凖直乎繩圓乎規方乎矩包裹天地而無表裏洞同覆盖而無所硋是故體道者不怒不喜其坐無慮寢而不夢見物而名事至而應

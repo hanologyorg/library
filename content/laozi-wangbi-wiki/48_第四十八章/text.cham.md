@@ -1,6 +1,7 @@
 ---
 id: 48
 title: 第四十八章
+title-en: Chapter 48
 contributors:
   - ref: Laozi
     role: author
@@ -23,4 +24,3 @@ source:
 {5}及其有事，{/5}
 
 {6}不足以取天下。{/6}
-

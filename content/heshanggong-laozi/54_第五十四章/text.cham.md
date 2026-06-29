@@ -1,6 +1,7 @@
 ---
 id: 54
 title: 第五十四章（修觀）
+title-en: Chapter 54: Cultivating Observation
 contributors:
   - ref: Laozi
     role: author

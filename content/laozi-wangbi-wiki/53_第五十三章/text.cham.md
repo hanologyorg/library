@@ -1,6 +1,7 @@
 ---
 id: 53
 title: 第五十三章
+title-en: Chapter 53
 contributors:
   - ref: Laozi
     role: author
@@ -21,4 +22,3 @@ source:
 {4}田甚蕪，倉甚虛；{/4}
 
 {5}服文綵，帶利劍，厭飲食，財貨有餘；是為盜夸。非道也哉！{/5}
-

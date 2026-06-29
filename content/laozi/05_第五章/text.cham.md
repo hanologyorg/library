@@ -1,6 +1,7 @@
 ---
 id: 5
 title: 第五章
+title-en: Chapter 5
 contributors:
   - ref: Laozi
     role: author
@@ -21,3 +22,6 @@ source:
 {4}虛而不屈，動而愈出。{/4}
 
 {5}多言數窮，不如守中。{/5}
+
+## 注釋
+

@@ -1,6 +1,7 @@
 ---
 id: 23
 title: 第二十三章（虛無）
+title-en: Chapter 23: Emptiness and Nothingness
 contributors:
   - ref: Laozi
     role: author

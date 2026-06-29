@@ -1,12 +1,15 @@
 ---
 id: 6
 title: 孟子題辭解考證
+title-en: Textual Research on the Title Inscription of Mencius
 contributors:
-  - ref: 趙岐
-    role: annotator
+- ref: A201
+  role: annotator
 date:
   dynasty: 東漢
 genre: prose
+hierarchy:
+  type: supplementary
 ---
 
 欽定四庫全書

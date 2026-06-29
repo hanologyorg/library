@@ -1,6 +1,7 @@
 ---
 id: 42
 title: 第四十二章（道化）
+title-en: Chapter 42: The Transformation of the Way
 contributors:
   - ref: Laozi
     role: author

@@ -5,3 +5,11 @@ subtitle: 四庫全書本
 genre: prose
 date:
   dynasty: 周
+layers:
+  - id: commentary
+    label: 陶弘景注
+    shortLabel: 注
+    contributor: C016
+    role: annotator
+    nature: zhu
+    displayOrder: 1

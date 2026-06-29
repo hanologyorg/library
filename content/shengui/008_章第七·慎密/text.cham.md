@@ -1,15 +1,19 @@
 ---
 id: 8
 title: 章第七·慎密
+title-en: Chapter 7: Caution and Discretion
 contributors:
-  - ref: C004
-    role: author
+- ref: C004
+  role: author
 date:
   dynasty: 唐
 genre: prose
 source:
   textRef: shengui
   relation: section
+hierarchy:
+  chapter: 慎密
+  chapterNumber: 7
 ---
 夫慎密者，臣之令德也。言不慎則禍至，謀不密則害生。是故古之君子，慎其言語，密其謀慮。
 
@@ -25,8 +29,8 @@ source:
 
 ## 注釋
 
-{1} person [霍光][霍光（？—前68），字子孟，西漢大臣。輔佐昭帝、宣帝，以謹慎著稱。見《漢書·霍光傳》。]
+{1} person ref:A207 [霍光][霍光（？—前68），字子孟，西漢大臣。輔佐昭帝、宣帝，以謹慎著稱。見《漢書·霍光傳》。]
 
-{2} person [韓信][韓信（？—前196），淮陰人。漢初三傑之一，後以謀反被殺。見《史記·淮陰侯列傳》。]
+{2} person ref:A208 [韓信][韓信（？—前196），淮陰人。漢初三傑之一，後以謀反被殺。見《史記·淮陰侯列傳》。]
 
-{3} person [蒯通][蒯通，秦末漢初謀士。曾勸韓信自立，信不聽。見《史記·淮陰侯列傳》。]
+{3} person ref:A227 [蒯通][蒯通，秦末漢初謀士。曾勸韓信自立，信不聽。見《史記·淮陰侯列傳》。]

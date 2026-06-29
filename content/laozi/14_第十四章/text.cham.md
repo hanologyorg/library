@@ -1,6 +1,7 @@
 ---
 id: 14
 title: 第十四章
+title-en: Chapter 14
 contributors:
   - ref: Laozi
     role: author
@@ -21,3 +22,6 @@ source:
 {4}是謂無狀之狀，無物之象，是謂惚恍。{/4}
 
 {5}迎之不見其首，隨之不見其後。{/5}
+
+## 注釋
+

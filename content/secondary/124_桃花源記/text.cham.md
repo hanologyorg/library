@@ -1,6 +1,7 @@
 ---
 id: 124
 title: 桃花源記
+title-en: Account of the Peach Blossom Spring
 contributors:
   - ref: A105
     role: author
@@ -78,7 +79,7 @@ genre: prose
 
 {25} meaning [都，一起]
 
-{26} meaning [音信、消息]
+{26} zhiyin [信、消息]
 
 {27} meaning [妻子及子女]
 

@@ -1,6 +1,7 @@
 ---
 id: 40
 title: 第四十章（去用）
+title-en: Chapter 40: Eliminating the Useful
 contributors:
   - ref: Laozi
     role: author

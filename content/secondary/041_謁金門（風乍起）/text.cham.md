@@ -1,6 +1,7 @@
 ---
 id: 41
 title: 謁金門（風乍起）
+title-en: Ye Jin Men (The Wind Suddenly Rises)
 contributors:
   - ref: A114
     role: author
@@ -22,10 +23,7 @@ genre: poetry
 
 {2} meaning [悠閒地逗引]
 
-{3} meaning [
-一種鴨科的鳥，是合成詞，鴛指雄鳥，鴦指雌鳥。鴛鴦往往成雙
-成對，因而經常作為夫妻相親相愛的象徵
-]
+{3} meaning [一種鴨科的鳥，是合成詞，鴛指雄鳥，鴦指雌鳥。鴛鴦往往成雙成對，因而經常作為夫妻相親相愛的象徵]
 
 {4} meaning [花叢中的路]
 
@@ -33,12 +31,9 @@ genre: poetry
 
 {5} pron type:pinyin lang:cmn [ruó]
 
-{5} meaning [搓揉。挼：]
+{5} meaning [搓揉。挼：揉搓]
 
-{6} meaning [
-古代的富貴人家在池中養鬥鴨，觀其相鬥以為戲。池以欄杆
-圍繞，以便人們倚欄觀看。闌干：即欄杆
-]
+{6} meaning [古代的富貴人家在池中養鬥鴨，觀其相鬥以為戲。池以欄杆圍繞，以便人們倚欄觀看。闌干：即欄杆]
 
 {7} meaning [碧玉做的簪子]
 

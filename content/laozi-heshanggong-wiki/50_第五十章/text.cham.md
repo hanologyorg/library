@@ -1,6 +1,7 @@
 ---
 id: 50
 title: 第五十章（貴生）
+title-en: Chapter 50: Valuing Life
 contributors:
   - ref: Laozi
     role: author
@@ -33,4 +34,3 @@ source:
 {10}夫何故，{/10}
 
 {11}以其無死地。{/11}
-

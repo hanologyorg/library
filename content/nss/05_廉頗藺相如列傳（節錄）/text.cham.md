@@ -1,6 +1,7 @@
 ---
 id: 5
 title: 廉頗藺相如列傳（節錄）
+title-en: Biographies of Lian Po and Lin Xiangru (Excerpt)
 contributors:
   - ref: A185
     role: author

@@ -1,6 +1,7 @@
 ---
 id: 28
 title: 不貪為寶
+title-en: Non-Greed as Treasure
 contributors:
   - ref: A102
     role: author

@@ -1,6 +1,7 @@
 ---
 id: 21
 title: 第二十一章
+title-en: Chapter 21
 contributors:
   - ref: Laozi
     role: author
@@ -27,4 +28,3 @@ source:
 {7}以閱眾甫。{/7}
 
 {8}吾何以知眾甫之狀哉？以此。{/8}
-

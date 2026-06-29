@@ -1,6 +1,7 @@
 ---
 id: 55
 title: 第五十五章（玄符）
+title-en: Chapter 55: The Mysterious Talisman
 contributors:
   - ref: Laozi
     role: author
@@ -39,4 +40,3 @@ source:
 {13}謂之不道，{/13}
 
 {14}不道早已。{/14}
-

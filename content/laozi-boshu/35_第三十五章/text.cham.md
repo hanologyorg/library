@@ -1,6 +1,7 @@
 ---
 id: 35
 title: 第三十五章（大象）
+title-en: Chapter 35: The Great Image
 contributors:
   - ref: Laozi
     role: author
@@ -30,4 +31,3 @@ boshuTitle: 大象
 聽之不足聞也。
 
 用之不可既也。{/3}
-

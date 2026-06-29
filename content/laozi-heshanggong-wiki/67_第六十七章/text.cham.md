@@ -1,6 +1,7 @@
 ---
 id: 67
 title: 第六十七章（三寶）
+title-en: Chapter 67: Three Treasures
 contributors:
   - ref: Laozi
     role: author
@@ -45,4 +46,3 @@ source:
 {16}夫慈以戰則勝，以守則固。{/16}
 
 {17}天將救之，以慈衛之。{/17}
-

@@ -1,6 +1,7 @@
 ---
 id: 55
 title: 問劉十九
+title-en: Asking Liu the Nineteenth
 contributors:
   - ref: A028
     role: author
@@ -22,11 +23,7 @@ genre: poetry
 
 {1} pron type:pinyin lang:cmn [yǐ]
 
-{1} meaning [
-新釀的米酒，未經過濾，酒面浮渣，呈淡綠色，其細如蟻，稱
-為「綠螘」。
-螘：；蟻的本字。
-]
+{1} meaning [新釀的米酒，未經過濾，酒面浮渣，呈淡綠色，其細如蟻，稱為「綠螘」。 螘：；蟻的本字。]
 
 {2} meaning [；蟻的本字。]
 
@@ -34,10 +31,7 @@ genre: poetry
 
 {3} pron type:pinyin lang:cmn [pēi]
 
-{3} meaning [
-沒有過濾的酒，故酒精濃度低，多飲不
-醉。
-]
+{3} meaning [沒有過濾的酒，故酒精濃度低，多飲不醉。]
 
 {4} meaning [此處用作動詞，即下雪。]
 

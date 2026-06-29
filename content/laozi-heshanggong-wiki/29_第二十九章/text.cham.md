@@ -1,6 +1,7 @@
 ---
 id: 29
 title: 第二十九章（無為）
+title-en: Chapter 29: Non-Action
 contributors:
   - ref: Laozi
     role: author
@@ -33,4 +34,3 @@ source:
 {10}或載或隳。{/10}
 
 {11}是以聖人去甚，去奢，去泰。{/11}
-

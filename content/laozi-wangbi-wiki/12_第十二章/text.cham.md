@@ -1,6 +1,7 @@
 ---
 id: 12
 title: 第十二章
+title-en: Chapter 12
 contributors:
   - ref: Laozi
     role: author
@@ -17,4 +18,3 @@ source:
 {2}難得之貨令人行妨。{/2}
 
 {3}是以聖人為腹不為目，故去彼取此。{/3}
-

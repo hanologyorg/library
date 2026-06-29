@@ -1,6 +1,7 @@
 ---
 id: 21
 title: 第二十一章（從道）
+title-en: Chapter 21: Following the Way
 contributors:
   - ref: Laozi
     role: author
@@ -32,4 +33,3 @@ boshuTitle: 從道
 {4}吾何以知眾父之祭？
 
 以此。{/4}
-

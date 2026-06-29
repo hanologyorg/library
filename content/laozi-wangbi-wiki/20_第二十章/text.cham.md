@@ -1,6 +1,7 @@
 ---
 id: 20
 title: 第二十章
+title-en: Chapter 20
 contributors:
   - ref: Laozi
     role: author
@@ -41,4 +42,3 @@ source:
 {14}而我獨頑似鄙。{/14}
 
 {15}我獨異於人，而貴食母。{/15}
-

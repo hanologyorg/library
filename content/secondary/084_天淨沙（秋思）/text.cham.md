@@ -1,6 +1,7 @@
 ---
 id: 84
 title: 天淨沙（秋思）
+title-en: Tian Jing Sha (Autumn Thoughts)
 contributors:
   - ref: A132
     role: author
@@ -18,5 +19,5 @@ genre: poetry
 
 {3} meaning [極度傷心悲痛的人，此處指漂泊在外、思家而難歸的傷心人]
 
-{4} pron type:hom lang:yue [牙，ngaa4]
-{4} meaning [為了叶韻，粵語按古音讀作[牙]，[ngaa4]]
+{4} pron type:hom lang:yue [牙；ngaa4]
+{4} meaning [為了叶韻，粵語按古音讀作「牙」。]

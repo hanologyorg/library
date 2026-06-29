@@ -1,6 +1,7 @@
 ---
 id: 9
 title: 第九章（運夷）
+title-en: Chapter 9: Smooth Operation
 contributors:
   - ref: Laozi
     role: author

@@ -1,9 +1,8 @@
 ---
-type: secondary
 base: text.cham.md
 contributor: A201
-role: commentator
-nature: commentary
+role: annotator
+nature: zhu
 ---
 
 ## 注釋
@@ -14,5 +13,3 @@ nature: commentary
 {3} commentary [化而欲作，作欲成也。吾將鎮之無名之樸，不為主也。]
 
 {4} commentary [無欲競也。]
-
-{5} commentary []

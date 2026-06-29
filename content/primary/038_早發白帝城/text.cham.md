@@ -1,6 +1,7 @@
 ---
 id: 38
 title: 早發白帝城
+title-en: Setting Out Early from Baidi City
 contributors:
   - ref: A018
     role: author
@@ -26,17 +27,11 @@ genre: poetry
 
 {1} meaning [早上辭別。]
 
-{2} meaning [
-白帝城在長江上游，建在山上，地勢比較高，坐在船上看，就
-好像在色彩繽紛的雲裏。
-]
+{2} meaning [白帝城在長江上游，建在山上，地勢比較高，坐在船上看，就好像在色彩繽紛的雲裏。]
 
 {3} meaning [江陵距白帝城約一千二百里。]
 
-{4} meaning [
-據古書記載，三峽兩岸都是高山，山上有很多猿猴，乘船經過常
-可聽到牠們的叫聲。
-]
+{4} meaning [據古書記載，三峽兩岸都是高山，山上有很多猿猴，乘船經過常可聽到牠們的叫聲。]
 
 {5} meaning [不盡、不停。]
 

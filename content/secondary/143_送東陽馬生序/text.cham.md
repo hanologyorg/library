@@ -1,6 +1,7 @@
 ---
 id: 143
 title: 送東陽馬生序
+title-en: Farewell Preface to Scholar Ma of Dongyang
 contributors:
   - ref: A162
     role: author

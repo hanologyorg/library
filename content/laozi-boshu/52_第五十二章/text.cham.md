@@ -1,6 +1,7 @@
 ---
 id: 52
 title: 第五十二章（守母）
+title-en: Chapter 52: Guarding the Mother
 contributors:
   - ref: Laozi
     role: author
@@ -30,4 +31,3 @@ boshuTitle: 守母
 {6}用亓光，復歸亓明。{/6}
 
 {7}毋遺身殃，是謂襲常。{/7}
-

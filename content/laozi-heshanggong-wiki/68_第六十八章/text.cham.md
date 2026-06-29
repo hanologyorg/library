@@ -1,6 +1,7 @@
 ---
 id: 68
 title: 第六十八章（配天）
+title-en: Chapter 68: Matching Heaven
 contributors:
   - ref: Laozi
     role: author
@@ -25,4 +26,3 @@ source:
 {6}是謂用人之力，{/6}
 
 {7}是謂配天古之極。{/7}
-

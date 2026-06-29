@@ -1,9 +1,8 @@
 ---
-type: secondary
 base: text.cham.md
 contributor: A201
-role: commentator
-nature: commentary
+role: annotator
+nature: zhu
 ---
 
 ## 注釋
@@ -16,5 +15,3 @@ nature: commentary
 {3} commentary [稽，同也。今古之所同，則而不可廢，能知稽式，是謂玄德，玄德深矣，遠矣。]
 
 @verse:3:8:11 commentary [反其真也。]
-
-{4} commentary []

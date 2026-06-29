@@ -1,6 +1,7 @@
 ---
 id: 53
 title: 第五十三章（益證）
+title-en: Chapter 53: Increasing Evidence
 contributors:
   - ref: Laozi
     role: author
@@ -33,4 +34,3 @@ source:
 {10}是謂盜誇。{/10}
 
 {11}非道哉。{/11}
-

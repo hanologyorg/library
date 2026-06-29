@@ -1,6 +1,7 @@
 ---
 id: 27
 title: 茅屋為秋風所破歌
+title-en: Song of My Thatched Roof Ruined by the Autumn Wind
 contributors:
   - ref: A020
     role: author
@@ -32,13 +33,10 @@ genre: poetry
 
 {1} pron type:hom lang:yue [眷；gyun3]
 
-{1} pron type:pinyin lang:cmn [juɑ̀n]
+{1} pron type:pinyin lang:cmn [juàn]
 
-{1} meaning [掛結。罥：]
+{1} meaning [掛結。罥：纏繞]
 
-{2} meaning [
-無水之澤。應劭《風俗通》：「沉者，莽也，言其平望莽莽無涯際
-也。沉，澤之無水斥鹵之類也。」坳：低窪處
-]
+{2} meaning [無水之澤。應劭《風俗通》：「沉者，莽也，言其平望莽莽無涯際也。沉，澤之無水斥鹵之類也。」坳：低窪處]
 
 {3} meaning [突然。見：同「現」]

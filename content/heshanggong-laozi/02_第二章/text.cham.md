@@ -1,6 +1,7 @@
 ---
 id: 2
 title: 第二章（養身）
+title-en: Chapter 2: Nourishing the Body
 contributors:
   - ref: Laozi
     role: author

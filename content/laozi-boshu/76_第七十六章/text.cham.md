@@ -1,6 +1,7 @@
 ---
 id: 76
 title: 第七十六章（柔弱）
+title-en: Chapter 76: Softness and Weakness
 contributors:
   - ref: Laozi
     role: author
@@ -36,4 +37,3 @@ boshuTitle: 柔弱
 {4}強大居下。
 
 柔弱微細居上。{/4}
-

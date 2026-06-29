@@ -1,6 +1,7 @@
 ---
 id: 25
 title: 第二十五章
+title-en: Chapter 25
 contributors:
   - ref: Laozi
     role: author
@@ -35,4 +36,3 @@ source:
 {11}而王居其一焉。{/11}
 
 {12}人法地，地法天，天法道，道法自然。{/12}
-

@@ -1,7 +1,7 @@
 id: shengui
 title: 臣軌
+title-en: The Minister's Guide
 subtitle: 唐·武則天
-titleEn: The Minister's Guide
 publisher: 早稲田大学図書館
 genre: prose
 contributors:
@@ -13,5 +13,9 @@ date:
   era_year: 1
 layers:
   - id: commentary
-    label: 注
+    label: 注釋
+    shortLabel: 注
     contributor: C011
+    role: annotator
+    nature: zhu
+    displayOrder: 1

@@ -1,6 +1,7 @@
 ---
 id: 6
 title: 出師表
+title-en: Memorial on Dispatching the Troops
 contributors:
   - ref: A186
     role: author

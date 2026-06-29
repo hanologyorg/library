@@ -1,6 +1,7 @@
 ---
 id: 109
 title: 勸學（節錄）
+title-en: An Exhortation to Learning (Excerpt)
 contributors:
   - ref: A199
     role: author

@@ -1,6 +1,7 @@
 ---
 id: 89
 title: 月兒彎彎照九州
+title-en: The Crescent Moon Shines on the Nine Provinces
 contributors:
   - ref: A045
     role: author

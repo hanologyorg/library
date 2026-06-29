@@ -1,6 +1,7 @@
 ---
 id: 24
 title: 第二十四章（弗居）
+title-en: Chapter 24: Not Dwelling
 contributors:
   - ref: Laozi
     role: author
@@ -30,4 +31,3 @@ boshuTitle: 弗居
 曰：餘食贅行，物或惡之。
 
 故有欲者，弗居。{/2}
-

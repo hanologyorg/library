@@ -1,6 +1,7 @@
 ---
 id: 5
 title: 第五章（用中）
+title-en: Chapter 5: Using the Center
 contributors:
   - ref: Laozi
     role: author
@@ -24,4 +25,3 @@ boshuTitle: 用中
 虛而不淈，動而俞出。{/2}
 
 {3}多聞數窮，不若守於中。{/3}
-

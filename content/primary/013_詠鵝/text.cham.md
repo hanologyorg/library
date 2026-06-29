@@ -1,6 +1,7 @@
 ---
 id: 13
 title: 詠鵝
+title-en: On the Goose
 contributors:
   - ref: A009
     role: author

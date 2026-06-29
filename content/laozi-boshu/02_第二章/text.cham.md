@@ -1,6 +1,7 @@
 ---
 id: 2
 title: 第二章（觀徼）
+title-en: Chapter 2: Observing the Boundary
 contributors:
   - ref: Laozi
     role: author

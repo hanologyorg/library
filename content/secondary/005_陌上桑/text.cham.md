@@ -1,6 +1,7 @@
 ---
 id: 5
 title: 陌上桑
+title-en: The Mulberry by the Path
 contributors:
   - ref: A102
     role: author
@@ -45,19 +46,14 @@ genre: poetry
 
 {3} meaning [養蠶和採桑]
 
+{4} pron type:hom lang:yue [繫；hai6]
 {4} pron type:pinyin lang:cmn [xì]
 
-{4} meaning [
-青色的絲繩。籠係：放桑葉的籃子上的絡繩。係：○粵[繫]，
-[hai6]
-]
+{4} meaning [青色的絲繩。籠係：放桑葉的籃子上的絡繩。]
 
 {5} meaning [桂樹的枝條。籠鉤：籃子上的提柄]
 
-{6} meaning [
-又叫墮馬髻，髮髻歪在頭部一邊，似墮非墮，是當時一種時髦
-的髮式
-]
+{6} meaning [又叫墮馬髻，髮髻歪在頭部一邊，似墮非墮，是當時一種時髦的髮式]
 
 {7} meaning [寶珠名。這裏指用明月珠做耳環]
 
@@ -69,19 +65,13 @@ genre: poetry
 
 {10} pron type:pinyin lang:cmn [lǚ]
 
-{10} meaning [
-放下擔子。捋：用手指抹過去；；。髭：口
-邊的鬍鬚；；。鬚：下巴上的鬍鬚
-]
+{10} meaning [放下擔子。捋：用手指抹過去；；。髭：口邊的鬍鬚；；。鬚：下巴上的鬍鬚]
 
 {11} pron type:hom lang:yue [俏；ciu3]
 
-{11} pron type:pinyin lang:cmn [qiɑ̀o]
+{11} pron type:pinyin lang:cmn [qiào]
 
-{11} meaning [
-包束頭髮用的紗巾。著帩頭：指少年下意識地重戴頭巾，整理自
-己的外表。帩：
-]
+{11} meaning [包束頭髮用的紗巾。著帩頭：指少年下意識地重戴頭巾，整理自己的外表。帩：]
 
 {12} meaning [只是因為]
 
@@ -93,21 +83,16 @@ genre: poetry
 
 {16} meaning [請問]
 
-{17} meaning [
-可願意。共載：和使君一起登車而去。不：通「否」；此處協韻
-可讀平聲
-]
+{17} meaning [可願意。共載：和使君一起登車而去。不：通「否」；此處協韻可讀平聲]
 
 {18} meaning [向前回話]
 
 {19} meaning [多麼]
 
+{20} pron type:hom lang:yue [冀；kei3]
 {20} pron type:pinyin lang:cmn [jì]
 
-{20} meaning [
-夫婿做官的地方。千餘騎：形容夫婿隨從很多。騎：○粵[冀]，
-[kei3]
-]
+{20} meaning [夫婿做官的地方。千餘騎：形容夫婿隨從很多。]
 
 {21} meaning [即「婿」。上頭：前列]
 
@@ -133,7 +118,7 @@ genre: poetry
 
 {32} pron type:hom lang:yue [廉；lim4]
 
-{32} pron type:pinyin lang:cmn [liɑ́n]
+{32} pron type:pinyin lang:cmn [lián]
 
 {32} meaning [鬍鬚稀疏的樣子；]
 

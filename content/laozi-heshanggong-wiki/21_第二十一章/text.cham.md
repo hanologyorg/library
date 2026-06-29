@@ -1,6 +1,7 @@
 ---
 id: 21
 title: 第二十一章（虛心）
+title-en: Chapter 21: Emptying the Heart
 contributors:
   - ref: Laozi
     role: author
@@ -35,4 +36,3 @@ source:
 {11}吾何以知眾甫之然哉。{/11}
 
 {12}以此。{/12}
-

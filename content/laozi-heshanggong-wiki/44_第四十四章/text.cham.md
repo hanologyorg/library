@@ -1,6 +1,7 @@
 ---
 id: 44
 title: 第四十四章（立戒）
+title-en: Chapter 44: Establishing Admonition
 contributors:
   - ref: Laozi
     role: author
@@ -27,4 +28,3 @@ source:
 {7}知止不殆，{/7}
 
 {8}可以長久。{/8}
-

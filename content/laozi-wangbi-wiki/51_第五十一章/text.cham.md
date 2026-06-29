@@ -1,6 +1,7 @@
 ---
 id: 51
 title: 第五十一章
+title-en: Chapter 51
 contributors:
   - ref: Laozi
     role: author
@@ -23,4 +24,3 @@ source:
 {5}生而不有，為而不恃，{/5}
 
 {6}長而不宰。是謂玄德。{/6}
-

@@ -1,6 +1,7 @@
 ---
 id: 65
 title: 漁家傲（天接雲濤連曉霧）
+title-en: Yu Jia Ao (The Sky Meets the Cloud-Waves at Dawn)
 contributors:
   - ref: A125
     role: author
@@ -12,7 +13,7 @@ genre: poetry
 
 {3}殷勤{/3}問我歸何處。我報路長嗟日暮，{4}學詩謾有驚人句{/4}。九萬
 
-里風鵬正舉。風{6}休住{/6}，蓬舟吹取{7}三山{/7}去。
+里風鵬正舉。風{5}休住{/5}，蓬舟吹取{6}三山{/6}去。
 
 ## 注釋
 
@@ -24,17 +25,10 @@ genre: poetry
 
 {4} pron type:hom lang:yue [慢；maan6]
 
-{4} pron type:pinyin lang:cmn [mɑ̀n]
+{4} pron type:pinyin lang:cmn [màn]
 
-{4} meaning [
-謾：徒用、空負。；。驚人
-句：比喻作品有驚人之處，典出杜甫《江上值水如海勢聊短述》：「為
-人性僻耽佳句，語不驚人死不休。」
-]
+{4} meaning [謾：徒用、空負。；。驚人句：比喻作品有驚人之處，典出杜甫《江上值水如海勢聊短述》：「為人性僻耽佳句，語不驚人死不休。」]
 
-{6} meaning [不要停止]
+{5} meaning [不要停止]
 
-{7} meaning [
-《史記．封禪書》記載渤海中有蓬萊、方丈、瀛洲三座神山。後
-人借作神山樂土
-]
+{6} meaning [《史記．封禪書》記載渤海中有蓬萊、方丈、瀛洲三座神山。後人借作神山樂土]

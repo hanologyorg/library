@@ -1,6 +1,7 @@
 ---
 id: 17
 title: 第十七章（淳風）
+title-en: Chapter 17: Pure Influence
 contributors:
   - ref: Laozi
     role: author
@@ -27,4 +28,3 @@ source:
 {7}功成事遂，{/7}
 
 {8}百姓皆謂我自然。{/8}
-

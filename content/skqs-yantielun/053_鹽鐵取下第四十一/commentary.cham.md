@@ -1,17 +1,13 @@
 ---
 base: text.cham.md
-contributor: 四庫全書館臣
-role: commentator
-nature: commentary
+contributor: C010
+role: annotator
+nature: zhu
 ---
 
 
 
 ## 注釋
-
-{1} meaning [音撓]
-
-{2} meaning [音洛]
 
 {2} meaning [王制曰古者公田藉而不稅市㕓而不稅關譏而不征林麓川澤以時入而不禁夫圭田無征用民之力嵗不過三日田里不粥墓地不請司空執度度地居民山川沮澤時四時量地逺近興事任力凡使民任老者之事食壯者之食也]
 
@@ -21,58 +17,67 @@ nature: commentary
 
 {6} meaning [雜事篇曰衞靈公以天寒鑿池宛春諌曰天寒起役恐傷民公曰天寒乎宛春曰君衣狐裘坐熊席隩虞有竈是以不寒今民衣𡚁不補履决不苴君則不寒民誠寒矣公曰善令罷役左右諫曰君鑿池不知天寒以宛春知而罷役是徳歸宛春怨歸於君公曰不然宛春魯國之匹夫吾舉之民未有見馬今將令民以此見之且春也有善寡人有春之善非寡人之善與靈公論宛春可謂知君之道矣王褒曰服絺綌之凉者不苦盛夏之鬱燠襲貂狐之煗者不憂至寒之悽愴]
 
-{7} meaning [音扶]
+{27} meaning [公孫鞅曰以戰去戰雖戰可也以殺去殺雖殺可也]
 
-{8} meaning [音遂]
+## 音義
+@nature: yinyi
+@contributor: C010
+@dynasty: 清
 
-{9} meaning [音溜]
+{1} zhiyin [撓]
 
-{10} meaning [音脊]
+{2} zhiyin [洛]
 
-{11} meaning [音讀]
+{7} zhiyin [扶]
 
-{12} meaning [音債]
+{8} zhiyin [遂]
 
-{13} meaning [音卒]
+{9} zhiyin [溜]
 
-{14} meaning [音杭]
+{10} zhiyin [脊]
 
-{15} meaning [音氊]
+{11} zhiyin [讀]
 
-{16} meaning [音船]
+{12} zhiyin [債]
 
-{17} meaning [去聲]
+{13} zhiyin [卒]
 
-{18} meaning [音披]
+{14} zhiyin [杭]
 
-{19} meaning [音向]
+{15} zhiyin [氊]
 
-{20} meaning [音憔]
+{16} zhiyin [船]
 
-{21} meaning [音悴]
+{17} tone [去聲]
+
+{18} zhiyin [披]
+
+{19} zhiyin [向]
+
+{20} zhiyin [憔]
+
+{21} zhiyin [悴]
 
 {22} tone [推][上聲]
 
-{23} meaning [音氊]
+{23} zhiyin [氊]
 
-{24} meaning [音間]
+{24} zhiyin [間]
 
-{25} meaning [音絮]
+{25} zhiyin [絮]
 
-{26} meaning [音旋]
+{26} zhiyin [旋]
 
-{27} meaning [公孫鞅曰以戰去戰雖戰可也以殺去殺雖殺可也]
+{28} zhiyin [鐸]
 
-{28} meaning [音鐸]
+{29} tone [去聲]
 
-{29} meaning [去聲]
+{30} zhiyin [汚]
 
-{30} meaning [音汚]
+{31} zhiyin [秋]
 
-{31} meaning [音秋]
+{32} zhiyin [委]
 
-{32} meaning [音委]
+{33} zhiyin [角]
 
-{33} meaning [音角]
-
-{34} meaning [去聲]
+{34} tone [去聲]

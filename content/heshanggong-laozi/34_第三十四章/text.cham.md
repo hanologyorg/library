@@ -1,6 +1,7 @@
 ---
 id: 34
 title: 第三十四章（任成）
+title-en: Chapter 34: Trusting Completion
 contributors:
   - ref: Laozi
     role: author

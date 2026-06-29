@@ -1,12 +1,17 @@
 ---
 id: 34
 title: 孟子注疏卷七下
+title-en: Mencius Commentary, Scroll 7, Part 2
 contributors:
-  - ref: 趙岐
-    role: annotator
+- ref: A201
+  role: annotator
 date:
   dynasty: 東漢
 genre: prose
+hierarchy:
+  volume: 7
+  subvolume: 下
+  type: volume-marker
 ---
 
 孟子注疏卷七下考證

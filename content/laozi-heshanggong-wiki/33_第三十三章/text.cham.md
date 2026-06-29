@@ -1,6 +1,7 @@
 ---
 id: 33
 title: 第三十三章（辯德）
+title-en: Chapter 33: Distinguishing Virtue
 contributors:
   - ref: Laozi
     role: author
@@ -27,4 +28,3 @@ source:
 {7}不失其所者久，{/7}
 
 {8}死而不亡者壽。{/8}
-

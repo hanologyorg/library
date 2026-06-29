@@ -1,6 +1,7 @@
 ---
 id: 2
 title: 二子學弈
+title-en: Two Boys Learning Go
 contributors:
   - ref: A166
     role: author

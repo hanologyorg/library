@@ -1,6 +1,7 @@
 ---
 id: 23
 title: 第二十三章
+title-en: Chapter 23
 contributors:
   - ref: Laozi
     role: author
@@ -25,4 +26,3 @@ source:
 {6}同於道者，道亦樂得之；同於德者，德亦樂得之；同於失者，失亦樂得之。{/6}
 
 {7}信不足焉，有不信焉。{/7}
-

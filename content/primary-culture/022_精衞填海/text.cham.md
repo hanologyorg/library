@@ -1,6 +1,7 @@
 ---
 id: 22
 title: 精衞填海
+title-en: Jingwei Filling the Sea
 contributors:
   - ref: A102
     role: author

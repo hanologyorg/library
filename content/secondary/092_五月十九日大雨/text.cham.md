@@ -1,6 +1,7 @@
 ---
 id: 92
 title: 五月十九日大雨
+title-en: Heavy Rain on the Nineteenth of the Fifth Month
 contributors:
   - ref: A137
     role: author
@@ -20,8 +21,4 @@ genre: poetry
 
 {1} meaning [震動。司馬相如《上林賦》：「車騎雷起，殷天動地。」]
 
-{2} meaning [
-《易經．乾卦》「九五」：「雲從龍，風從虎。」《說文解字》：
-「龍，鱗蟲之長，能幽能明，能細能巨，能短能長，春分而登天，秋分
-而潛淵。」
-]
+{2} meaning [《易經．乾卦》「九五」：「雲從龍，風從虎。」《說文解字》： 「龍，鱗蟲之長，能幽能明，能細能巨，能短能長，春分而登天，秋分而潛淵。」]

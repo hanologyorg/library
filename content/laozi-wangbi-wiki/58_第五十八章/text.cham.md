@@ -1,6 +1,7 @@
 ---
 id: 58
 title: 第五十八章
+title-en: Chapter 58
 contributors:
   - ref: Laozi
     role: author
@@ -31,4 +32,3 @@ source:
 {9}直而不肆，{/9}
 
 {10}光而不燿。{/10}
-

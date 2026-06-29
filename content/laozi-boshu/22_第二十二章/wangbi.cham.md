@@ -1,9 +1,8 @@
 ---
-type: secondary
 base: text.cham.md
 contributor: A201
-role: commentator
-nature: commentary
+role: annotator
+nature: zhu
 ---
 
 ## 注釋
@@ -18,5 +17,3 @@ nature: commentary
 @verse:0:20:28 commentary [自然之道亦猶樹也，轉多轉遠其根，轉少轉得其本。多則遠其真，故曰惑也；少則得其本，故曰得也。]
 
 {2} commentary [一，少之極也。式，猶則之也。]
-
-{2} commentary []

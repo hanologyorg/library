@@ -1,6 +1,7 @@
 ---
 id: 42
 title: 第四十二章
+title-en: Chapter 42
 contributors:
   - ref: Laozi
     role: author
@@ -17,4 +18,3 @@ source:
 {2}人之所教，我亦教之。{/2}
 
 {3}強梁者不得其死，吾將以為教父。{/3}
-

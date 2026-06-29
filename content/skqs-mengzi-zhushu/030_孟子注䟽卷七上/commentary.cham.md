@@ -1,8 +1,8 @@
 ---
 base: text.cham.md
-contributor: 四庫全書館臣
-role: commentator
-nature: commentary
+contributor: C010
+role: annotator
+nature: shu
 ---
 
 
@@ -21,13 +21,13 @@ nature: commentary
 
 {2} zhiyin [聞][問]
 
-{2} variant [注][同]
+{2} variant action:note [注同]
 
 {2} fanqie upper:於 lower:既 [衣][於既切]
 
 {2} fanqie upper:大 lower:各 [度][大各切]
 
-{2} variant [度][同]
+{2} variant action:note [度同]
 
 {2} tone [竝][去聲]
 
@@ -55,7 +55,7 @@ nature: commentary
 
 {6} fanqie upper:烏 lower:故 [惡][烏故切]
 
-{6} variant [皆][同]
+{6} variant action:note [皆同]
 
 {6} zhiyin [樂][洛]
 
@@ -63,7 +63,7 @@ nature: commentary
 
 {6} fanqie upper:其 lower:丈 [强][其丈切]
 
-{6} variant [注][同]
+{6} variant action:note [注同]
 
 {6} meaning [正義曰此章言人所以安莫若為仁惡而弗去患必及身自上達下而其道一也孟子曰三代之得天下也以仁其失天下也以不仁國之所以廢興存亡者亦然者孟子言夏商周三代之王其所以得天下也以其皆以仁存心為政於天下而得之也三代之中其有以失天下者以其不仁故失之也以至公侯之國所以有廢而不興有興而不廢者亦如三代之得天下也以仁失天下也以不仁也以其皆在於仁道而已天子不仁不保四海諸侯不仁不保社稷卿大夫不仁不保宗廟士庶人不仁不保四體今惡死亡而樂不仁是猶惡醉而强酒者孟子言為天子者不為仁則不能安其四海諸侯不為仁則不能安其社稷卿大夫不為仁則不能安其宗廟士庶人不為仁則不能安其四體四體身之四肢也天子守四海諸侯守社稷卿大夫守宗廟士庶人守其身故各因其所守而言也今天下之人皆知疾惡其死亡而以樂為不仁是若惡其醉酒而以强飲其酒耳亦謂惡濕而居下之意也]
 
@@ -73,7 +73,7 @@ nature: commentary
 
 {8} fanqie upper:下 lower:孟 [張][下孟切]
 
-{8} variant [皆][同]
+{8} variant action:note [皆同]
 
 {8} meaning [正義曰此章言行有不得於人反求於身是為責己之道也孟子曰愛人不親反其仁治人不治反其智至而天下歸之者孟子言愛人而人不親之必吾仁有所未至也故當反己責之治其人而人不治者必吾之智有所未盡也故當反己而責之也禮接於人而人不以禮報答之必吾之敬有所未至也故當反己而責之也凡所行有不得於人者皆當反求諸己而已以其身之所有未至也故當自反而責之盖以身先自治而正之則天下之人皆歸之而服其徳也如顔淵克已而天下歸仁焉是也詩云永言配命自求多福已説於上篇此固不説]
 
@@ -93,7 +93,7 @@ nature: commentary
 
 {14} fanqie upper:呼 lower:報 [好][呼報切]
 
-{14} variant [皆][同]
+{14} variant action:note [皆同]
 
 {14} fanqie upper:直 lower:角 [張][直角切]
 
@@ -107,7 +107,7 @@ nature: commentary
 
 {16} zhiyin [夫][扶]
 
-{16} variant [下][同]
+{16} variant action:note [下同]
 
 {16} fanqie upper:魚 lower:列 [孽][魚列切]
 

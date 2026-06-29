@@ -1,6 +1,7 @@
 ---
 id: 31
 title: 第三十一章（貴左）
+title-en: Chapter 31: Valuing the Left
 contributors:
   - ref: Laozi
     role: author
@@ -44,4 +45,3 @@ boshuTitle: 貴左
 {8}殺人眾，以悲依立之。
 
 戰勝，以喪禮處之。{/8}
-

@@ -1,6 +1,7 @@
 ---
 id: 38
 title: 朱子家訓（節錄）
+title-en: Maxims for the Home by Master Zhu (Excerpt)
 contributors:
   - ref: A171
     role: author

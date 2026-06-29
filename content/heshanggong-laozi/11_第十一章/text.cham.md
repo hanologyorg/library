@@ -1,6 +1,7 @@
 ---
 id: 11
 title: 第十一章（無用）
+title-en: Chapter 11: The Use of Nothing
 contributors:
   - ref: Laozi
     role: author

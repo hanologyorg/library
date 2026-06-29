@@ -1,9 +1,14 @@
 ---
 id: 12
 title: 伯叔父
+title-en: Uncles
 date:
   dynasty: 宋
 genre: prose
+hierarchy:
+  volume: 5
+  chapter: 伯叔父
+  chapterNumber: 3
 ---
 
 禮服兄弟之子猶子也葢聖人縁情制禮非引而進之也

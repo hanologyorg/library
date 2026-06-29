@@ -1,6 +1,7 @@
 ---
 id: 59
 title: 念奴嬌（赤壁懷古）
+title-en: Nian Nu Jiao (Remembering Red Cliff)
 contributors:
   - ref: A041
     role: author
@@ -18,18 +19,14 @@ genre: poetry
 
 {2} meaning [周瑜，字公瑾，三國時吳國的大都督]
 
-{3} meaning [
-三國時喬玄的幼女。喬玄有兩個女兒，皆國色天香。大喬嫁給孫策，
-小喬則嫁給周瑜。《三國志‧吳書‧周瑜傳》：「時喬公兩女，皆國色也。
-策自納大喬，瑜納小喬。」
-]
+{3} meaning [三國時喬玄的幼女。喬玄有兩個女兒，皆國色天香。大喬嫁給孫策， 小喬則嫁給周瑜。《三國志‧吳書‧周瑜傳》：「時喬公兩女，皆國色也。 策自納大喬，瑜納小喬。」]
 
 {4} pron type:hom lang:yue [關；gwaan1]
-{4} pron type:pinyin lang:cmn [ɡuɑ̄n]
+{4} pron type:pinyin lang:cmn [guān]
 {4} meaning [羽扇：用羽毛製成的扇。綸巾：用絲帶製成的頭巾]
 
 {5} pron type:hom lang:yue [場老；coeng4lou5]
-{5} pron type:pinyin lang:cmn [qiɑ́nɡlǔ]
+{5} pron type:pinyin lang:cmn [qiánglǔ]
 {5} meaning [此處借代戰船。檣：船的桅杆。櫓：船槳]
 
 {6} meaning [當日的赤壁戰場]

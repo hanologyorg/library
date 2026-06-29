@@ -1,6 +1,7 @@
 ---
 id: 57
 title: 江雪
+title-en: River Snow
 contributors:
   - ref: A030
     role: author
@@ -12,9 +13,9 @@ genre: poetry
 
 千山鳥飛{1}絕{/1}，
 
-萬{2}徑{3}{/2}人蹤{/3}滅。
+萬{2}徑{/2}{3}人蹤{/3}滅。
 
-孤舟{4}蓑{5}{/4}笠{/5}翁，
+孤舟{4}蓑{/4}{5}笠{/5}翁，
 
 獨釣寒江雪。
 
@@ -38,7 +39,4 @@ genre: poetry
 
 {5} pron type:pinyin lang:cmn [lì]
 
-{5} meaning [
-用竹篾等編成的帽子，可以遮擋雨水和陽
-光。
-]
+{5} meaning [用竹篾等編成的帽子，可以遮擋雨水和陽光。]

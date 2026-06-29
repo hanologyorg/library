@@ -1,9 +1,14 @@
 ---
 id: 7
 title: 守平
+title-en: Preserving Equanimity
 date:
   dynasty: 周
 genre: prose
+hierarchy:
+  volume: 上
+  chapter: 守平
+  chapterNumber: 5
 ---
 
 老子曰尊勢厚利人之所貪比之身則賤故聖人食足以充虚接氣衣足以盖形禦寒適情辭餘不貪得不多積清目不視静耳不聴閉口不言委心不慮棄聰明反太素休精神去知故無好無憎是謂大通除去累莫若未始出其宗何為而不成知養生之和者即不可懸以利通内外之符者不可誘以勢無外之外至大無内之内至貴能知大貴何往不遂

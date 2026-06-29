@@ -1,6 +1,7 @@
 ---
 id: 10
 title: 第十章
+title-en: Chapter 10
 contributors:
   - ref: Laozi
     role: author
@@ -29,4 +30,3 @@ source:
 {8}畜之。{/8}
 
 {9}生而不有，為而不恃，長而不宰，是謂玄德。{/9}
-

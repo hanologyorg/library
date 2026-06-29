@@ -1,6 +1,7 @@
 ---
 id: 8
 title: 歸園田居（其三）
+title-en: Returning to Dwell in the Fields, No. 3
 contributors:
   - ref: A006
     role: author
@@ -12,9 +13,9 @@ genre: poetry
 
 種豆{1}南山{/1}下，草盛豆苗{2}稀{/2}。
 
-{3}晨興{4}{/3}理荒穢{/4}，{5}帶月{6}{/5}荷{/6}鋤歸。
+{3}晨興{/3}{4}理荒穢{/4}，{5}帶月{/5}{6}荷{/6}鋤歸。
 
-道狹草木{7}長{/7}，{8}夕露{9}{/8}霑{/9}我衣；
+道狹草木{7}長{/7}，{8}夕露{/8}{9}霑{/9}我衣；
 
 衣霑{10}不足惜{/10}，但使願{11}無違{/11}。
 
@@ -30,16 +31,13 @@ genre: poetry
 
 {4} meaning [指除掉豆田中的雜草。]
 
-{5} meaning [
-指踏上歸途時，月已升空，它好像總是跟隨在後面，給自己帶
-引着走似的。帶，一作「戴」。
-]
+{5} meaning [指踏上歸途時，月已升空，它好像總是跟隨在後面，給自己帶引着走似的。帶，一作「戴」。]
 
 {6} meaning [扛着。]
 
 {7} pron type:hom lang:yue [場；coeng4]
 
-{7} pron type:pinyin lang:cmn [chɑ́nɡ]
+{7} pron type:pinyin lang:cmn [cháng]
 
 {8} meaning [夜晚的露水。]
 

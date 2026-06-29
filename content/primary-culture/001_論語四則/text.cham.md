@@ -1,6 +1,7 @@
 ---
 id: 1
 title: 論語四則
+title-en: Four Passages from the Analects
 contributors:
   - ref: A148
     role: author

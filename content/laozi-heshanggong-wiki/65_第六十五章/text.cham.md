@@ -1,6 +1,7 @@
 ---
 id: 65
 title: 第六十五章（淳德）
+title-en: Chapter 65: Pure Virtue
 contributors:
   - ref: Laozi
     role: author
@@ -29,4 +30,3 @@ source:
 {8}與物反矣！{/8}
 
 {9}然後乃至於大順。{/9}
-

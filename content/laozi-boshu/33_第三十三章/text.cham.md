@@ -1,6 +1,7 @@
 ---
 id: 33
 title: 第三十三章（盡己）
+title-en: Chapter 33: Exhausting Oneself
 contributors:
   - ref: Laozi
     role: author
@@ -30,4 +31,3 @@ boshuTitle: 盡己
 {4}不失亓所者，久也。
 
 死不忘者，壽也。{/4}
-

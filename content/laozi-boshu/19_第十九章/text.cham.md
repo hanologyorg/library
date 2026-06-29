@@ -1,6 +1,7 @@
 ---
 id: 19
 title: 第十九章（樸素）
+title-en: Chapter 19: Simplicity
 contributors:
   - ref: Laozi
     role: author
@@ -24,4 +25,3 @@ boshuTitle: 樸素
 {4}此三言也，以為文未足，故令之有所屬。{/4}
 
 {5}見素抱樸，少私寡欲，絕學无憂。{/5}
-

@@ -1,6 +1,7 @@
 ---
 id: 40
 title: 更漏子（玉爐香）
+title-en: Geng Lou Zi (Jade Censer Fragrance)
 contributors:
   - ref: A113
     role: author
@@ -24,7 +25,7 @@ genre: poetry
 
 {3} pron type:pinyin lang:cmn [sì]
 
-{3} meaning [華麗的堂舍，此指女子的閨房。思：]
+{3} meaning [華麗的堂舍，此指女子的閨房。思：思念]
 
 {4} meaning [眉毛上描畫的青黛色彩淺淡了]
 

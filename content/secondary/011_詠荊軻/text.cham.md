@@ -1,6 +1,7 @@
 ---
 id: 11
 title: 詠荊軻
+title-en: On Jing Ke
 contributors:
   - ref: A105
     role: author
@@ -36,23 +37,17 @@ genre: poetry
 
 {5} meaning [古代樂器]
 
-{6} meaning [
-我國古代音樂的五聲音階分宮、商、角、徵、羽五個音級，商音
-為五音之一
-]
+{6} meaning [我國古代音樂的五聲音階分宮、商、角、徵、羽五個音級，商音為五音之一]
 
 {7} meaning [五音中的羽音]
 
 {8} meaning [車蓋]
 
+{9} pron type:hom lang:yue [威而；wai1yi4]
 {9} pron type:hom lang:yue [威以；wai1ji5]
-
 {9} pron type:pinyin lang:cmn [wēiyí]
 
-{9} meaning [
-曲折婉轉的樣子，；亦讀作[威而]，
-[wai1yi4]
-]
+{9} meaning [曲折婉轉的樣子。]
 
 {10} meaning [惶懼不安的樣子]
 

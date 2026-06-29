@@ -1,6 +1,7 @@
 ---
 id: 60
 title: 第六十章（居位）
+title-en: Chapter 60: Dwelling in Position
 contributors:
   - ref: Laozi
     role: author

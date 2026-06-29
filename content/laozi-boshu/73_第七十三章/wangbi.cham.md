@@ -1,9 +1,8 @@
 ---
-type: secondary
 base: text.cham.md
 contributor: A201
-role: commentator
-nature: commentary
+role: annotator
+nature: zhu
 ---
 
 ## 注釋
@@ -22,5 +21,3 @@ nature: commentary
 @verse:2:19:24 commentary [處下則物自歸。]
 
 {3} commentary [垂象而見吉凶，先事而設誠，安而不忘危，未召而謀之，故曰，繟然而善謀也。]
-
-{4} commentary []

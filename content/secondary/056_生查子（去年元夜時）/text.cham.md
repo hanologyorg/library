@@ -1,6 +1,7 @@
 ---
 id: 56
 title: 生查子（去年元夜時）
+title-en: Sheng Zha Zi (Last Year on Lantern Night)
 contributors:
   - ref: A038
     role: author

@@ -1,0 +1,23 @@
+---
+id: skqs-shanhaijing
+title: 山海經廣注
+title-en: Broad Commentary on the Classic of Mountains and Seas (Siku Quanshu Edition)
+subtitle: 四庫全書本
+genre: prose
+date:
+  dynasty: 清
+layers:
+  - id: guopu
+    label: 郭璞注
+    shortLabel: 郭
+    contributor: C020
+    role: annotator
+    nature: zhu
+    displayOrder: 1
+  - id: wurenchen
+    label: 吳任臣廣注
+    shortLabel: 吳
+    contributor: C030
+    role: annotator
+    nature: jian
+    displayOrder: 2

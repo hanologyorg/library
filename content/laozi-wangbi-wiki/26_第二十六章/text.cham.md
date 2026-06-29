@@ -1,6 +1,7 @@
 ---
 id: 26
 title: 第二十六章
+title-en: Chapter 26
 contributors:
   - ref: Laozi
     role: author
@@ -19,4 +20,3 @@ source:
 {3}雖有榮觀，燕處超然。{/3}
 
 {4}奈何萬乘之主，而以身輕天下？輕則失本，躁則失君。{/4}
-

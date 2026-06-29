@@ -1,12 +1,15 @@
 ---
 id: 2
 title: 孟子音義序
+title-en: Preface to the Pronunciation and Meaning of Mencius
 contributors:
-  - ref: 趙岐
-    role: annotator
+- ref: A201
+  role: annotator
 date:
   dynasty: 東漢
 genre: prose
+hierarchy:
+  type: supplementary
 ---
 
 {1}︵字位過密　無法显示︶　　孫奭撰{/1}

@@ -1,6 +1,7 @@
 ---
 id: 26
 title: 第二十六章（重德）
+title-en: Chapter 26: Valuing Virtue
 contributors:
   - ref: Laozi
     role: author
@@ -27,4 +28,3 @@ source:
 {7}輕則失臣，{/7}
 
 {8}躁則失君。{/8}
-

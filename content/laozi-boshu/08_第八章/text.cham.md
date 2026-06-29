@@ -1,6 +1,7 @@
 ---
 id: 8
 title: 第八章（治水）
+title-en: Chapter 8: Governing Water
 contributors:
   - ref: Laozi
     role: author
@@ -36,4 +37,3 @@ boshuTitle: 治水
 動善時。{/2}
 
 {3}夫唯不爭，故无尤。{/3}
-

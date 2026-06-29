@@ -1,6 +1,7 @@
 ---
 id: 72
 title: 第七十二章（愛己）
+title-en: Chapter 72: Cherishing Oneself
 contributors:
   - ref: Laozi
     role: author

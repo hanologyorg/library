@@ -1,6 +1,7 @@
 ---
 id: 17
 title: 過故人莊
+title-en: Visiting an Old Friend's Farm
 contributors:
   - ref: A015
     role: author
@@ -22,10 +23,7 @@ genre: poetry
 
 {1} pron type:pinyin lang:cmn [shǔ]
 
-{1} meaning [
-準備。黍：黃粘米。以雞黍為飯菜，是農家盛情待客的象徵。
-黍：
-]
+{1} meaning [準備。黍：黃粘米。以雞黍為飯菜，是農家盛情待客的象徵。 黍：]
 
 {2} meaning [迴環]
 
@@ -33,10 +31,6 @@ genre: poetry
 
 {4} meaning [這裏指窗。場：打穀之處。圃：菜園]
 
-{5} meaning [
-種桑養蠶可以取其繭，種麻可以取其纖維，這都是古代農業解決
-衣着的重要活動。這一句出自陶潛《歸園田居》詩之二：「相見無雜
-言，但道桑麻長。」
-]
+{5} meaning [種桑養蠶可以取其繭，種麻可以取其纖維，這都是古代農業解決衣着的重要活動。這一句出自陶潛《歸園田居》詩之二：「相見無雜言，但道桑麻長。」]
 
 {6} meaning [古代風俗，重陽日飲菊花酒。就菊花：來飲菊花酒]

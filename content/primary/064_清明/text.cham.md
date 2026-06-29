@@ -1,6 +1,7 @@
 ---
 id: 64
 title: 清明
+title-en: Qingming
 contributors:
   - ref: A034
     role: author
@@ -28,7 +29,4 @@ genre: poetry
 
 {3} meaning [請問。]
 
-{4} meaning [
-有人認為這是村莊的名字，也可能是指以「杏花村」為名的酒
-家。
-]
+{4} meaning [有人認為這是村莊的名字，也可能是指以「杏花村」為名的酒家。]

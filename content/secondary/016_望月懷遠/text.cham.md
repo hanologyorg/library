@@ -1,6 +1,7 @@
 ---
 id: 16
 title: 望月懷遠
+title-en: Viewing the Moon, Longing for the Distant
 contributors:
   - ref: A107
     role: author
@@ -18,7 +19,4 @@ genre: poetry
 
 ## 注釋
 
-@title meaning [
-在古代詩歌中，題目中的「懷遠」，往往就是懷念妻子的委婉說
-法
-]
+@title meaning [在古代詩歌中，題目中的「懷遠」，往往就是懷念妻子的委婉說法]

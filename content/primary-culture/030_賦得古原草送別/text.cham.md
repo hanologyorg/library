@@ -1,6 +1,7 @@
 ---
 id: 30
 title: 賦得古原草送別
+title-en: Farewell on the Ancient Grassland
 contributors:
   - ref: A028
     role: author

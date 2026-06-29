@@ -1,6 +1,7 @@
 ---
 id: 37
 title: 第三十七章（為政）
+title-en: Chapter 37: Governing
 contributors:
   - ref: Laozi
     role: author

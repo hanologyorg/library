@@ -1,6 +1,7 @@
 ---
 id: 30
 title: 第三十章（儉武）
+title-en: Chapter 30: Frugal Warfare
 contributors:
   - ref: Laozi
     role: author
@@ -41,4 +42,3 @@ source:
 {14}是謂不道。{/14}
 
 {15}不道早已。{/15}
-

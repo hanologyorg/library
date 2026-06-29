@@ -1,6 +1,7 @@
 ---
 id: 71
 title: 卜算子 詠梅
+title-en: Bu Suan Zi: On the Plum Blossom
 contributors:
   - ref: A117
     role: author
@@ -22,6 +23,8 @@ genre: poetry
 
 {4} pron type:hom lang:yue [輾；nin5]
 
-{4} pron type:pinyin lang:cmn [niɑ̌n]
+{4} pron type:hom lang:yue [展；zin2]
 
-{4} meaning [壓碎。；亦讀作[展]，[zin2]]
+{4} pron type:pinyin lang:cmn [niǎn]
+
+{4} meaning [壓碎。]

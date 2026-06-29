@@ -1,6 +1,7 @@
 ---
 id: 33
 title: 燕詩
+title-en: Poem of the Swallows
 contributors:
   - ref: A028
     role: author

@@ -1,6 +1,7 @@
 ---
 id: 33
 title: 憫農（其二）
+title-en: Sympathy for the Peasants, No. 2
 contributors:
   - ref: A029
     role: author

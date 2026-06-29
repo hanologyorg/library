@@ -1,9 +1,8 @@
 ---
-type: secondary
 base: text.cham.md
 contributor: C002
-role: commentator
-nature: commentary
+role: annotator
+nature: zhu
 ---
 
 ## 注釋
@@ -31,7 +30,7 @@ nature: commentary
 
 {12} commentary [資，用也。人行不善者，聖人猶教導使為善，得以給用也。]
 
-{13} commentary [獨無輔也。不愛其資 無所使也。]
+{13} commentary [獨無輔也。不愛其資無所使也。]
 
 {14} commentary [雖自以為智。言此人乃大迷惑。]
 

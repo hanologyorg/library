@@ -1,6 +1,7 @@
 ---
 id: 63
 title: 第六十三章（无難）
+title-en: Chapter 63: No Difficulty
 contributors:
   - ref: Laozi
     role: author
@@ -44,4 +45,3 @@ boshuTitle: 无難
 {6}是以聖人猶難之，
 
 故終於无難。{/6}
-

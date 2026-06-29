@@ -1,6 +1,7 @@
 ---
 id: 28
 title: 第二十八章（恆德）
+title-en: Chapter 28: Constant Virtue
 contributors:
   - ref: Laozi
     role: author
@@ -36,4 +37,3 @@ boshuTitle: 恆德
 {4}樸散則為器，聖人用則為官長。
 
 夫大制无割。{/4}
-

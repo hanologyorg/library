@@ -1,6 +1,7 @@
 ---
 id: 6
 title: 第六章
+title-en: Chapter 6
 contributors:
   - ref: Laozi
     role: author
@@ -17,3 +18,6 @@ source:
 {2}玄牝之門，是謂天地根。{/2}
 
 {3}綿綿呵若存，用之不勤。{/3}
+
+## 注釋
+

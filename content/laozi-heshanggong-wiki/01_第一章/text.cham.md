@@ -1,6 +1,7 @@
 ---
 id: 1
 title: 第一章（體道）
+title-en: Chapter 1: Embodying the Way
 contributors:
   - ref: Laozi
     role: author
@@ -35,4 +36,3 @@ source:
 {11}玄之又玄，{/11}
 
 {12}眾妙之門。{/12}
-

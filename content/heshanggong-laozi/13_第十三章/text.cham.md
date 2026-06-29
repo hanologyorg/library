@@ -1,6 +1,7 @@
 ---
 id: 13
 title: 第十三章（厭恥）
+title-en: Chapter 13: Rejecting Shame
 contributors:
   - ref: Laozi
     role: author

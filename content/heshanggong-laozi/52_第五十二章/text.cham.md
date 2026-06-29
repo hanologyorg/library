@@ -1,6 +1,7 @@
 ---
 id: 52
 title: 第五十二章（歸元）
+title-en: Chapter 52: Returning to the Origin
 contributors:
   - ref: Laozi
     role: author

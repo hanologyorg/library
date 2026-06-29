@@ -1,6 +1,7 @@
 ---
 id: 61
 title: 鵲橋仙（纖雲弄巧）
+title-en: Que Qiao Xian (Fine Clouds Weave Their Art)
 contributors:
   - ref: A122
     role: author
@@ -26,14 +27,11 @@ genre: poetry
 
 {5} pron type:hom lang:yue [條；tiu4]
 
-{5} pron type:pinyin lang:cmn [tiɑ́o]
+{5} pron type:pinyin lang:cmn [tiáo]
 
-{5} meaning [遙遠的樣子。迢：]
+{5} meaning [遙遠的樣子。迢：遠]
 
-{6} meaning [
-古人據五行，以秋天主金，金風就是秋風。玉露：白露。金
-風玉露都是秋天的象徵
-]
+{6} meaning [古人據五行，以秋天主金，金風就是秋風。玉露：白露。金風玉露都是秋天的象徵]
 
 {7} meaning [不忍回顧]
 

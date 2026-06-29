@@ -1,6 +1,7 @@
 ---
 id: 17
 title: 第十七章
+title-en: Chapter 17
 contributors:
   - ref: Laozi
     role: author
@@ -23,4 +24,3 @@ source:
 {5}信不足焉，有不信焉。{/5}
 
 {6}悠兮其貴言，功成事遂，百姓皆謂：我自然。{/6}
-

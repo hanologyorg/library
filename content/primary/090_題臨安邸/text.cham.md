@@ -1,6 +1,7 @@
 ---
 id: 90
 title: 題臨安邸
+title-en: Inscribed at a Lin'an Residence
 contributors:
   - ref: A046
     role: author
@@ -14,8 +15,6 @@ genre: poetry
 
 暖風{2}熏{/2}得遊人醉，{3}直{/3}把杭州作{4}汴州{/4}。
 
-
-
 ## 注釋
 
 @title meaning [南宋都城，即今浙江省杭州市。]
@@ -28,18 +27,12 @@ genre: poetry
 
 {1} meaning [罷休、停止。]
 
-{2} meaning [
-本指煙或氣味等接觸物體，使之改變顏色或沾上氣味，此處比喻作
-迷惑。
-]
+{2} meaning [本指煙或氣味等接觸物體，使之改變顏色或沾上氣味，此處比喻作迷惑。]
 
 {3} meaning [簡直。]
 
 {4} pron type:hom lang:yue [便；bin6]
 
-{4} pron type:pinyin lang:cmn [biɑ̀n]
+{4} pron type:pinyin lang:cmn [biàn]
 
-{4} meaning [
-北宋都城，即今河南省開封市。
-汴：。
-]
+{4} meaning [北宋都城，即今河南省開封市。汴：汴水。]

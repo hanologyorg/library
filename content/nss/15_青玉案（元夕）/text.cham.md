@@ -1,6 +1,7 @@
 ---
 id: 15
 title: 青玉案（元夕）
+title-en: Green Jade Cup, Lantern Festival
 contributors:
   - ref: A195
     role: author

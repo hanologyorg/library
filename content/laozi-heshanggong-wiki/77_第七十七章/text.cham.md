@@ -1,6 +1,7 @@
 ---
 id: 77
 title: 第七十七章（天道）
+title-en: Chapter 77: The Way of Heaven
 contributors:
   - ref: Laozi
     role: author
@@ -29,4 +30,3 @@ source:
 {8}功成而不處，{/8}
 
 {9}其不欲見賢。{/9}
-

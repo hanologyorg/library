@@ -1,6 +1,7 @@
 ---
 id: 77
 title: 第七十七章
+title-en: Chapter 77
 contributors:
   - ref: Laozi
     role: author
@@ -18,4 +19,3 @@ source:
 {2}損不足以奉有餘。
 孰能有餘以奉天下？唯有道者。
 是以聖人為而不恃，功成而不處，其不欲見賢。{/2}
-

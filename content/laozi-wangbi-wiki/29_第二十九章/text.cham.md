@@ -1,6 +1,7 @@
 ---
 id: 29
 title: 第二十九章
+title-en: Chapter 29
 contributors:
   - ref: Laozi
     role: author
@@ -17,4 +18,3 @@ source:
 {2}不可為也，為者敗之，執者失之。{/2}
 
 {3}故物或行或隨，或歔或吹。或強或羸，或挫或隳。是以聖人去甚，去奢，去泰。{/3}
-

@@ -1,6 +1,7 @@
 ---
 id: 13
 title: 第十三章（寵辱）
+title-en: Chapter 13: Favor and Disgrace
 contributors:
   - ref: Laozi
     role: author
@@ -42,4 +43,3 @@ boshuTitle: 寵辱
 愛以身為天下，
 
 如可以寄天下矣。{/4}
-

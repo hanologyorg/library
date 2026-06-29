@@ -1,6 +1,7 @@
 ---
 id: 72
 title: 破陣子（醉裏挑燈看劍）
+title-en: Po Zhen Zi (Drunk, I Draw My Sword by Lamplight)
 contributors:
   - ref: A126
     role: author
@@ -28,7 +29,7 @@ genre: poetry
 
 {3} pron type:pinyin lang:cmn [huī]
 
-{3} meaning [牛的名字。麾下：部下。炙：烤肉。麾：]
+{3} meaning [牛的名字。麾下：部下。炙：烤肉。麾：指揮]
 
 {4} meaning [瑟，一種彈奏樂器。翻：演奏。塞外聲：邊塞軍中的樂曲]
 

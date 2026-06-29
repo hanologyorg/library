@@ -1,6 +1,7 @@
 ---
 id: 29
 title: 第二十九章（無為）
+title-en: Chapter 29: Non-Action
 contributors:
   - ref: Laozi
     role: author

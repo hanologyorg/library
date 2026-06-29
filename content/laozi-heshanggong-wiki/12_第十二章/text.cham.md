@@ -1,6 +1,7 @@
 ---
 id: 12
 title: 第十二章（檢慾）
+title-en: Chapter 12: Restraining Desire
 contributors:
   - ref: Laozi
     role: author
@@ -27,4 +28,3 @@ source:
 {7}不為目，{/7}
 
 {8}故去彼取此。{/8}
-

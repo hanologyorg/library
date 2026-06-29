@@ -1,6 +1,7 @@
 ---
 id: 67
 title: 一剪梅（紅藕香殘玉簟秋）
+title-en: Yi Jian Mei (Red Lotus Fragrance Fades on the Jade Mat)
 contributors:
   - ref: A125
     role: author
@@ -18,7 +19,7 @@ genre: poetry
 
 {1} pron type:hom lang:yue [恬；tim5]
 
-{1} pron type:pinyin lang:cmn [diɑ̀n]
+{1} pron type:pinyin lang:cmn [diàn]
 
 {1} meaning [形容竹席的華貴。簟：竹席。]
 
@@ -28,7 +29,4 @@ genre: poetry
 
 {4} meaning [錦帛寫的書信]
 
-{5} meaning [
-大雁飛行的時候，有時排作「一」字，有時排作「人」字。相傳
-大雁能傳書信，此句當和上句聯繫起來看
-]
+{5} meaning [大雁飛行的時候，有時排作「一」字，有時排作「人」字。相傳大雁能傳書信，此句當和上句聯繫起來看]

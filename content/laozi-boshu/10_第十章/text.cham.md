@@ -1,6 +1,7 @@
 ---
 id: 10
 title: 第十章（无不為）
+title-en: Chapter 10: Non-Action
 contributors:
   - ref: Laozi
     role: author
@@ -32,4 +33,3 @@ boshuTitle: 无不為
 生而弗有，長而弗宰也。
 
 是謂玄德{/4}
-

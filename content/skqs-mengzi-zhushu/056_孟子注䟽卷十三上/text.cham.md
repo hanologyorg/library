@@ -1,12 +1,17 @@
 ---
 id: 56
 title: 孟子注䟽卷十三上
+title-en: Mencius Commentary, Scroll 13, Part 1
 contributors:
-  - ref: 趙岐
-    role: annotator
+- ref: A201
+  role: annotator
 date:
   dynasty: 東漢
 genre: prose
+hierarchy:
+  volume: 13
+  subvolume: 上
+  type: volume-marker
 ---
 
 孟子注䟽卷十三上考證

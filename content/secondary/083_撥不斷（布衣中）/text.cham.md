@@ -1,6 +1,7 @@
 ---
 id: 83
 title: 撥不斷（布衣中）
+title-en: Bo Bu Duan (Among the Commoners)
 contributors:
   - ref: A132
     role: author
@@ -22,18 +23,15 @@ genre: poetry
 
 {3} pron type:pinyin lang:cmn [shǔ]
 
-{3} meaning [禾稻、黍糜。黍：]
+{3} meaning [禾稻、黍糜。黍：穀物名]
 
-{4} meaning [
-指吳、東晉、宋、齊、梁、陳六個朝代，六朝均以建康（今南
-京）為都
-]
+{4} meaning [指吳、東晉、宋、齊、梁、陳六個朝代，六朝均以建康（今南京）為都]
 
 {5} pron type:hom lang:yue [抽；cau1]
 
 {5} pron type:pinyin lang:cmn [qiū]
 
-{5} meaning [屬於落葉喬木。楸：]
+{5} meaning [屬於落葉喬木。楸：梓樹類]
 
 {6} pron type:hom lang:yue [寵；cung2]
 

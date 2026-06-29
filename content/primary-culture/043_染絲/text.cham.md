@@ -1,6 +1,7 @@
 ---
 id: 43
 title: 染絲
+title-en: Dyeing Silk
 contributors:
   - ref: A173
     role: author

@@ -1,15 +1,19 @@
 ---
 id: 5
 title: 章第四·公正
+title-en: Chapter 4: Fairness and Justice
 contributors:
-  - ref: C004
-    role: author
+- ref: C004
+  role: author
 date:
   dynasty: 唐
 genre: prose
 source:
   textRef: shengui
   relation: section
+hierarchy:
+  chapter: 公正
+  chapterNumber: 4
 ---
 夫公之為道也，在乎不偏不黨。故《{1}書{/1}》曰：「無偏無黨，王道蕩蕩。」
 
@@ -27,14 +31,14 @@ source:
 
 ## 注釋
 
-{1} allusion source:尚書·洪範 [書][《尚書·洪範》。]
+{1} allusion source:shangshu [書][《尚書·洪範》。]
 
-{2} person [祁黃羊][春秋時晉國大夫祁奚，字黃羊。舉賢不避親仇。見《左傳·襄公三年》。]
+{2} person ref:A222 [祁黃羊][春秋時晉國大夫祁奚，字黃羊。舉賢不避親仇。見《左傳·襄公三年》。]
 
-{3} person [管仲][管夷吾（？—前645），齊桓公相，助齊稱霸。]
+{3} person ref:A218 [管仲][管夷吾（？—前645），齊桓公相，助齊稱霸。]
 
-{4} place [齊][春秋時齊國，在今山東一帶。]
+{4} place ref:P009 [齊][春秋時齊國，在今山東一帶。]
 
-{5} person [商鞅][商鞅（約前390—前338），衛國人，秦國變法功臣。後被車裂。]
+{5} person ref:A219 [商鞅][商鞅（約前390—前338），衛國人，秦國變法功臣。後被車裂。]
 
-{6} place [秦][秦國，戰國七雄之一。]
+{6} place ref:P006 [秦][秦國，戰國七雄之一。]

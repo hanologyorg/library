@@ -1,6 +1,7 @@
 ---
 id: 3
 title: 第三章
+title-en: Chapter 3
 contributors:
   - ref: Laozi
     role: author
@@ -23,4 +24,3 @@ source:
 {5}使夫智者不敢為也。{/5}
 
 {6}為無為，則無不治。{/6}
-

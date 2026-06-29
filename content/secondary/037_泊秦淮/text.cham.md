@@ -1,6 +1,7 @@
 ---
 id: 37
 title: 泊秦淮
+title-en: Moored on the Qinhuai River
 contributors:
   - ref: A034
     role: author
@@ -18,10 +19,7 @@ genre: poetry
 
 ## 注釋
 
-{1} meaning [
-秦淮河。源出江蘇溧水縣，流經南京入長江。近酒家：秦淮河兩
-岸多酒店，這裏指泊船之處靠近酒家
-]
+{1} meaning [秦淮河。源出江蘇溧水縣，流經南京入長江。近酒家：秦淮河兩岸多酒店，這裏指泊船之處靠近酒家]
 
 {2} meaning [歌女]
 

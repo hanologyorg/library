@@ -1,6 +1,7 @@
 ---
 id: 15
 title: 詠柳
+title-en: On the Willow
 contributors:
   - ref: A011
     role: author
@@ -10,11 +11,9 @@ date:
 genre: poetry
 ---
 
-{1}碧玉{2}{/1}妝{/2}成一樹高，萬條垂下綠{3}絲縧{/3}。
+{1}碧玉{/1}{2}妝{/2}成一樹高，萬條垂下綠{3}絲縧{/3}。
 
 不知細葉誰裁出，二月春風似剪刀。
-
-
 
 ## 注釋
 
@@ -24,9 +23,6 @@ genre: poetry
 
 {3} pron type:hom lang:yue [滔；tou1]
 
-{3} pron type:pinyin lang:cmn [tɑ̄o]
+{3} pron type:pinyin lang:cmn [tāo]
 
-{3} meaning [
-絲帶。
-縧：。
-]
+{3} meaning [絲帶。縧：絲織的帶子。]

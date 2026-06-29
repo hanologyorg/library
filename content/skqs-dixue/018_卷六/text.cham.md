@@ -1,9 +1,13 @@
 ---
 id: 18
 title: 卷六
+title-en: Scroll Six
 date:
   dynasty: 宋
 genre: prose
+hierarchy:
+  volume: 6
+  type: content
 ---
 
 欽定四庫全書

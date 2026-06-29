@@ -1,6 +1,7 @@
 ---
 id: 30
 title: 出塞
+title-en: Beyond the Frontier
 contributors:
   - ref: A017
     role: author
@@ -14,9 +15,9 @@ genre: poetry
 
 萬里{3}長征{/3}人未{4}還{/4}。
 
-但使{5}龍城{6}{/5}飛將{/6}在，
+但使{5}龍城{/5}{6}飛將{/6}在，
 
-{7}不教{8}{/7}胡馬{9}{/8}度{10}{/9}陰山{/10}。
+{7}不教{/7}{8}胡馬{/8}{9}度{/9}{10}陰山{/10}。
 
 
 
@@ -24,10 +25,7 @@ genre: poetry
 
 @title meaning [到邊防戍守。塞：邊境上險要的地方。]
 
-{1} meaning [
-關塞仍在，朝代已非。故明月前用秦，關塞前用漢。
-關：在交通險要或邊境出入的地方設置的守衛處所。
-]
+{1} meaning [關塞仍在，朝代已非。故明月前用秦，關塞前用漢。 關：在交通險要或邊境出入的地方設置的守衛處所。]
 
 {2} meaning [在交通險要或邊境出入的地方設置的守衛處所。]
 
@@ -37,14 +35,11 @@ genre: poetry
 
 {5} meaning [漢時匈奴地名。]
 
-{6} meaning [
-指漢代名將李廣。他英勇善戰，曾深入匈奴腹地龍城，匈奴稱他
-為「飛將軍」。
-]
+{6} meaning [指漢代名將李廣。他英勇善戰，曾深入匈奴腹地龍城，匈奴稱他為「飛將軍」。]
 
 {7} pron type:hom lang:yue [郊；gaau1]
 
-{7} pron type:pinyin lang:cmn [jiɑ̄o]
+{7} pron type:pinyin lang:cmn [jiāo]
 
 {7} meaning [不讓。]
 

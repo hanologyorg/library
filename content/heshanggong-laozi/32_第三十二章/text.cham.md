@@ -1,6 +1,7 @@
 ---
 id: 32
 title: 第三十二章（聖德）
+title-en: Chapter 32: Sage Virtue
 contributors:
   - ref: Laozi
     role: author

@@ -1,6 +1,7 @@
 ---
 id: 57
 title: 第五十七章
+title-en: Chapter 57
 contributors:
   - ref: Laozi
     role: author
@@ -21,4 +22,3 @@ source:
 {4}法令滋彰，盜賊多有。{/4}
 
 {5}故聖人云﹕「我無為而民自化，我好靜而民自正，我無事而民自富，我無欲而民自樸。」{/5}
-

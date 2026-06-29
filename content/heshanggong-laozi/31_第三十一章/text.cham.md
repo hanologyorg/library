@@ -1,6 +1,7 @@
 ---
 id: 31
 title: 第三十一章（偃武）
+title-en: Chapter 31: Laying Down Arms
 contributors:
   - ref: Laozi
     role: author

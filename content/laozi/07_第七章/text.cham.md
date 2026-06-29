@@ -1,6 +1,7 @@
 ---
 id: 7
 title: 第七章
+title-en: Chapter 7
 contributors:
   - ref: Laozi
     role: author
@@ -19,3 +20,6 @@ source:
 {3}是以聖人後其身而身先，外其身而身存。{/3}
 
 {4}不以其無私與，故能成其私。{/4}
+
+## 注釋
+

@@ -1,6 +1,7 @@
 ---
 id: 1
 title: 第一章
+title-en: Chapter 1
 contributors:
   - ref: Laozi
     role: author
@@ -23,3 +24,6 @@ source:
 {5}两者同出，異名同謂。{/5}
 
 {6}玄之又玄，眾妙之門。{/6}
+
+## 注釋
+

@@ -1,6 +1,7 @@
 ---
 id: 112
 title: 大同與小康
+title-en: The Great Harmony and the Small Tranquility
 contributors:
   - ref: A153
     role: author

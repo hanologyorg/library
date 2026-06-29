@@ -1,6 +1,7 @@
 ---
 id: 52
 title: 漁家傲（塞下秋來風景異）
+title-en: Yu Jia Ao (Autumn Comes to the Frontier)
 contributors:
   - ref: A119
     role: author
@@ -20,15 +21,9 @@ genre: poetry
 
 {2} meaning [范仲淹是江南人，他看到的延州秋景，自然與江南不同]
 
-{3} meaning [
-衡陽在湖南，縣南有回雁峰，據說大雁秋天飛到這裏，就不再
-南飛，等第二年春天再北歸
-]
+{3} meaning [衡陽在湖南，縣南有回雁峰，據說大雁秋天飛到這裏，就不再南飛，等第二年春天再北歸]
 
-{4} meaning [
-邊塞之地的各種獨特的聲音，如戰馬嘶鳴、軍器碰撞、狂風怒吼
-等
-]
+{4} meaning [邊塞之地的各種獨特的聲音，如戰馬嘶鳴、軍器碰撞、狂風怒吼等]
 
 {5} meaning [號角]
 
@@ -38,12 +33,8 @@ genre: poetry
 
 {8} pron type:hom lang:yue [煙；jin1]
 
-{8} pron type:pinyin lang:cmn [yɑ̄n]
+{8} pron type:pinyin lang:cmn [yān]
 
-{8} meaning [
-東漢時竇憲大敗匈奴，出塞追擊三千餘里，至燕然山，刻石
-紀功而還。這裏是說自己在這裏為朝廷防禦邊患，還沒有立功。
-燕：
-]
+{8} meaning [東漢時竇憲大敗匈奴，出塞追擊三千餘里，至燕然山，刻石紀功而還。這裏是說自己在這裏為朝廷防禦邊患，還沒有立功。 燕：]
 
 {9} meaning [羌笛]

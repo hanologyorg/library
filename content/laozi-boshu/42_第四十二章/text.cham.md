@@ -1,6 +1,7 @@
 ---
 id: 42
 title: 第四十二章（中和）
+title-en: Chapter 42: Centrality and Harmony
 contributors:
   - ref: Laozi
     role: author
@@ -40,4 +41,3 @@ boshuTitle: 中和
 {5}故強良者不得死。
 
 我將以為學父。{/5}
-

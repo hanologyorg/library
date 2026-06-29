@@ -1,6 +1,7 @@
 ---
 id: 23
 title: 第二十三章（同道）
+title-en: Chapter 23: Same as the Way
 contributors:
   - ref: Laozi
     role: author
@@ -36,4 +37,3 @@ boshuTitle: 同道
 {5}同於德者，道亦德之。
 
 同於失者，道亦失之。{/5}
-

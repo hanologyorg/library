@@ -1,6 +1,7 @@
 ---
 id: 78
 title: 第七十八章（水德）
+title-en: Chapter 78: The Virtue of Water
 contributors:
   - ref: Laozi
     role: author
@@ -32,4 +33,3 @@ boshuTitle: 水德
 受邦之不祥，是謂天下之王。{/3}
 
 {4}正言若反。{/4}
-

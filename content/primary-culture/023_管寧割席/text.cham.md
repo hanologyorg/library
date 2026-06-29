@@ -1,6 +1,7 @@
 ---
 id: 23
 title: 管寧割席
+title-en: Guan Ning Cuts the Mat
 contributors:
   - ref: A102
     role: author

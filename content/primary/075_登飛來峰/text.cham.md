@@ -1,6 +1,7 @@
 ---
 id: 75
 title: 登飛來峰
+title-en: Ascending Feilai Peak
 contributors:
   - ref: A040
     role: author
@@ -20,9 +21,6 @@ genre: poetry
 
 {1} meaning [古代八尺為尋。千尋極言其高，是誇張的說法。]
 
-{2} meaning [
-古人常用「浮雲蔽日」來比喻奸臣進讒言蒙蔽皇帝、
-陷害賢臣，王安石偏唱反調，表示自己站得高看得遠，不怕譏評。
-]
+{2} meaning [古人常用「浮雲蔽日」來比喻奸臣進讒言蒙蔽皇帝、 陷害賢臣，王安石偏唱反調，表示自己站得高看得遠，不怕譏評。]
 
 {3} meaning [由於、因為。]

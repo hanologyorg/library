@@ -1,6 +1,7 @@
 ---
 id: 6
 title: 第六章（成象）
+title-en: Chapter 6: Completing the Image
 contributors:
   - ref: Laozi
     role: author
@@ -21,4 +22,3 @@ source:
 {4}綿綿若存，{/4}
 
 {5}用之不勤。{/5}
-

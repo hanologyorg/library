@@ -1,6 +1,7 @@
 ---
 id: 59
 title: 近試上張籍水部
+title-en: To Water Bureau Director Zhang Ji Before the Exam
 contributors:
   - ref: A032
     role: author

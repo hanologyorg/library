@@ -1,15 +1,19 @@
 ---
 id: 6
 title: 篇第四·審官
+title-en: Part Four: Evaluating Officials
 contributors:
-  - ref: C003
-    role: author
+- ref: C003
+  role: author
 date:
   dynasty: 唐
 genre: prose
 source:
   textRef: difan
   relation: section
+hierarchy:
+  chapter: 審官
+  chapterNumber: 4
 ---
 夫{1}設官分職{/1}，所以闡化宣風。故明主之任人，如巧匠之制木，直者以為轅，曲者以為輪；長者以為棟梁，短者以為栱角。無曲直長短，各有所施。明主之任人，亦由是也。智者取其謀，愚者取其力；勇者取其威，怯者取其慎，無智、愚、勇、怯，兼而用之。故良匠無棄材，明主無棄士。不以一惡忘其善；勿以小瑕掩其功。割政分機，盡其所有。然則{2}函牛之鼎{/2}，不可處以烹雞；捕鼠之貍，不可使以搏獸；一鈞之器，不能容以{3}江漢{/3}之流；百石之車，不可滿以{4}斗筲{/4}之粟。何則大非小之量，輕非重之宜。
 
@@ -21,9 +25,9 @@ source:
 
 {1} meaning [設官分職][設立官職、分配職責，以推行教化。此為全篇主旨。]
 
-{2} allusion source:呂氏春秋 [函牛之鼎][能容牛的大鼎，喻大才不可小用。見《呂氏春秋》。]
+{2} allusion source:lvshichunqiu [函牛之鼎][能容牛的大鼎，喻大才不可小用。見《呂氏春秋》。]
 
-{3} place [江漢][長江與漢水，喻水量之大。]
+{3} place ref:P017 [江漢][長江與漢水，喻水量之大。]
 
 {4} meaning [斗筲][斗與筲皆小量器，喻才識淺陋。語出《論語·子路》。]
 
@@ -31,4 +35,4 @@ source:
 
 {6} meaning [溟渤][大海。溟為深海，渤為渤海，泛指汪洋。]
 
-{7} allusion source:尚書 [雲則哲惟難][語出《尚書·皋陶謨》：「知人則哲，惟帝其難之。」謂知人善任最為困難。]
+{7} allusion source:shangshu [雲則哲惟難][語出《尚書·皋陶謨》：「知人則哲，惟帝其難之。」謂知人善任最為困難。]

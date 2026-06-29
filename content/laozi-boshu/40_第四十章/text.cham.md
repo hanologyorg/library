@@ -1,6 +1,7 @@
 ---
 id: 40
 title: 第四十章（反復）
+title-en: Chapter 40: Reversal
 contributors:
   - ref: Laozi
     role: author
@@ -22,4 +23,3 @@ boshuTitle: 反復
 {2}天下之物生於有。
 
 有，生於无。{/2}
-

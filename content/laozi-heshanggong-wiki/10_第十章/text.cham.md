@@ -1,6 +1,7 @@
 ---
 id: 10
 title: 第十章（能為）
+title-en: Chapter 10: Capable Action
 contributors:
   - ref: Laozi
     role: author
@@ -45,4 +46,3 @@ source:
 {16}長而不宰，{/16}
 
 {17}是謂玄德。{/17}
-

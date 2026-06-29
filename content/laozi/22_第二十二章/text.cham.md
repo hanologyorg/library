@@ -1,6 +1,7 @@
 ---
 id: 22
 title: 第二十二章
+title-en: Chapter 22
 contributors:
   - ref: Laozi
     role: author
@@ -21,3 +22,6 @@ source:
 {4}夫唯不爭，故天下莫能與之爭。{/4}
 
 {5}古之所謂曲則全者，豈虛言哉！誠全而歸之。{/5}
+
+## 注釋
+

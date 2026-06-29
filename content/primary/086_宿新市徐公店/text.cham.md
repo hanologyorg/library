@@ -1,6 +1,7 @@
 ---
 id: 86
 title: 宿新市徐公店
+title-en: Staying at Xu's Inn in Xinshi
 contributors:
   - ref: A043
     role: author
@@ -10,7 +11,7 @@ date:
 genre: poetry
 ---
 
-{1}籬落{2}{/1}疏疏{3}{/2}一徑深{/3}，樹頭花落未成{4}陰{/4}。
+{1}籬落{/1}{2}疏疏{/2}{3}一徑深{/3}，樹頭花落未成{4}陰{/4}。
 
 兒童{5}急走{/5}追黃蝶，飛入菜花無處尋。
 

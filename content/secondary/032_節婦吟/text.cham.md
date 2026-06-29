@@ -1,6 +1,7 @@
 ---
 id: 32
 title: 節婦吟
+title-en: Song of the Faithful Wife
 contributors:
   - ref: A111
     role: author
@@ -22,23 +23,15 @@ genre: poetry
 
 {1} meaning [婉曲而深厚的情意]
 
+{2} pron type:hom lang:yue [如；jyu4]
 {2} pron type:pinyin lang:cmn [rú]
 
-{2} meaning [
-「襦」是短衣或短襖，「羅襦」便是綢製的短衣。襦：○粵[如]，
-[jyu4]
-]
+{2} meaning [「襦」是短衣或短襖，「羅襦」便是綢製的短衣。]
 
-{3} meaning [
-「苑」是古時養禽獸或植林木的地方，多指帝王或貴族的園林。
-「連苑」是連接着園林，整句的意思是家裏的高樓連着一片園林而建
-]
+{3} meaning [「苑」是古時養禽獸或植林木的地方，多指帝王或貴族的園林。 「連苑」是連接着園林，整句的意思是家裏的高樓連着一片園林而建]
 
 {4} meaning [古代女子對丈夫的稱呼]
 
 {5} meaning [秦漢時的宮廷侍衛官，因值勤時手持戟，故有這樣的名稱]
 
-{6} meaning [
-即漢代的明光宮。明光宮是漢武帝為求仙而起的宮殿，位置在長
-安城的北面
-]
+{6} meaning [即漢代的明光宮。明光宮是漢武帝為求仙而起的宮殿，位置在長安城的北面]

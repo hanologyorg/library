@@ -1,6 +1,7 @@
 ---
 id: 36
 title: 獨坐敬亭山
+title-en: Sitting Alone at Jingting Mountain
 contributors:
   - ref: A018
     role: author

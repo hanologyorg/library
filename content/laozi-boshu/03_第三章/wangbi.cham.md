@@ -1,9 +1,8 @@
 ---
-type: secondary
 base: text.cham.md
 contributor: A201
-role: commentator
-nature: commentary
+role: annotator
+nature: zhu
 ---
 
 ## 注釋
@@ -16,5 +15,3 @@ nature: commentary
 @verse:2:0:7 commentary [守其真也。]
 
 {3} commentary [知者謂知為也。]
-
-{3} commentary []

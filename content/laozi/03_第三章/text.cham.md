@@ -1,6 +1,7 @@
 ---
 id: 3
 title: 第三章
+title-en: Chapter 3
 contributors:
   - ref: Laozi
     role: author
@@ -23,3 +24,6 @@ source:
 {5}恆使民無知無欲也。{/5}
 
 {6}使夫知不敢弗為而已，則無不治矣。{/6}
+
+## 注釋
+

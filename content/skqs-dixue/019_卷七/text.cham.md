@@ -1,9 +1,13 @@
 ---
 id: 19
 title: 卷七
+title-en: Scroll Seven
 date:
   dynasty: 宋
 genre: prose
+hierarchy:
+  volume: 7
+  type: content
 ---
 
 欽定四庫全書

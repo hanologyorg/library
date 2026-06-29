@@ -1,6 +1,7 @@
 ---
 id: 39
 title: 第三十九章（法本）
+title-en: Chapter 39: The Foundation of Law
 contributors:
   - ref: Laozi
     role: author
@@ -53,4 +54,3 @@ source:
 {20}故致數車無車，{/20}
 
 {21}不欲琭琭如玉，落落如石。{/21}
-

@@ -1,6 +1,7 @@
 ---
 id: 37
 title: 贈汪倫
+title-en: To Wang Lun
 contributors:
   - ref: A018
     role: author
@@ -20,7 +21,4 @@ genre: poetry
 
 {1} meaning [將要]
 
-{2} meaning [
-當時民間一種歌唱方式。歌者牽手，一邊用腳打着節拍，一邊唱
-歌。
-]
+{2} meaning [當時民間一種歌唱方式。歌者牽手，一邊用腳打着節拍，一邊唱歌。]

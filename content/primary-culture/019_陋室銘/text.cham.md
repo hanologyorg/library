@@ -1,6 +1,7 @@
 ---
 id: 19
 title: 陋室銘
+title-en: Inscription on a Humble Dwelling
 contributors:
   - ref: A027
     role: author

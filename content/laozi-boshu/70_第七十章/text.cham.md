@@ -1,6 +1,7 @@
 ---
 id: 70
 title: 第七十章（懷玉）
+title-en: Chapter 70: Cherishing Jade
 contributors:
   - ref: Laozi
     role: author
@@ -34,4 +35,3 @@ boshuTitle: 懷玉
 {3}知我者希，則我貴矣。
 
 是以聖人被褐而懷玉。{/3}
-

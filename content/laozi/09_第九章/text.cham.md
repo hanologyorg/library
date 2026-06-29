@@ -1,6 +1,7 @@
 ---
 id: 9
 title: 第九章
+title-en: Chapter 9
 contributors:
   - ref: Laozi
     role: author
@@ -21,3 +22,6 @@ source:
 {4}富貴而驕，自遺其咎。{/4}
 
 {5}功遂身退，天之道也。{/5}
+
+## 注釋
+
