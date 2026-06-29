@@ -1,6 +1,7 @@
 ---
 id: 78
 title: 第七十八章（任信）
+title-en: Chapter 78: Trusting Faith
 contributors:
   - ref: Laozi
     role: author

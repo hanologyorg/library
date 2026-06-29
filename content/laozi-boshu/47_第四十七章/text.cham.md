@@ -1,6 +1,7 @@
 ---
 id: 47
 title: 第四十七章（知天下）
+title-en: Chapter 47: Knowing the World
 contributors:
   - ref: Laozi
     role: author
@@ -28,4 +29,3 @@ boshuTitle: 知天下
 不見而名。
 
 弗為而成。{/3}
-

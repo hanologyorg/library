@@ -1,9 +1,8 @@
 ---
-type: secondary
 base: text.cham.md
 contributor: A201
-role: commentator
-nature: commentary
+role: annotator
+nature: zhu
 ---
 
 ## 注釋
@@ -18,5 +17,3 @@ nature: commentary
 @verse:1:40:49 commentary [以有窮而莅國，非能有國也。]
 
 @verse:1:51:60 commentary [國之所以安謂之母，重積德是唯圖其根，然後營末，乃得其終也。]
-
-{3} commentary []

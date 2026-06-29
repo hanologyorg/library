@@ -1,6 +1,7 @@
 ---
 id: 80
 title: 第八十章（安居）
+title-en: Chapter 80: Dwelling in Peace
 contributors:
   - ref: Laozi
     role: author
@@ -40,4 +41,3 @@ boshuTitle: 安居
 雞狗之聲相聞。
 
 民至老死，不相往來。{/4}
-

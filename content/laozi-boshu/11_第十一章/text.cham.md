@@ -1,6 +1,7 @@
 ---
 id: 11
 title: 第十一章（玄中）
+title-en: Chapter 11: The Mysterious Center
 contributors:
   - ref: Laozi
     role: author
@@ -30,4 +31,3 @@ boshuTitle: 玄中
 {4}故有之以為利，
 
 无之以為用。{/4}
-

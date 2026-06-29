@@ -1,6 +1,7 @@
 ---
 id: 25
 title: 曾子殺豬
+title-en: Zengzi Slaughters a Pig
 contributors:
   - ref: A102
     role: author

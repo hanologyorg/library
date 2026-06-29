@@ -1,6 +1,7 @@
 ---
 id: 68
 title: 醉花陰（薄霧濃雲愁永晝）
+title-en: Zui Hua Yin (Thin Fog, Thick Clouds, Sorrow Through the Day)
 contributors:
   - ref: A125
     role: author
@@ -12,7 +13,7 @@ genre: poetry
 
 涼初透。{6}東籬{/6}把酒黃昏後，有{7}暗香{/7}盈袖。莫道不{8}銷魂{/8}，簾捲
 
-西風，人比{10}黃花{/10}瘦。
+西風，人比{9}黃花{/9}瘦。
 
 ## 注釋
 
@@ -26,13 +27,10 @@ genre: poetry
 
 {5} meaning [紗做的帳子]
 
-{6} meaning [
-陶淵明《飲酒》中寫道：「採菊東籬下，悠然見南山。」後就用
-「東籬」指賞菊之處
-]
+{6} meaning [陶淵明《飲酒》中寫道：「採菊東籬下，悠然見南山。」後就用 「東籬」指賞菊之處]
 
 {7} meaning [指菊花散發的幽香]
 
 {8} meaning [形容非常愁苦]
 
-{10} meaning [菊花]
+{9} meaning [菊花]

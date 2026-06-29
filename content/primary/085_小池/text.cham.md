@@ -1,6 +1,7 @@
 ---
 id: 85
 title: 小池
+title-en: The Little Pool
 contributors:
   - ref: A043
     role: author
@@ -10,7 +11,7 @@ date:
 genre: poetry
 ---
 
-{1}泉眼{/1}無聲{2}惜{3}{/2}細流{/3}，
+{1}泉眼{/1}無聲{2}惜{/2}{3}細流{/3}，
 
 {4}樹陰{/4}照水愛{5}晴柔{/5}。
 
@@ -36,6 +37,6 @@ genre: poetry
 
 {7} pron type:hom lang:yue [尚；soeng6]
 
-{7} pron type:pinyin lang:cmn [shɑ̀nɡ]
+{7} pron type:pinyin lang:cmn [shàng]
 
 {7} meaning [在上面。]

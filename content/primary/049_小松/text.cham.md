@@ -1,6 +1,7 @@
 ---
 id: 49
 title: 小松
+title-en: The Little Pine
 contributors:
   - ref: A025
     role: author
@@ -28,6 +29,6 @@ genre: poetry
 
 {5} pron type:hom lang:yue [掌；zoeng2]
 
-{5} pron type:pinyin lang:cmn [zhɑ̌nɡ]
+{5} pron type:pinyin lang:cmn [zhǎng]
 
 {5} meaning [生長，。]

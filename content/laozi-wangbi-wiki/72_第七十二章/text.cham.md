@@ -1,6 +1,7 @@
 ---
 id: 72
 title: 第七十二章
+title-en: Chapter 72
 contributors:
   - ref: Laozi
     role: author
@@ -23,4 +24,3 @@ source:
 {5}自愛不自貴；{/5}
 
 {6}故去彼取此。{/6}
-

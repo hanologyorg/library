@@ -1,6 +1,7 @@
 ---
 id: 26
 title: 第二十六章（輜重）
+title-en: Chapter 26: Heavy Baggage
 contributors:
   - ref: Laozi
     role: author
@@ -24,4 +25,3 @@ boshuTitle: 輜重
 {4}若若何萬乘之王，而以身巠於天下。{/4}
 
 {5}巠則失本，趮則失君。{/5}
-

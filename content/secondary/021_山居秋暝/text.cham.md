@@ -1,6 +1,7 @@
 ---
 id: 21
 title: 山居秋暝
+title-en: Autumn Evening in the Mountains
 contributors:
   - ref: A016
     role: author
@@ -28,7 +29,4 @@ genre: poetry
 {4} pron type:pinyin lang:cmn [xiē]
 {4} meaning [凋謝]
 
-{5} meaning [
-原指貴族子弟，這裏指隱士。《楚辭‧招隱士》：「王孫遊兮不歸，
-春草生兮萋萋。」「王孫兮歸來，山中兮不可以久留。」這裏反用其意
-]
+{5} meaning [原指貴族子弟，這裏指隱士。《楚辭‧招隱士》：「王孫遊兮不歸， 春草生兮萋萋。」「王孫兮歸來，山中兮不可以久留。」這裏反用其意]

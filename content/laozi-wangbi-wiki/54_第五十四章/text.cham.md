@@ -1,6 +1,7 @@
 ---
 id: 54
 title: 第五十四章
+title-en: Chapter 54
 contributors:
   - ref: Laozi
     role: author
@@ -25,4 +26,3 @@ source:
 {6}以天下觀天下。{/6}
 
 {7}吾何以知天下然哉？以此。{/7}
-

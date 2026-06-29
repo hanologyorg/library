@@ -1,14 +1,14 @@
 ---
 base: text.cham.md
-contributor: 四庫全書館臣
-role: commentator
-nature: commentary
+contributor: C010
+role: annotator
+nature: shu
 ---
 
 
 
 ## 注釋
 
-{1} meaning [火乎切]
+{1} fanqie upper:火 lower:乎 [音][火乎切]
 
-{2} meaning [音旁]
+{2} zhiyin [旁]

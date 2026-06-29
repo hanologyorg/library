@@ -1,6 +1,7 @@
 ---
 id: 13
 title: 月下獨酌（其一）
+title-en: Drinking Alone by Moonlight, No. 1
 contributors:
   - ref: A193
     role: author

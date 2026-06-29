@@ -1,6 +1,7 @@
 ---
 id: 56
 title: 第五十六章
+title-en: Chapter 56
 contributors:
   - ref: Laozi
     role: author
@@ -31,4 +32,3 @@ source:
 {9}不可得而貴，不可得而賤。{/9}
 
 {10}故為天下貴。{/10}
-

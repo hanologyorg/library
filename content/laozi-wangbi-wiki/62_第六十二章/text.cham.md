@@ -1,6 +1,7 @@
 ---
 id: 62
 title: 第六十二章
+title-en: Chapter 62
 contributors:
   - ref: Laozi
     role: author
@@ -27,4 +28,3 @@ source:
 {7}雖有拱璧以先駟馬，不如坐進此道。{/7}
 
 {8}古之所以貴此道者何？不曰以求得，有罪以免邪？故為天下貴。{/8}
-

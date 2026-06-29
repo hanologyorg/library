@@ -1,6 +1,7 @@
 ---
 id: 46
 title: 和子由澠池懷舊
+title-en: Matching Ziyu's Poem on Nostalgia at Mianchi
 contributors:
   - ref: A041
     role: author
@@ -26,19 +27,12 @@ genre: poetry
 
 {3} meaning [大雁。雪泥：泥上的雪]
 
-{4} meaning [
-據蘇轍原詩自注：「昔與子瞻應舉，過宿縣中寺舍，題老僧奉閑
-之壁。」老僧即指奉閑
-]
+{4} meaning [據蘇轍原詩自注：「昔與子瞻應舉，過宿縣中寺舍，題老僧奉閑之壁。」老僧即指奉閑]
 
 {5} meaning [佛塔。僧人死後，建塔安置其骨灰]
 
+{6} pron type:hom lang:yue [展；zin2]
 {6} pron type:hom lang:yue [茧；gin2]
+{6} pron type:pinyin lang:cmn [jiǎn]
 
-{6} pron type:pinyin lang:cmn [jiɑ̌n]
-
-{6} meaning [
-蘇軾自注：「往歲，馬死於二陵（按即崤山，在澠池西），騎驢
-至澠池。」 蹇驢即跛腳的驢。蹇：，亦讀作[展]，
-[zin2]；。嘶：
-]
+{6} meaning [蘇軾自注：「往歲，馬死於二陵（按即崤山，在澠池西），騎驢至澠池。」 蹇驢即跛腳的驢。嘶：]

@@ -1,6 +1,7 @@
 ---
 id: 79
 title: 第七十九章（右介）
+title-en: Chapter 79: The Right Guarantor
 contributors:
   - ref: Laozi
     role: author
@@ -26,4 +27,3 @@ boshuTitle: 右介
 {3}故有德司介，无德司徹。{/3}
 
 {4}夫天道无親，恆與善人。{/4}
-

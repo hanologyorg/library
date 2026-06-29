@@ -1,6 +1,7 @@
 ---
 id: 72
 title: 第七十二章（畏畏）
+title-en: Chapter 72: Fearing Fear
 contributors:
   - ref: Laozi
     role: author
@@ -32,4 +33,3 @@ boshuTitle: 畏畏
 自愛而不自貴也。
 
 故去彼取此。{/3}
-

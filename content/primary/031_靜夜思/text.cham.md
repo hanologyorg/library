@@ -1,6 +1,7 @@
 ---
 id: 31
 title: 靜夜思
+title-en: Thoughts on a Still Night
 contributors:
   - ref: A018
     role: author

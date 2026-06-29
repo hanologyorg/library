@@ -1,6 +1,7 @@
 ---
 id: 22
 title: 第二十二章（益謙）
+title-en: Chapter 22: Increasing Humility
 contributors:
   - ref: Laozi
     role: author
@@ -39,4 +40,3 @@ source:
 {13}古之所謂曲則全者，豈虛言哉。{/13}
 
 {14}誠全而歸之。{/14}
-

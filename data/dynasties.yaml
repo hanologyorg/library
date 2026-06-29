@@ -2,6 +2,11 @@
   code: '01'
   start: null
   end: null
+上古:
+  code: '00'
+  start: null
+  end: null
+  note: 傳說時代，三皇五帝以前
 夏:
   code: '02'
   start: null
@@ -10,51 +15,136 @@
   code: '03'
   start: -1300
   end: -1075
+商末:
+  code: '03e'
+  start: -1075
+  end: -1046
+  parent: 商
+  note: 商朝末期
+夏商:
+  code: '02+03'
+  start: null
+  end: -1046
+  note: 夏朝與商朝統稱
+周:
+  code: '04+05'
+  start: -1046
+  end: -256
+  note: 統稱。精確引用請用西周或東周。
 西周:
   code: '04'
   start: -1046
   end: -781
-东周:
+東周:
   code: '05'
   start: -770
   end: -314
+春秋:
+  code: CQ
+  start: -722
+  end: -481
+  parent: 東周
+  note: 東周前期
+戰國:
+  code: ZG
+  start: -475
+  end: -221
+  parent: 東周
+  note: 東周後期
+先秦:
+  code: XQ
+  start: null
+  end: -221
+  note: 秦統一以前
 秦:
   code: '06'
   start: -306
   end: -209
-西汉:
+秦末:
+  code: '06e'
+  start: -221
+  end: -209
+  parent: 秦
+  note: 秦朝末期
+漢:
+  code: '07+08'
+  start: -206
+  end: 220
+  note: 統稱。精確引用請用西漢或東漢。
+西漢:
   code: '07'
   start: -206
   end: 23
-东汉:
+東漢:
   code: 08
   start: 25
   end: 220
-魏:
-  code: 09
+漢末:
+  code: 08e
+  start: 184
+  end: 220
+  parent: 東漢
+  note: 東漢末期（黃巾之亂至漢亡）
+三國:
+  code: '09+10+11'
+  start: 220
+  end: 277
+  note: 魏、蜀漢、吳並立時期
+三國（魏）:
+  code: '09'
+  parent: 三國
   start: 220
   end: 264
-蜀汉:
+魏:
+  code: '09'
+  start: 220
+  end: 264
+蜀漢:
   code: '10'
   start: 221
   end: 263
-吴:
+三國（蜀）:
+  code: '10'
+  parent: 三國
+  start: 221
+  end: 263
+吳:
   code: '11'
   start: 222
   end: 277
-西晋:
+三國（吳）:
+  code: '11'
+  parent: 三國
+  start: 222
+  end: 277
+西晉:
   code: '12'
   start: 265
   end: 313
-东晋:
+晉:
+  code: '12+13'
+  start: 265
+  end: 419
+  note: 統稱。精確引用請用西晉或東晉。
+東晉:
   code: '13'
   start: 317
   end: 419
+南北朝:
+  code: NB
+  start: 420
+  end: 589
+  note: 南朝與北朝並立時期
 南朝 宋:
   code: '14'
   start: 420
   end: 477
-齐:
+南朝:
+  code: '14+15+16+17'
+  start: 420
+  end: 589
+  note: 宋、齊、梁、陳四朝統稱
+齊:
   code: '15'
   start: 479
   end: 501
@@ -62,19 +152,24 @@
   code: '16'
   start: 502
   end: 556
-陈:
+陳:
   code: '17'
   start: 557
   end: 587
+北朝:
+  code: BC
+  start: 386
+  end: 581
+  note: 北魏、東魏、西魏、北齊、北周
 北朝 北魏:
   code: '18'
   start: 386
   end: 532
-东魏:
+東魏:
   code: '19'
   start: 534
   end: 543
-北齐:
+北齊:
   code: '20'
   start: 550
   end: 577
@@ -94,26 +189,36 @@
   code: '24'
   start: 618
   end: 904
-后梁:
+五代:
+  code: '25+26+27+28+29'
+  start: 907
+  end: 959
+  note: 後梁、後唐、後晉、後漢、後周
+後梁:
   code: '25'
   start: 907
   end: 921
-后唐:
+後唐:
   code: '26'
   start: 923
   end: 934
-后晋:
+後晉:
   code: '27'
   start: 936
   end: 944
-后汉:
+後漢:
   code: '28'
   start: 947
   end: 948
-后周:
+後周:
   code: '29'
   start: 951
   end: 959
+宋:
+  code: '30+31'
+  start: 960
+  end: 1278
+  note: 統稱。精確引用請用北宋或南宋。
 北宋:
   code: '30'
   start: 960
@@ -122,7 +227,7 @@
   code: '31'
   start: 1127
   end: 1278
-辽:
+遼:
   code: '32'
   start: 907
   end: 1121
@@ -146,7 +251,20 @@
   code: '37'
   start: 1616
   end: 1909
-中华民国:
+近代:
+  code: '38+39'
+  start: 1840
+  end: 1949
+  note: 近代時期
+中華民國:
   code: '38'
   start: 1912
   end: 1912
+民國:
+  code: '38'
+  start: 1912
+  end: 1949
+未知:
+  code: XX
+  start: null
+  end: null

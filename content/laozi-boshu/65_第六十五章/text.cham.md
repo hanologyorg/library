@@ -1,6 +1,7 @@
 ---
 id: 65
 title: 第六十五章（玄德）
+title-en: Chapter 65: Mysterious Virtue
 contributors:
   - ref: Laozi
     role: author
@@ -34,4 +35,3 @@ boshuTitle: 玄德
 恆知稽式，此謂玄德。{/3}
 
 {4}玄德深矣，遠矣，與物反矣，乃至大順。{/4}
-

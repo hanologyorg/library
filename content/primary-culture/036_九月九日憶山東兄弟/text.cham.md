@@ -1,6 +1,7 @@
 ---
 id: 36
 title: 九月九日憶山東兄弟
+title-en: Remembering My Brothers in Shandong on the Double Ninth
 contributors:
   - ref: A016
     role: author

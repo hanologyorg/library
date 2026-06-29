@@ -1,6 +1,7 @@
 ---
 id: 43
 title: 第四十三章（至柔）
+title-en: Chapter 43: The Softest
 contributors:
   - ref: Laozi
     role: author
@@ -22,4 +23,3 @@ boshuTitle: 至柔
 {3}不言之教，无為之益。
 
 天下希能及之矣。{/3}
-

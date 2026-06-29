@@ -1,6 +1,7 @@
 ---
 id: 64
 title: 第六十四章（輔物）
+title-en: Chapter 64: Assisting Things
 contributors:
   - ref: Laozi
     role: author
@@ -56,4 +57,3 @@ boshuTitle: 輔物
 學不學，而復眾人之所過。
 
 能輔萬物之自然，而弗敢為。{/4}
-

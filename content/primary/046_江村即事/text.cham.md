@@ -1,6 +1,7 @@
 ---
 id: 46
 title: 江村即事
+title-en: Impromptu at the River Village
 contributors:
   - ref: A022
     role: author
@@ -26,9 +27,6 @@ genre: poetry
 
 {3} meaning [即使。]
 
-{4} meaning [
-蘆葦的花。
-蘆葦：草本植物，生長於池沼、河岸或道旁，夏秋花開。
-]
+{4} meaning [蘆葦的花。 蘆葦：草本植物，生長於池沼、河岸或道旁，夏秋花開。]
 
 {4} meaning [草本植物，生長於池沼、河岸或道旁，夏秋花開。]

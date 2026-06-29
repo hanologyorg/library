@@ -1,6 +1,7 @@
 ---
 id: 74
 title: 第七十四章（制惑）
+title-en: Chapter 74: Controlling Delusion
 contributors:
   - ref: Laozi
     role: author
@@ -23,4 +24,3 @@ source:
 {5}夫代司殺者，是謂代大匠斲。{/5}
 
 {6}夫代大匠斲者，希有不傷手矣。{/6}
-

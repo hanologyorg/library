@@ -1,6 +1,7 @@
 ---
 id: 56
 title: 第五十六章（玄同）
+title-en: Chapter 56: Mysterious Sameness
 contributors:
   - ref: Laozi
     role: author
@@ -48,4 +49,3 @@ boshuTitle: 玄同
 亦不可得而賤。
 
 故為天下貴。{/3}
-

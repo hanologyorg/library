@@ -1,6 +1,7 @@
 ---
 id: 69
 title: 滿江紅
+title-en: Man Jiang Hong
 contributors:
   - ref: A197
     role: author
@@ -25,7 +26,7 @@ genre: poetry
 {3} meaning [風狂雨驟的樣子]
 
 {4} pron type:hom lang:yue [笑；siu3]
-{4} pron type:pinyin lang:cmn [xiɑ̀o]
+{4} pron type:pinyin lang:cmn [xiào]
 {4} meaning [撮口發出長而清越的聲音]
 
 {5} meaning [多年來所建立的功業和名聲，就像塵土一樣微不足道]

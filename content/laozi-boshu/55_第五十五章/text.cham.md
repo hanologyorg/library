@@ -1,6 +1,7 @@
 ---
 id: 55
 title: 第五十五章（含德）
+title-en: Chapter 55: Containing Virtue
 contributors:
   - ref: Laozi
     role: author
@@ -38,4 +39,3 @@ boshuTitle: 含德
 {3}物壯即老，謂之不道。
 
 不道早已。{/3}
-

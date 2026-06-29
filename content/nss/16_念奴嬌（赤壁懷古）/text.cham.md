@@ -1,6 +1,7 @@
 ---
 id: 16
 title: 念奴嬌（赤壁懷古）
+title-en: Charm of a Maiden Singer, Remembering Red Cliff
 contributors:
   - ref: A196
     role: author

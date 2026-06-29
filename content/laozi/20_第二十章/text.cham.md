@@ -1,6 +1,7 @@
 ---
 id: 20
 title: 第二十章
+title-en: Chapter 20
 contributors:
   - ref: Laozi
     role: author
@@ -29,3 +30,6 @@ source:
 {8}澹兮其若海，飂兮若無止。眾人皆有以，而我獨頑且鄙。{/8}
 
 {9}我獨異於人，而貴食母。{/9}
+
+## 注釋
+

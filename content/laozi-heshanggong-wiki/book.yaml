@@ -1,13 +1,13 @@
 id: laozi-heshanggong-wiki
 title: 老子河上公章句
-titleEn: Laozi with He Shang Gong Commentary (Wikisource)
+title-en: Laozi with He Shang Gong Commentary (Wikisource)
 publisher: Wikisource
 genre: prose
 contributors:
   - ref: Laozi
     role: author
   - ref: Heshanggong
-    role: commentator
+    role: annotator
 date:
   dynasty: 漢
   circa: true
@@ -17,8 +17,8 @@ layers:
     shortLabel: 河
     annotator: 河上公
     contributor: C002
-    role: commentator
-    nature: commentary
+    role: annotator
+    nature: zhu
     displayOrder: 1
 annotation:
   defaultLabel: 原文

@@ -1,6 +1,7 @@
 ---
 id: 61
 title: 第六十一章（謙德）
+title-en: Chapter 61: Humble Virtue
 contributors:
   - ref: Laozi
     role: author

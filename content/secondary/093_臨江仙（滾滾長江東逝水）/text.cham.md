@@ -1,6 +1,7 @@
 ---
 id: 93
 title: 臨江仙（滾滾長江東逝水）
+title-en: Lin Jiang Xian (The Yangtze Rolls Eastward)
 contributors:
   - ref: A138
     role: author
@@ -22,10 +23,10 @@ genre: poetry
 
 {2} pron type:pinyin lang:cmn [zhǔ]
 
-{2} meaning [江中小洲，或江邊陸地。渚：]
+{2} meaning [江中小洲，或江邊陸地。渚：水中的小洲]
 
 {3} pron type:hom lang:yue [刊；hon1]
 
-{3} pron type:pinyin lang:cmn [kɑ̄n]
+{3} pron type:pinyin lang:cmn [kān]
 
 {3} meaning [按平仄規定讀平聲。]

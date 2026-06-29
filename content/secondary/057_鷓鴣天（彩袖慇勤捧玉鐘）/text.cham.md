@@ -1,6 +1,7 @@
 ---
 id: 57
 title: 鷓鴣天（彩袖慇勤捧玉鐘）
+title-en: Zhe Gu Tian (Colored Sleeves Earnestly Hold the Jade Cup)
 contributors:
   - ref: A121
     role: author
@@ -26,7 +27,7 @@ genre: poetry
 
 {3} pron type:pinyin lang:cmn [pīn]
 
-{3} meaning [甘願，不顧惜。拚：]
+{3} meaning [甘願，不顧惜。拚：捨棄、豁出去]
 
 {4} meaning [一作「樓頭」]
 

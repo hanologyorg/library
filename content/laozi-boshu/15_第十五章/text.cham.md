@@ -1,6 +1,7 @@
 ---
 id: 15
 title: 第十五章（不盈）
+title-en: Chapter 15: Not Filling
 contributors:
   - ref: Laozi
     role: author
@@ -46,4 +47,3 @@ boshuTitle: 不盈
 夫唯不欲盈，
 
 是以能敝而不成。{/4}
-

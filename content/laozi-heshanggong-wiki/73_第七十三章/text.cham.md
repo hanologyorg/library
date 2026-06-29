@@ -1,6 +1,7 @@
 ---
 id: 73
 title: 第七十三章（任為）
+title-en: Chapter 73: Trusting Action
 contributors:
   - ref: Laozi
     role: author
@@ -35,4 +36,3 @@ source:
 {11}繟然而善謀。{/11}
 
 {12}天網恢恢，踈而不失。{/12}
-

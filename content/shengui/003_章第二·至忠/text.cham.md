@@ -1,15 +1,19 @@
 ---
 id: 3
 title: 章第二·至忠
+title-en: Chapter 2: Utmost Loyalty
 contributors:
-  - ref: C004
-    role: author
+- ref: C004
+  role: author
 date:
   dynasty: 唐
 genre: prose
 source:
   textRef: shengui
   relation: section
+hierarchy:
+  chapter: 至忠
+  chapterNumber: 2
 ---
 夫忠之為道也，施之於君，不可以不至。施之於親，不可以不盡。君親之重，莫大焉。
 
@@ -29,8 +33,8 @@ source:
 
 ## 注釋
 
-{1} person [比干][商代貴族，紂王叔父。因直言進諫被紂王剖心而死。見《史記·殷本紀》。]
+{1} person ref:A205 [比干][商代貴族，紂王叔父。因直言進諫被紂王剖心而死。見《史記·殷本紀》。]
 
-{2} person [屈原][屈原（約前340—前278），楚國大夫，忠而被謗，投汨羅江而死。見《史記·屈原列傳》。]
+{2} person ref:A206 [屈原][屈原（約前340—前278），楚國大夫，忠而被謗，投汨羅江而死。見《史記·屈原列傳》。]
 
-{3} person [諸葛亮][諸葛亮（181—234），字孔明，蜀漢丞相。輔佐劉備、劉禪，鞠躬盡瘁。]
+{3} person ref:A167 [諸葛亮][諸葛亮（181—234），字孔明，蜀漢丞相。輔佐劉備、劉禪，鞠躬盡瘁。]

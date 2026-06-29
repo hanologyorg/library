@@ -1,15 +1,18 @@
 ---
 id: 12
 title: 帝範臣軌⼆書跋
+title-en: Colophon to Difan and Chengui
 contributors:
-  - ref: C004
-    role: author
+- ref: C004
+  role: author
 date:
   dynasty: 唐
 genre: prose
 source:
   textRef: shengui
   relation: section
+hierarchy:
+  type: colophon
 ---
 帝範⼆卷臣軌⼆卷也者共成于唐帝。
 

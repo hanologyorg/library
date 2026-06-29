@@ -1,6 +1,7 @@
 ---
 id: 9
 title: 岳陽樓記
+title-en: Memorial of Yueyang Tower
 contributors:
   - ref: A189
     role: author

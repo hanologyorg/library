@@ -1,15 +1,18 @@
 ---
 id: 16
 title: 件書上卷云
+title-en: Note on the Upper Scroll
 contributors:
-  - ref: C003
-    role: author
+- ref: C003
+  role: author
 date:
   dynasty: 唐
 genre: prose
 source:
   textRef: difan
   relation: section
+hierarchy:
+  type: supplementary
 ---
 康平三年五月五日點之 札部郎中江匡房
 

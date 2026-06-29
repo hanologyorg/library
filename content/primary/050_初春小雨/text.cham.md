@@ -1,6 +1,7 @@
 ---
 id: 50
 title: 初春小雨
+title-en: Light Rain in Early Spring
 contributors:
   - ref: A026
     role: author

@@ -1,6 +1,7 @@
 ---
 id: 48
 title: 第四十八章（忘知）
+title-en: Chapter 48: Forgetting Knowledge
 contributors:
   - ref: Laozi
     role: author

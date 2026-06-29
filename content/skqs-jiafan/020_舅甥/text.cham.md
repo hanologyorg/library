@@ -1,9 +1,14 @@
 ---
 id: 20
 title: 舅甥
+title-en: Maternal Unccles and Nephews
 date:
   dynasty: 宋
 genre: prose
+hierarchy:
+  volume: 5
+  chapter: 舅甥
+  chapterNumber: 11
 ---
 
 秦康公之母晉獻公之女文公遭驪姬之難未反而秦姬卒穆公納文公康公時為太子贈送文公于渭之陽念母之不見也曰我見舅氏如母存焉故作渭陽之詩

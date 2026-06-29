@@ -1,6 +1,7 @@
 ---
 id: 74
 title: 第七十四章（制惑）
+title-en: Chapter 74: Controlling Delusion
 contributors:
   - ref: Laozi
     role: author

@@ -1,6 +1,7 @@
 ---
 id: 38
 title: 第三十八章（論德）
+title-en: Chapter 38: Discussing Virtue
 contributors:
   - ref: Laozi
     role: author
@@ -46,4 +47,3 @@ boshuTitle: 論德
 居亓實，而不居亓華。
 
 故去彼取此。{/5}
-

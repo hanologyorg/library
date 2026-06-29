@@ -1,6 +1,7 @@
 ---
 id: 25
 title: 第二十五章（昆成）
+title-en: Chapter 25: Completeness
 contributors:
   - ref: Laozi
     role: author
@@ -38,4 +39,3 @@ boshuTitle: 昆成
 天法道。
 
 道法自然。{/7}
-

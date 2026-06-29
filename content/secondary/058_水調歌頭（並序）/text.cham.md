@@ -1,6 +1,7 @@
 ---
 id: 58
 title: 水調歌頭（並序）
+title-en: Shui Diao Ge Tou, with Preface
 contributors:
   - ref: A041
     role: author
@@ -26,16 +27,12 @@ genre: poetry
 
 {5} meaning [語出託名牛僧孺的傳奇《周秦行紀》，其中有詩云：「共道人間惆悵事，不知今夕是何年。」]
 
-{6} meaning [
-駕風回到天上去。乘風：語出《列子‧黃帝》：「列子乘風而歸，……
-隨風東西，……竟不知風乘我耶，我乘風耶？」歸去：古人認為有才能之
-士都是天上星宿下凡，上天，即歸家
-]
+{6} meaning [駕風回到天上去。乘風：語出《列子‧黃帝》：「列子乘風而歸，…… 隨風東西，……竟不知風乘我耶，我乘風耶？」歸去：古人認為有才能之士都是天上星宿下凡，上天，即歸家]
 
 {7} meaning [用瓊玉築造的樓宇，這裏指月中宮殿]
 
 {8} pron type:hom lang:yue [星；sing1]
-{8} pron type:pinyin lang:cmn [shēnɡ]
+{8} pron type:pinyin lang:cmn [shēng]
 {8} meaning [寒冷使人忍受不住]
 
 {9} meaning [月光下的人影]
@@ -46,7 +43,4 @@ genre: poetry
 
 {12} meaning [指滿月和缺月]
 
-{13} meaning [
-遙隔千里，但可共同欣賞明月。嬋娟：本指月宮的仙女嫦娥，這裏借
-指月亮。謝莊《月賦》：「美人邁兮音塵絕，隔千里兮共明月。」
-]
+{13} meaning [遙隔千里，但可共同欣賞明月。嬋娟：本指月宮的仙女嫦娥，這裏借指月亮。謝莊《月賦》：「美人邁兮音塵絕，隔千里兮共明月。」]

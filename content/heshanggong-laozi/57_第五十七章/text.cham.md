@@ -1,6 +1,7 @@
 ---
 id: 57
 title: 第五十七章（淳風）
+title-en: Chapter 57: Pure Influence
 contributors:
   - ref: Laozi
     role: author

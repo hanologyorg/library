@@ -1,6 +1,7 @@
 ---
 id: 27
 title: 第二十七章（曳明）
+title-en: Chapter 27: Extending Brightness
 contributors:
   - ref: Laozi
     role: author
@@ -40,4 +41,3 @@ boshuTitle: 曳明
 {4}不貴亓師，不愛亓齎。
 
 唯知乎大眯，是謂眇要。{/4}
-

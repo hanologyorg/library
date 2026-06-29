@@ -1,9 +1,13 @@
 ---
 id: 19
 title: 文子卷下
+title-en: Wenzi, Lower Scroll
 date:
   dynasty: 周
 genre: prose
+hierarchy:
+  volume: 下
+  type: volume-marker
 ---
 
 微明

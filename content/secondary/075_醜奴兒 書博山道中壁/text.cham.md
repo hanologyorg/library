@@ -1,6 +1,7 @@
 ---
 id: 75
 title: 醜奴兒 書博山道中壁
+title-en: Chou Nu Er: Written on the Wall by the Road at Boshan
 contributors:
   - ref: A126
     role: author
@@ -18,6 +19,6 @@ genre: poetry
 
 {2} pron type:hom lang:yue [鏹；koeng5]
 
-{2} pron type:pinyin lang:cmn [qiɑ̌ng]
+{2} pron type:pinyin lang:cmn [qiǎng]
 
 {2} meaning [即「強」，勉強。]

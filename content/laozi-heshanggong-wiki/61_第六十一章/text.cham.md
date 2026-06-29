@@ -1,6 +1,7 @@
 ---
 id: 61
 title: 第六十一章（謙德）
+title-en: Chapter 61: Humble Virtue
 contributors:
   - ref: Laozi
     role: author
@@ -31,4 +32,3 @@ source:
 {9}小國不過欲入事人。{/9}
 
 {10}夫兩者各得其所欲，大者宜為下。{/10}
-

@@ -1,9 +1,14 @@
 ---
 id: 6
 title: 母
+title-en: Mothers
 date:
   dynasty: 宋
 genre: prose
+hierarchy:
+  volume: 2
+  chapter: 母
+  chapterNumber: 3
 ---
 
 為人母者不患不慈患於知愛而不知敎也古人有言曰慈母敗子愛而不敎使淪於不肖陷於大惡入於刑辟歸於亂亡非他人敗之也母敗之也自古及今若是者多矣不可悉數

@@ -1,6 +1,7 @@
 ---
 id: 9
 title: 在上位不陵下
+title-en: In a High Position, Do Not Oppress Those Below
 contributors:
   - ref: A169
     role: author

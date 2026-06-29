@@ -1,6 +1,7 @@
 ---
 id: 62
 title: 第六十二章（道注）
+title-en: Chapter 62: The Way's Abundance
 contributors:
   - ref: Laozi
     role: author
@@ -34,4 +35,3 @@ boshuTitle: 道注
 不謂求以得，有罪以免輿。
 
 故為天下貴。{/4}
-

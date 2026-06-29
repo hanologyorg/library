@@ -1,6 +1,7 @@
 ---
 id: 28
 title: 第二十八章
+title-en: Chapter 28
 contributors:
   - ref: Laozi
     role: author
@@ -25,4 +26,3 @@ source:
 {6}樸散則為器，聖人用之，則為官長，{/6}
 
 {7}故大制不割。{/7}
-

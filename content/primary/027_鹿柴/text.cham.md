@@ -1,6 +1,7 @@
 ---
 id: 27
 title: 鹿柴
+title-en: Deer Enclosure
 contributors:
   - ref: A016
     role: author
@@ -20,7 +21,7 @@ genre: poetry
 
 @title pron type:hom lang:yue [寨；zaai6]
 
-@title pron type:pinyin lang:cmn [zhɑ̀i]
+@title pron type:pinyin lang:cmn [zhài]
 
 {1} meaning [空曠幽靜的山谷。]
 
@@ -28,12 +29,9 @@ genre: poetry
 
 {3} pron type:hom lang:yue [影；jing2]
 
-{3} pron type:pinyin lang:cmn [yǐnɡ]
+{3} pron type:pinyin lang:cmn [yǐng]
 
-{3} meaning [
-落日的反照。
-景：；通「影」。
-]
+{3} meaning [落日的反照。 景：；通「影」。]
 
 {4} meaning [；通「影」。]
 

@@ -1,6 +1,7 @@
 ---
 id: 10
 title: 六國論
+title-en: On the Six States
 contributors:
   - ref: A190
     role: author

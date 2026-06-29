@@ -1,6 +1,7 @@
 ---
 id: 31
 title: 第三十一章（偃武）
+title-en: Chapter 31: Laying Down Arms
 contributors:
   - ref: Laozi
     role: author
@@ -49,4 +50,3 @@ source:
 {18}殺人之眾，以哀悲泣之；{/18}
 
 {19}戰勝，以喪禮處之。{/19}
-

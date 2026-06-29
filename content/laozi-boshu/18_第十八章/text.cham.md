@@ -1,6 +1,7 @@
 ---
 id: 18
 title: 第十八章（四有）
+title-en: Chapter 18: The Four Existences
 contributors:
   - ref: Laozi
     role: author
@@ -24,4 +25,3 @@ boshuTitle: 四有
 {3}六親不和，安有孝茲。{/3}
 
 {4}邦家昏亂，安有正臣。{/4}
-

@@ -1,9 +1,14 @@
 ---
 id: 15
 title: 弟
+title-en: Younger Brothers
 date:
   dynasty: 宋
 genre: prose
+hierarchy:
+  volume: 5
+  chapter: 弟
+  chapterNumber: 6
 ---
 
 {1}弟之事兄主於敬愛齊射聲校尉劉璡兄瓛夜{/1}隔壁呼璡璡不答方下牀着衣立然後應瓛怪其乆璡曰向束帶未竟

@@ -1,6 +1,7 @@
 ---
 id: 7
 title: 第七章（无私）
+title-en: Chapter 7: Selflessness
 contributors:
   - ref: Laozi
     role: author
@@ -30,4 +31,3 @@ boshuTitle: 无私
 {3}不以亓无私與，
 
 故能成亓私。{/3}
-

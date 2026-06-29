@@ -1,9 +1,13 @@
 ---
 id: 15
 title: 卷三
+title-en: Scroll Three
 date:
   dynasty: 宋
 genre: prose
+hierarchy:
+  volume: 3
+  type: content
 ---
 
 欽定四庫全書

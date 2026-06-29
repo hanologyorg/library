@@ -1,6 +1,7 @@
 ---
 id: 21
 title: 第二十一章（虛心）
+title-en: Chapter 21: Emptying the Heart
 contributors:
   - ref: Laozi
     role: author

@@ -1,6 +1,7 @@
 ---
 id: 12
 title: 木蘭詩
+title-en: The Ballad of Mulan
 contributors:
   - ref: A007
     role: author
@@ -33,7 +34,7 @@ genre: poetry
 {4} meaning [徵兵的文書]
 
 {5} pron type:hom lang:yue [克寒；hak1hon4]
-{5} pron type:pinyin lang:cmn [kèhɑ́n]
+{5} pron type:pinyin lang:cmn [kèhán]
 {5} meaning [我國古代西北地區民族對最高統治者的稱呼]
 
 {6} meaning [徵兵名冊]
@@ -43,7 +44,7 @@ genre: poetry
 {8} meaning [買。鞍馬：馬鞍和馬]
 
 {9} pron type:hom lang:yue [箋；zin1]
-{9} pron type:pinyin lang:cmn [jiɑ̄n]
+{9} pron type:pinyin lang:cmn [jiān]
 {9} meaning [馬鞍下的墊子]
 
 {10} pron type:hom lang:yue [臂；bei3]
@@ -51,7 +52,7 @@ genre: poetry
 {10} meaning [駕馭馬匹用的韁繩等器物]
 
 {11} pron type:hom lang:yue [煎；zin1]
-{11} pron type:pinyin lang:cmn [jiɑ̄n]
+{11} pron type:pinyin lang:cmn [jiān]
 {11} meaning [一作「流水聲濺濺」。濺濺：水流聲]
 
 {12} meaning [山名。學者對此有不同說法。有認為即殺虎山，在今內蒙古自治區內]

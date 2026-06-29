@@ -1,6 +1,7 @@
 ---
 id: 74
 title: 第七十四章（司殺）
+title-en: Chapter 74: The Master of Death
 contributors:
   - ref: Laozi
     role: author
@@ -32,4 +33,3 @@ boshuTitle: 司殺
 {4}夫代司殺者殺，是代大匠斵也。
 
 夫代大匠斵者，則希不傷亓手矣。{/4}
-

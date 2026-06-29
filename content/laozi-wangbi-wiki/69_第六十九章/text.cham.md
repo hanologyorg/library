@@ -1,6 +1,7 @@
 ---
 id: 69
 title: 第六十九章
+title-en: Chapter 69
 contributors:
   - ref: Laozi
     role: author
@@ -20,4 +21,3 @@ source:
 禍莫大於輕敵，輕敵幾喪吾寶。{/3}
 
 {4}故抗兵相加，哀者勝矣。{/4}
-

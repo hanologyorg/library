@@ -1,0 +1,20 @@
+{
+  "郭曰": {
+    "file": "guopu",
+    "contributor": "C020",
+    "role": "annotator",
+    "nature": "zhu",
+    "label": "郭璞注",
+    "shortLabel": "郭",
+    "stripPrefix": true
+  },
+  "任臣案": {
+    "file": "wurenchen",
+    "contributor": "C030",
+    "role": "annotator",
+    "nature": "jian",
+    "label": "吳任臣廣注",
+    "shortLabel": "吳",
+    "stripPrefix": true
+  }
+}

@@ -1,6 +1,7 @@
 ---
 id: 38
 title: 夜雨寄北
+title-en: Night Rain, Sent North
 contributors:
   - ref: A035
     role: author
@@ -9,12 +10,9 @@ date:
 genre: poetry
 ---
 {1}君{/1}問歸期未有期，
-
 {2}巴山{/2}夜雨{3}漲秋池{/3}。
-
 {4}何當{/4}共剪西窗燭，
-
-{6}卻話{/6}巴山夜雨時。
+{5}卻話{/5}巴山夜雨時。
 
 ## 注釋
 
@@ -26,4 +24,4 @@ genre: poetry
 
 {4} meaning [甚麼時候能夠]
 
-{6} meaning [回過頭來講說]
+{5} meaning [回過頭來講說]

@@ -1,6 +1,7 @@
 ---
 id: 71
 title: 第七十一章（知病）
+title-en: Chapter 71: Knowing Disease
 contributors:
   - ref: Laozi
     role: author
@@ -21,4 +22,3 @@ source:
 {4}聖人不病，以其病病，{/4}
 
 {5}是以不病，{/5}
-

@@ -1,6 +1,7 @@
 ---
 id: 6
 title: 三字經（節錄）
+title-en: Three Character Classic (Excerpt)
 contributors:
   - ref: A168
     role: author

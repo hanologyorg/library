@@ -1,6 +1,7 @@
 ---
 id: 106
 title: 論四端
+title-en: On the Four Beginnings
 contributors:
   - ref: A166
     role: author

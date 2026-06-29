@@ -1,6 +1,7 @@
 ---
 id: 37
 title: 第三十七章（為政）
+title-en: Chapter 37: Governing
 contributors:
   - ref: Laozi
     role: author
@@ -21,4 +22,3 @@ source:
 {4}無名之樸，夫亦將無欲，不欲以靜，{/4}
 
 {5}天下將自定。{/5}
-

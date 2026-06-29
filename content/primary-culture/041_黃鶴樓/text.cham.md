@@ -1,6 +1,7 @@
 ---
 id: 41
 title: 黃鶴樓
+title-en: Yellow Crane Tower
 contributors:
   - ref: A019
     role: author

@@ -1,6 +1,7 @@
 ---
 id: 6
 title: 第六章（谷神）
+title-en: Chapter 6: The Valley Spirit
 contributors:
   - ref: Laozi
     role: author
@@ -20,4 +21,3 @@ boshuTitle: 谷神
 {2}玄牝之門，是謂天地之根。{/2}
 
 {3}綿綿呵若存，用之不堇。{/3}
-

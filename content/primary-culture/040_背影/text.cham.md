@@ -1,6 +1,7 @@
 ---
 id: 40
 title: 背影
+title-en: The Sight of Father's Back
 contributors:
   - ref: A172
     role: author

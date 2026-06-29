@@ -1,6 +1,7 @@
 ---
 id: 26
 title: 山中送別
+title-en: Farewell in the Mountains
 contributors:
   - ref: A016
     role: author
@@ -10,11 +11,9 @@ date:
 genre: poetry
 ---
 
-山中相送{1}罷{/1}，{2}日暮{3}{/2}掩{4}{/3}柴扉{/4}。
+山中相送{1}罷{/1}，{2}日暮{/2}{3}掩{/3}{4}柴扉{/4}。
 
 春草明年綠，{5}王孫{/5}歸不歸？
-
-
 
 ## 注釋
 
@@ -28,9 +27,6 @@ genre: poetry
 
 {4} pron type:pinyin lang:cmn [fēi]
 
-{4} meaning [
-柴門，即用樹枝編紮而成的簡陋門扇。
-扉：。
-]
+{4} meaning [柴門，即用樹枝編紮而成的簡陋門扇。扉：門扇。]
 
 {5} meaning [古時貴族子弟的通稱，此指有身份的友人。]

@@ -1,6 +1,7 @@
 ---
 id: 7
 title: 第七章（韜光）
+title-en: Chapter 7: Concealing the Light
 contributors:
   - ref: Laozi
     role: author
@@ -29,4 +30,3 @@ source:
 {8}非以其無私邪。{/8}
 
 {9}故能成其私。{/9}
-

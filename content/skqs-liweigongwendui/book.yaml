@@ -1,0 +1,16 @@
+---
+id: skqs-liweigongwendui
+title: 李衛公問對
+title-en: Questions and Answers of Li Weigong (Siku Quanshu Edition)
+subtitle: 四庫全書本
+genre: prose
+date:
+  dynasty: 唐
+layers:
+  - id: commentary
+    label: 四庫全書注釋
+    shortLabel: 注
+    contributor: C010
+    role: annotator
+    nature: shu
+    displayOrder: 1

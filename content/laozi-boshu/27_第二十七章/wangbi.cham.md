@@ -1,9 +1,8 @@
 ---
-type: secondary
 base: text.cham.md
 contributor: A201
-role: commentator
-nature: commentary
+role: annotator
+nature: zhu
 ---
 
 ## 注釋
@@ -22,5 +21,3 @@ nature: commentary
 {3} commentary [資，取也。善人以善齊不善，以善棄不善也。故不善人，善人之所取也。]
 
 {4} commentary [雖有其智，自任其智，不因物，於其道必失。故曰，雖智大迷。]
-
-{1} commentary []

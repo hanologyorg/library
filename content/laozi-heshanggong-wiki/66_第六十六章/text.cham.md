@@ -1,6 +1,7 @@
 ---
 id: 66
 title: 第六十六章（後己）
+title-en: Chapter 66: Putting Others First
 contributors:
   - ref: Laozi
     role: author
@@ -33,4 +34,3 @@ source:
 {10}以其不爭，{/10}
 
 {11}故天下莫能與之爭。{/11}
-

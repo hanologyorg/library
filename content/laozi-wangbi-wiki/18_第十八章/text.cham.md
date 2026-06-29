@@ -1,6 +1,7 @@
 ---
 id: 18
 title: 第十八章
+title-en: Chapter 18
 contributors:
   - ref: Laozi
     role: author
@@ -17,4 +18,3 @@ source:
 {2}智慧出，有大偽；{/2}
 
 {3}六親不和，有孝慈；國家昏亂，有忠臣。{/3}
-

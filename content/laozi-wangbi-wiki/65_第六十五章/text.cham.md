@@ -1,6 +1,7 @@
 ---
 id: 65
 title: 第六十五章
+title-en: Chapter 65
 contributors:
   - ref: Laozi
     role: author
@@ -23,4 +24,3 @@ source:
 {5}與物反矣，{/5}
 
 {6}然後乃至大順。{/6}
-

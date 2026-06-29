@@ -1,6 +1,7 @@
 ---
 id: 65
 title: 第六十五章（淳德）
+title-en: Chapter 65: Pure Virtue
 contributors:
   - ref: Laozi
     role: author

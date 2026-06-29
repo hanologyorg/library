@@ -1,9 +1,14 @@
 ---
 id: 21
 title: 下德
+title-en: Inferior Virtue
 date:
   dynasty: 周
 genre: prose
+hierarchy:
+  volume: 下
+  chapter: 下德
+  chapterNumber: 2
 ---
 
 老子曰治身太上養神其次養形神清意平百節皆寧養生之本也肥肌膚充腹腸供嗜欲養生之末也治國太上養化其次正法民交讓爭處卑財利争受少事力爭就勞日化上而遷善不知其所以然治之本也利賞而勸善畏刑而不敢爲非法令正於上百姓服於下治之末也上世養本而下世事末

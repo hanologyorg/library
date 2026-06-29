@@ -1,6 +1,7 @@
 ---
 id: 13
 title: 第十三章
+title-en: Chapter 13
 contributors:
   - ref: Laozi
     role: author
@@ -19,3 +20,6 @@ source:
 {3}何謂貴大患若身？吾所以有大患者，為吾有身；及吾無身，吾有何患？{/3}
 
 {4}故貴以身為天下，若可寄天下。愛以身為天下，若可託天下。{/4}
+
+## 注釋
+

@@ -1,6 +1,7 @@
 ---
 id: 79
 title: 第七十九章（任契）
+title-en: Chapter 79: Trusting the Bond
 contributors:
   - ref: Laozi
     role: author

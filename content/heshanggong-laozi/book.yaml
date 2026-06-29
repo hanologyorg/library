@@ -1,6 +1,6 @@
 id: heshanggong-laozi
 title: 老子河上公章句
-titleEn: Laozi with He Shang Gong Commentary
+title-en: Laozi with He Shang Gong Commentary
 publisher: ctext.org (四部叢刊初編本)
 genre: prose
 contributors:
@@ -15,8 +15,8 @@ layers:
     shortLabel: 河
     annotator: 河上公
     contributor: C002
-    role: commentator
-    nature: commentary
+    role: annotator
+    nature: zhu
     displayOrder: 1
 annotation:
   defaultLabel: 原文

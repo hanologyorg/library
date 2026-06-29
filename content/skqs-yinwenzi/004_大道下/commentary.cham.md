@@ -1,20 +1,20 @@
 ---
 base: text.cham.md
-contributor: 四庫全書館臣
-role: commentator
-nature: commentary
+contributor: C010
+role: annotator
+nature: shu
 ---
 
 
 
 ## 注釋
 
-{1} meaning [以證切]
+{1} fanqie upper:以 lower:證 [音][以證切]
 
-{2} meaning [失照切]
+{2} fanqie upper:失 lower:照 [音][失照切]
 
-{3} meaning [牛據切]
+{3} fanqie upper:牛 lower:據 [音][牛據切]
 
-{4} meaning [一計切]
+{4} fanqie upper:一 lower:計 [音][一計切]
 
-{5} meaning [音博]
+{5} zhiyin [博]

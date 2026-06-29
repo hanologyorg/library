@@ -1,6 +1,7 @@
 ---
 id: 135
 title: 岳陽樓記
+title-en: Account of Yueyang Tower
 contributors:
   - ref: A119
     role: author

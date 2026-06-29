@@ -1,6 +1,7 @@
 ---
 id: 58
 title: 第五十八章（為正）
+title-en: Chapter 58: Being Upright
 contributors:
   - ref: Laozi
     role: author
@@ -44,4 +45,3 @@ boshuTitle: 為正
 直而不紲。
 
 光而不耀。{/5}
-

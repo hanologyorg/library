@@ -1,6 +1,7 @@
 ---
 id: 142
 title: 岳飛之少年時代
+title-en: The Youth of Yue Fei
 contributors:
   - ref: A102
     role: author
@@ -33,7 +34,7 @@ genre: prose
 {7} meaning [河水突然湧到。暴︰突然]
 
 {8} pron type:hom lang:yue [ung3]
-{8} pron type:pinyin lang:cmn [wènɡ]
+{8} pron type:pinyin lang:cmn [wèng]
 {8} meaning [陶製盛器，小口大腹，用以盛水和酒等]
 
 {9} meaning [到達岸邊。及︰到達]

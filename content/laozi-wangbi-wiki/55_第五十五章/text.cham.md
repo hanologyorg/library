@@ -1,6 +1,7 @@
 ---
 id: 55
 title: 第五十五章
+title-en: Chapter 55
 contributors:
   - ref: Laozi
     role: author
@@ -29,4 +30,3 @@ source:
 {8}心使氣曰強。{/8}
 
 {9}物壯則老，謂之不道，不道早已。{/9}
-

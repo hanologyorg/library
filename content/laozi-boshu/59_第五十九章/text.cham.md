@@ -1,6 +1,7 @@
 ---
 id: 59
 title: 第五十九章（長生）
+title-en: Chapter 59: Long Life
 contributors:
   - ref: Laozi
     role: author
@@ -32,4 +33,3 @@ boshuTitle: 長生
 {3}是謂深根固柢。
 
 長生久視之道也。{/3}
-

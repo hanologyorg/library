@@ -1,8 +1,8 @@
 ---
 base: text.cham.md
-contributor: 四庫全書館臣
-role: commentator
-nature: commentary
+contributor: C010
+role: annotator
+nature: shu
 ---
 
 
@@ -25,7 +25,7 @@ nature: commentary
 
 {8} meaning [宜猶善也]
 
-{9} meaning [音桓]
+{9} zhiyin [桓]
 
 {10} meaning [若子者謂所為後之子如親子]
 

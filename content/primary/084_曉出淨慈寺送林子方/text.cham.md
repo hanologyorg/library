@@ -1,6 +1,7 @@
 ---
 id: 84
 title: 曉出淨慈寺送林子方
+title-en: Seeing Lin Zifang Off at Dawn from Jingci Temple
 contributors:
   - ref: A043
     role: author

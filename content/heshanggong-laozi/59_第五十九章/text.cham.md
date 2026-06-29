@@ -1,6 +1,7 @@
 ---
 id: 59
 title: 第五十九章（守道）
+title-en: Chapter 59: Guarding the Way
 contributors:
   - ref: Laozi
     role: author

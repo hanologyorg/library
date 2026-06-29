@@ -1,6 +1,7 @@
 ---
 id: 54
 title: 第五十四章（善觀）
+title-en: Chapter 54: Skilled Observation
 contributors:
   - ref: Laozi
     role: author
@@ -44,4 +45,3 @@ boshuTitle: 善觀
 {4}吾何以知天下然茲？
 
 以此。{/4}
-

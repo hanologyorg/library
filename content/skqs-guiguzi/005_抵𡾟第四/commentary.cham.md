@@ -1,8 +1,8 @@
 ---
 base: text.cham.md
-contributor: 陶𢎞景
+contributor: C016
 role: annotator
-nature: commentary
+nature: zhu
 ---
 
 ## 注釋

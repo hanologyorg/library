@@ -1,6 +1,7 @@
 ---
 id: 69
 title: 第六十九章（玄用）
+title-en: Chapter 69: Mysterious Application
 contributors:
   - ref: Laozi
     role: author

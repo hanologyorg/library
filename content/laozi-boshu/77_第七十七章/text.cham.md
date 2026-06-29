@@ -1,6 +1,7 @@
 ---
 id: 77
 title: 第七十七章（天道）
+title-en: Chapter 77: The Way of Heaven
 contributors:
   - ref: Laozi
     role: author
@@ -42,4 +43,3 @@ boshuTitle: 天道
 成功而弗居也。
 
 若此，亓不欲見賢也。{/4}
-

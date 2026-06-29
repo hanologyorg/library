@@ -1,9 +1,12 @@
 ---
 id: 2
 title: 帝學原序
+title-en: Original Preface to Imperial Learning
 date:
   dynasty: 宋
 genre: prose
+hierarchy:
+  type: supplementary
 ---
 
 帝學一編元祐中太史范公勸講金華摭取帝王務學求師之要自宓羲迄于我宋釐為八卷上之玉音嘉納緝熙光明於斯為盛其五世孫擇能宰髙安刋置縣齋未幾散逸户曹玉牒汝洋一日訪得元本因俾鋟木以補道院之闕庶永其傳嘉定辛巳季夏望日青社齊礪書

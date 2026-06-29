@@ -1,6 +1,7 @@
 ---
 id: 81
 title: 第八十一章（顯質）
+title-en: Chapter 81: Manifesting Simplicity
 contributors:
   - ref: Laozi
     role: author
@@ -33,4 +34,3 @@ source:
 {10}天之道，利而不害；{/10}
 
 {11}聖人之道，為而不爭。{/11}
-

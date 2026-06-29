@@ -1,15 +1,19 @@
 ---
 id: 8
 title: 篇第六·去讒
+title-en: Part Six: Removing Slanderers
 contributors:
-  - ref: C003
-    role: author
+- ref: C003
+  role: author
 date:
   dynasty: 唐
 genre: prose
 source:
   textRef: difan
   relation: section
+hierarchy:
+  chapter: 去讒
+  chapterNumber: 6
 ---
 夫讒佞之徒，國之蟊賊也。爭榮華於旦夕，競勢利於市朝。以其諂諛之姿，惡忠賢之在己上；奸邪之誌，恐富貴之不我先。朋黨相持，無深而不入；比同相習，無高而不升。令色巧言，以親於上；先意承旨，以悅於君。朝有千臣，{1}昭公{/1}去國而不悟；弓無九石，{2}寧一{/2}終身而不知。
 
@@ -19,14 +23,14 @@ source:
 
 ## 注釋
 
-{1} person [昭公][魯昭公。春秋時魯國國君，被三家驅逐出國而不悟其失。]
+{1} person ref:A244 [昭公][魯昭公。春秋時魯國國君，被三家驅逐出國而不悟其失。]
 
-{2} allusion source:呂氏春秋 [寧一][齊宣王自稱能挽九石之弓，實三石而已，終身受蒙蔽而不自知。見《呂氏春秋·壅塞》。]
+{2} allusion source:lvshichunqiu [寧一][齊宣王自稱能挽九石之弓，實三石而已，終身受蒙蔽而不自知。見《呂氏春秋·壅塞》。]
 
-{3} place [宋][春秋時宋國。]
+{3} place ref:P002 [宋][春秋時宋國。]
 
-{4} person [伊戾][春秋時宋國太子痤之傅，以讒言害死太子。見《左傳·襄公二十六年》。]
+{4} person ref:A245 [伊戾][春秋時宋國太子痤之傅，以讒言害死太子。見《左傳·襄公二十六年》。]
 
-{5} place [楚][春秋時楚國。]
+{5} place ref:P004 [楚][春秋時楚國。]
 
-{6} person [郤宛][春秋時楚國大臣，被費無極讒言所害而遭誅殺。見《左傳·昭公二十七年》。]
+{6} person ref:A246 [郤宛][春秋時楚國大臣，被費無極讒言所害而遭誅殺。見《左傳·昭公二十七年》。]

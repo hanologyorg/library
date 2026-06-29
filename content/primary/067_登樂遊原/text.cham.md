@@ -1,6 +1,7 @@
 ---
 id: 67
 title: 登樂遊原
+title-en: Ascending Leyou Plateau
 contributors:
   - ref: A035
     role: author
@@ -10,7 +11,7 @@ date:
 genre: poetry
 ---
 
-{1}向晚{2}{/1}意不適{/2}，{3}驅車{/3}登{4}古原{/4}。
+{1}向晚{/1}{2}意不適{/2}，{3}驅車{/3}登{4}古原{/4}。
 
 夕陽{5}無限{/5}好，只是{6}近{/6}黃昏。
 

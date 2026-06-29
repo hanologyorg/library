@@ -1,6 +1,7 @@
 ---
 id: 25
 title: 第二十五章（象元）
+title-en: Chapter 25: The Image of the Origin
 contributors:
   - ref: Laozi
     role: author

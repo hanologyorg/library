@@ -1,6 +1,7 @@
 ---
 id: 131
 title: 陋室銘
+title-en: Inscription on My Humble Dwelling
 contributors:
   - ref: A176
     role: author

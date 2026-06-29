@@ -1,0 +1,149 @@
+shangshu:
+  names: [尚書, 書, 書經, 書正義, 虞書, 夏書, 商書, 周書]
+  title: 尚書
+  title-en: Book of Documents
+
+shijing:
+  names: [詩經, 毛詩, 詩, 詩三百]
+  title: 詩經
+  title-en: Classic of Poetry
+
+zhouyi:
+  names: [易經, 易, 周易]
+  title: 周易
+  title-en: I Ching
+
+zhouli:
+  names: [周禮]
+  title: 周禮
+  title-en: Rites of Zhou
+
+yili:
+  names: [儀禮]
+  title: 儀禮
+  title-en: Etiquette and Rites
+
+liji:
+  names: [禮記, 禮]
+  title: 禮記
+  title-en: Book of Rites
+
+chunqiu:
+  names: [春秋]
+  title: 春秋
+  title-en: Spring and Autumn Annals
+
+zuozhuan:
+  names: [左傳, 左氏傳, 春秋左氏傳]
+  title: 左傳
+  title-en: Zuo Tradition
+
+gongyang:
+  names: [公羊傳]
+  title: 公羊傳
+  title-en: Gongyang Commentary
+
+guliang:
+  names: [穀梁傳]
+  title: 穀梁傳
+  title-en: Guliang Commentary
+
+xiaojing:
+  names: [孝經]
+  title: 孝經
+  title-en: Classic of Filial Piety
+
+lunyu:
+  names: [論語, 論]
+  title: 論語
+  title-en: Analects
+
+daxue:
+  names: [大學]
+  title: 大學
+  title-en: Great Learning
+
+zhongyong:
+  names: [中庸]
+  title: 中庸
+  title-en: Doctrine of the Mean
+
+mengzi:
+  names: [孟子]
+  title: 孟子
+  title-en: Mencius
+
+erya:
+  names: [爾雅]
+  title: 爾雅
+  title-en: Erya
+
+shuowen:
+  names: [說文, 說文解字]
+  title: 說文解字
+  title-en: Shuowen Jiezi
+
+laozi:
+  names: [老子, 道德經]
+  title: 老子
+  title-en: Daodejing
+
+zhuangzi:
+  names: [莊子, 南華真經]
+  title: 莊子
+  title-en: Zhuangzi
+
+guanzi:
+  names: [管子]
+  title: 管子
+  title-en: Guanzi
+
+hanfeizi:
+  names: [韓非子]
+  title: 韓非子
+  title-en: Han Feizi
+
+xunzi:
+  names: [荀子]
+  title: 荀子
+  title-en: Xunzi
+
+lvshichunqiu:
+  names: [呂氏春秋, 呂覽]
+  title: 呂氏春秋
+  title-en: Lüshi Chunqiu
+
+shizi:
+  names: [屍子]
+  title: 屍子
+  title-en: Shi Zi
+
+dianyu:
+  names: [典語]
+  title: 典語
+  title-en: Dianyu
+
+shiji:
+  names: [史記]
+  title: 史記
+  title-en: Records of the Grand Historian
+
+hanshu:
+  names: [漢書]
+  title: 漢書
+  title-en: Book of Han
+
+houhanshu:
+  names: [後漢書]
+  title: 後漢書
+  title-en: Book of the Later Han
+
+sunzibingfa:
+  names: [孫子兵法, 孫子]
+  title: 孫子兵法
+  title-en: The Art of War
+
+lienvzhuan:
+  names: [列女傳]
+  title: 列女傳
+  title-en: Biographies of Exemplary Women

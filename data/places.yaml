@@ -2,3 +2,245 @@
 # ID 格式：P + 三位數字
 # 依 CHAM-spec.md §9.3
 
+P001:
+  name: 吳
+  modern: 今江蘇蘇州一帶
+P002:
+  name: 宋
+  modern: 今河南商丘一帶
+P003:
+  name: 徐
+  modern: 今江蘇一帶
+P004:
+  name: 楚
+  modern: 今湖北湖南一帶
+P005:
+  name: 漢
+  modern: 漢朝疆域
+P006:
+  name: 秦
+  modern: 今陝西甘肅一帶
+P007:
+  name: 蜀
+  modern: 今四川一帶
+P008:
+  name: 越
+  modern: 今浙江一帶
+P009:
+  name: 齊
+  modern: 今山東一帶
+P010:
+  name: 南陽
+  modern: 今河南南陽一帶
+P011:
+  name: 吳竿
+  modern: 吳地（今江蘇一帶）所產的竹箭桿
+P012:
+  name: 明堂
+  modern: 古代帝王宣明政教之所
+P013:
+  name: 晉鄭
+  modern: 晉國在今山西，鄭國在今河南
+P014:
+  name: 景毫
+  modern: 即景亳，今河南商丘一帶
+P015:
+  name: 有莘
+  modern: 今山東曹縣一帶
+P016:
+  name: 東郊
+  modern: 古代國都東郊，帝王躬耕之所
+P017:
+  name: 江漢
+  modern: 長江與漢水流域
+P018:
+  name: 渭濱
+  modern: 今陝西寶雞一帶，渭水之濱
+P019:
+  name: 牧野
+  modern: 今河南淇縣南
+P020:
+  name: 辟雍
+  modern: 西周天子所設大學
+P021:
+  name: 關中
+  modern: 今陝西渭河平原一帶
+P022:
+  name: 魯衛
+  modern: 魯國在今山東，衛國在今河南
+P023:
+  name: 長安
+  modern: 今陝西省西安市
+P024:
+  name: 洛陽
+  modern: 今河南省洛陽市
+P025:
+  name: 建康
+  aliases: [金陵, 石頭城]
+  modern: 今江蘇省南京市
+P026:
+  name: 咸陽
+  modern: 今陝西省咸陽市
+P027:
+  name: 揚州
+  modern: 今江蘇省揚州市
+P028:
+  name: 會稽
+  modern: 今浙江省紹興市
+P029:
+  name: 廬山
+  aliases: [匡廬]
+  modern: 今江西省九江市
+P030:
+  name: 洞庭
+  aliases: [洞庭湖, 雲夢澤]
+  modern: 今湖南省岳陽市
+P031:
+  name: 岳陽
+  aliases: [巴陵]
+  modern: 今湖南省岳陽市
+P032:
+  name: 函谷關
+  modern: 今河南省靈寶市
+P033:
+  name: 玉門關
+  modern: 今甘肅省敦煌市西北
+P034:
+  name: 陽關
+  modern: 今甘肅省敦煌市西南
+P035:
+  name: 幽州
+  modern: 今北京市及河北省北部一帶
+P036:
+  name: 涼州
+  modern: 今甘肅省武威市一帶
+P037:
+  name: 敦煌
+  modern: 今甘肅省敦煌市
+P038:
+  name: 交河
+  modern: 今新疆吐魯番市西北
+P039:
+  name: 驪山
+  modern: 今陝西省西安市臨潼區
+P040:
+  name: 黃鶴樓
+  modern: 今湖北省武漢市武昌蛇山
+P041:
+  name: 成都
+  aliases: [錦官城]
+  modern: 今四川省成都市
+P042:
+  name: 襄陽
+  modern: 今湖北省襄陽市
+P043:
+  name: 垓下
+  modern: 今安徽省靈璧縣東南
+P044:
+  name: 烏江
+  modern: 今安徽省和縣東北
+P045:
+  name: 彭城
+  modern: 今江蘇省徐州市
+P046:
+  name: 宣州
+  modern: 今安徽省宣城市
+P047:
+  name: 受降城
+  modern: 今內蒙古自治區巴彥淖爾市一帶
+P048:
+  name: 燕然
+  aliases: [杭愛山]
+  modern: 今蒙古國境內杭愛山
+P049:
+  name: 黑山
+  aliases: [殺虎山]
+  modern: 今內蒙古自治區
+P050:
+  name: 陰山
+  modern: 今內蒙古自治區中部
+P051:
+  name: 敕勒川
+  modern: 今內蒙古自治區土默川平原
+P052:
+  name: 汴京
+  aliases: [開封, 汴梁, 東京]
+  modern: 今河南省開封市
+P053:
+  name: 姑蘇
+  aliases: [蘇州]
+  modern: 今江蘇省蘇州市
+P054:
+  name: 臨安
+  aliases: [杭州, 餘杭]
+  modern: 今浙江省杭州市
+P055:
+  name: 劍閣
+  aliases: [劍門關]
+  modern: 今四川省劍閣縣
+P056:
+  name: 三峽
+  modern: 今重慶市至湖北省宜昌市長江段
+P057:
+  name: 阿房宮
+  modern: 今陝西省西安市西郊
+P058:
+  name: 未央宮
+  modern: 今陝西省西安市西北
+P059:
+  name: 長信宮
+  modern: 今陝西省西安市漢長安城內
+P060:
+  name: 驪宮
+  modern: 今陝西省西安市臨潼區驪山
+P061:
+  name: 天山
+  modern: 今新疆維吾爾自治區中部
+P062:
+  name: 祁連
+  aliases: [祁連山]
+  modern: 今甘肅省與青海省交界
+P063:
+  name: 遼海
+  aliases: [遼東]
+  modern: 今遼寧省一帶
+P064:
+  name: 渭城
+  aliases: [咸陽]
+  modern: 今陝西省咸陽市
+P065:
+  name: 蜀州
+  modern: 今四川省崇州市
+P066:
+  name: 滁州
+  modern: 今安徽省滁州市
+P067:
+  name: 靈璧
+  modern: 今安徽省靈璧縣
+P068:
+  name: 和縣
+  modern: 今安徽省和縣
+P069:
+  name: 金陵
+  aliases: [建康, 南京]
+  modern: 今江蘇省南京市
+P070:
+  name: 回樂
+  modern: 今寧夏回族自治區靈武市一帶
+P071:
+  name: 瀟湘
+  aliases: [瀟水, 湘水]
+  modern: 今湖南省
+P072:
+  name: 碣石
+  modern: 今河北省昌黎縣西北
+P073:
+  name: 平樂觀
+  modern: 今河南省洛陽市西
+P074:
+  name: 江夏
+  modern: 今湖北省武漢市武昌區
+P075:
+  name: 雲夢澤
+  aliases: [雲, 夢]
+  modern: 今湖北省南部、湖南省北部一帶

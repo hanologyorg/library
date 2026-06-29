@@ -1,6 +1,7 @@
 ---
 id: 14
 title: 第十四章（贊玄）
+title-en: Chapter 14: Praising the Mysterious
 contributors:
   - ref: Laozi
     role: author

@@ -1,6 +1,7 @@
 ---
 id: 28
 title: 第二十八章（反朴）
+title-en: Chapter 28: Returning to the Uncarved Block
 contributors:
   - ref: Laozi
     role: author
@@ -35,4 +36,3 @@ source:
 {11}聖人用之則為官長。{/11}
 
 {12}故大制不割。{/12}
-

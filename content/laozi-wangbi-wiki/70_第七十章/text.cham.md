@@ -1,6 +1,7 @@
 ---
 id: 70
 title: 第七十章
+title-en: Chapter 70
 contributors:
   - ref: Laozi
     role: author
@@ -21,4 +22,3 @@ source:
 {4}知我者希，則我者貴。{/4}
 
 {5}是以聖人被褐懷玉。{/5}
-

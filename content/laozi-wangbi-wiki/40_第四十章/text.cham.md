@@ -1,6 +1,7 @@
 ---
 id: 40
 title: 第四十章
+title-en: Chapter 40
 contributors:
   - ref: Laozi
     role: author
@@ -17,4 +18,3 @@ source:
 {2}弱者道之用。{/2}
 
 {3}天下萬物生於有，有生於無。{/3}
-

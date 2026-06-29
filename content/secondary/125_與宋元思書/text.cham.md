@@ -1,6 +1,7 @@
 ---
 id: 125
 title: 與宋元思書
+title-en: Letter to Song Yuansi
 contributors:
   - ref: A160
     role: author
@@ -22,26 +23,21 @@ genre: prose
 
 {4} meaning [任流水飄向各方。東西︰向東和向西，泛指向各方]
 
-{5} meaning [
-從富陽至桐廬。富陽︰今浙江省富陽縣。桐廬︰今浙江省
-桐廬縣
-]
+{5} meaning [從富陽至桐廬。富陽︰今浙江省富陽縣。桐廬︰今浙江省桐廬縣]
 
-{6} pron type:pinyin lang:cmn [piɑ̌o]
+{6} pron type:hom lang:yue [縹；piu5]
 
-{6} meaning [
-水色皆是一片青綠。縹︰淡青色。○粵[piu5]；。
-碧︰綠色
-]
+{6} pron type:pinyin lang:cmn [piǎo]
+
+{6} meaning [水色皆是一片青綠。縹︰淡青色。 ；。碧︰綠色]
 
 {7} meaning [連千丈深的水底都看得見]
 
-{8} pron type:pinyin lang:cmn [tuɑ̄n]
+{8} pron type:hom lang:yue [湍；teon1]
 
-{8} meaning [
-水流很急，比飛箭還快。湍︰急流的水。○粵[teon1]；
-。甚︰甚於、勝過
-]
+{8} pron type:pinyin lang:cmn [tuān]
+
+{8} meaning [水流很急，比飛箭還快。湍︰急流的水。 ；。甚︰甚於、勝過]
 
 {9} meaning [都長着耐冷常青的樹木]
 
@@ -49,7 +45,7 @@ genre: prose
 
 {11} pron type:hom lang:yue [莫；mok6]
 
-{11} pron type:pinyin lang:cmn [miɑ̌o]
+{11} pron type:pinyin lang:cmn [miǎo]
 
 {11} meaning [枝葉爭相往高處和遠處伸展。軒︰高舉貌。邈︰遙遠。]
 
@@ -63,19 +59,13 @@ genre: prose
 
 {15} pron type:pinyin lang:cmn [líng]
 
-{15} meaning [
-發出清脆的聲響。泠泠︰；。形容聲
-音清越、悠揚
-]
+{15} meaning [發出清脆的聲響。泠泠︰；。形容聲音清越、悠揚]
 
 {16} pron type:hom lang:yue [英；jing1]
 
 {16} pron type:pinyin lang:cmn [yīng]
 
-{16} meaning [
-和諧悅耳，自然成韻律。嚶嚶︰鳥鳴聲。；
-。韻︰
-]
+{16} meaning [和諧悅耳，自然成韻律。嚶嚶︰鳥鳴聲。； 。韻︰]
 
 {17} meaning [蟬就不斷地嘶鳴。轉︰通「囀」。鳥鳴，這裡借指蟬鳴]
 
@@ -83,35 +73,23 @@ genre: prose
 
 {19} pron type:hom lang:yue [冤；jyun1]
 
-{19} pron type:pinyin lang:cmn [yuɑ̄n]
+{19} pron type:hom lang:yue [例；lai6]
 
-{19} meaning [
-這裡比喻為功名利祿而極力高攀的人。句出見《詩經．大
-雅．旱麓》︰「鳶飛戾天，魚躍於淵。」鳶︰又名黑耳鳶。一種兇猛的
-鳥。；。戾︰至、到。，又作
-[例]，[lai6]
-]
+{19} pron type:pinyin lang:cmn [yuān]
+
+{19} meaning [這裡比喻為功名利祿而極力高攀的人。句出見《詩經．大雅．旱麓》︰「鳶飛戾天，魚躍於淵。」鳶︰又名黑耳鳶。一種兇猛的鳥。；。戾︰至、到。，又作]
 
 {20} meaning [看了山峰就停止追求名利的欲望。息︰停止]
 
-{21} meaning [
-處理政事的人。經綸︰規劃。經︰理出絲緒。綸︰編絲成
-繩。世務︰政事
-]
+{21} meaning [處理政事的人。經綸︰規劃。經︰理出絲緒。綸︰編絲成繩。世務︰政事]
 
-{22} meaning [
-探視山谷而流連忘返，興起隱居之念。窺︰探視。反︰音義
-俱同「返」
-]
+{22} meaning [探視山谷而流連忘返，興起隱居之念。窺︰探視。反︰音義俱同「返」]
 
 {23} pron type:hom lang:yue [珂；o1]
 
 {23} pron type:pinyin lang:cmn [kē]
 
-{23} meaning [
-橫生的樹枝遮蔽了天空。柯︰樹枝。；。
-蔽︰遮蔽
-]
+{23} meaning [橫生的樹枝遮蔽了天空。柯︰樹枝。；。 蔽︰遮蔽]
 
 {24} meaning [雖在白天，卻像黃昏一樣]
 

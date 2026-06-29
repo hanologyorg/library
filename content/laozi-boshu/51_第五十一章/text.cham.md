@@ -1,6 +1,7 @@
 ---
 id: 51
 title: 第五十一章（尊貴）
+title-en: Chapter 51: Honor and Nobility
 contributors:
   - ref: Laozi
     role: author
@@ -48,4 +49,3 @@ boshuTitle: 尊貴
 長而弗宰也。
 
 此之謂玄德。{/5}
-

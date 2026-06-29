@@ -1,12 +1,17 @@
 ---
 id: 37
 title: 孟子注䟽巻八上
+title-en: Mencius Commentary, Scroll 8, Part 1
 contributors:
-  - ref: 趙岐
-    role: annotator
+- ref: A201
+  role: annotator
 date:
   dynasty: 東漢
 genre: prose
+hierarchy:
+  volume: 8
+  subvolume: 上
+  type: volume-marker
 ---
 
 孟子注䟽巻八上考證

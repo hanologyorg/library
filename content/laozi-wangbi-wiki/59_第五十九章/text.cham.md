@@ -1,6 +1,7 @@
 ---
 id: 59
 title: 第五十九章
+title-en: Chapter 59
 contributors:
   - ref: Laozi
     role: author
@@ -25,4 +26,3 @@ source:
 {6}有國之母，可以長久；{/6}
 
 {7}是謂深根固柢，長生久視之道。{/7}
-

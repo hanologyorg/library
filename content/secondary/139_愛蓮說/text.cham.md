@@ -1,6 +1,7 @@
 ---
 id: 139
 title: 愛蓮說
+title-en: On the Love of the Lotus
 contributors:
   - ref: A178
     role: author

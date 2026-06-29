@@ -1,6 +1,7 @@
 ---
 id: 73
 title: 第七十三章
+title-en: Chapter 73
 contributors:
   - ref: Laozi
     role: author
@@ -29,4 +30,3 @@ source:
 {8}繟然而善謀。{/8}
 
 {9}天網恢恢，疏而不失。{/9}
-

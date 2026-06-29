@@ -1,6 +1,7 @@
 ---
 id: 24
 title: 第二十四章（苦恩）
+title-en: Chapter 24: Bitter Kindness
 contributors:
   - ref: Laozi
     role: author
@@ -29,4 +30,3 @@ source:
 {8}物或惡之。{/8}
 
 {9}故有道者不處。{/9}
-

@@ -1,6 +1,7 @@
 ---
 id: 110
 title: 愚公移山
+title-en: The Foolish Old Man Removes the Mountains
 contributors:
   - ref: A200
     role: author

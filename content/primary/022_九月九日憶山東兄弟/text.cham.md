@@ -1,6 +1,7 @@
 ---
 id: 22
 title: 九月九日憶山東兄弟
+title-en: Thinking of My Brothers on the Ninth of September
 contributors:
   - ref: A016
     role: author
@@ -12,7 +13,7 @@ genre: poetry
 
 獨在{1}異鄉{/1}為{2}異客{/2}，
 
-每逢{3}佳節{4}{/3}倍{/4}思親。
+每逢{3}佳節{/3}{4}倍{/4}思親。
 
 {5}遙知{/5}兄弟登高處，
 
@@ -24,10 +25,7 @@ genre: poetry
 
 @title meaning [中國傳統節日重陽節，有登高的風俗。]
 
-@title meaning [
-此指詩人故鄉蒲州（今山西省永濟縣），因在華山以東，故稱山
-東。
-]
+@title meaning [此指詩人故鄉蒲州（今山西省永濟縣），因在華山以東，故稱山東。]
 
 {1} meaning [他鄉。因為蒲州是王維的故鄉，長安對他來說便是「異鄉」。]
 
@@ -43,7 +41,4 @@ genre: poetry
 
 {6} pron type:pinyin lang:cmn [zhūyú]
 
-{6} meaning [
-一種有濃烈香氣的植物。古
-時人們習慣在重陽節把茱萸插在頭上，據說可以祛邪增壽。
-]
+{6} meaning [一種有濃烈香氣的植物。古時人們習慣在重陽節把茱萸插在頭上，據說可以祛邪增壽。]

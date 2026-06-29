@@ -1,6 +1,7 @@
 ---
 id: 16
 title: 第十六章
+title-en: Chapter 16
 contributors:
   - ref: Laozi
     role: author
@@ -19,3 +20,6 @@ source:
 {3}復命曰常，知常曰明。不知常，妄作凶。{/3}
 
 {4}知常容，容乃公，公乃王，王乃天，天乃道，道乃久，沒身不殆。{/4}
+
+## 注釋
+

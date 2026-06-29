@@ -1,6 +1,7 @@
 ---
 id: 8
 title: 第八章（易性）
+title-en: Chapter 8: Changing the Nature
 contributors:
   - ref: Laozi
     role: author

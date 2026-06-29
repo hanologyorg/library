@@ -1,6 +1,7 @@
 ---
 id: 13
 title: 第十三章
+title-en: Chapter 13
 contributors:
   - ref: Laozi
     role: author
@@ -23,4 +24,3 @@ source:
 {5}吾有何患？故貴以身為天下，若可寄天下；{/5}
 
 {6}愛以身為天下，若可託天下。{/6}
-

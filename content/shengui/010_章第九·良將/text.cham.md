@@ -1,15 +1,19 @@
 ---
 id: 10
 title: 章第九·良將
+title-en: Chapter 9: The Good General
 contributors:
-  - ref: C004
-    role: author
+- ref: C004
+  role: author
 date:
   dynasty: 唐
 genre: prose
 source:
   textRef: shengui
   relation: section
+hierarchy:
+  chapter: 良將
+  chapterNumber: 9
 ---
 夫良將者，國之柱石也。三軍之命，懸於一人。是以良將之德，在乎智、信、仁、勇、嚴五者兼備。
 
@@ -29,12 +33,12 @@ source:
 
 ## 注釋
 
-{1} person [孫武][孫武，春秋時齊國人，仕吳。著有《孫子兵法》，被譽為「兵聖」。]
+{1} person ref:A211 [孫武][孫武，春秋時齊國人，仕吳。著有《孫子兵法》，被譽為「兵聖」。]
 
-{2} place [吳][春秋時吳國，在今江蘇蘇州一帶。]
+{2} place ref:P001 [吳][春秋時吳國，在今江蘇蘇州一帶。]
 
-{3} person [吳起][吳起（？—前381），衛國人，戰國名將。與士卒同甘共苦。見《史記·吳起列傳》。]
+{3} person ref:A212 [吳起][吳起（？—前381），衛國人，戰國名將。與士卒同甘共苦。見《史記·吳起列傳》。]
 
-{4} allusion source:孫子兵法 [孫子][《孫子兵法·計篇》。孫武著，中國最古兵書。]
+{4} allusion source:sunzibingfa [孫子][《孫子兵法·計篇》。孫武著，中國最古兵書。]
 
-{5} person [李廣][李廣（？—前119），隴西成紀人。西漢名將，號「飛將軍」。見《史記·李將軍列傳》。]
+{5} person ref:A213 [李廣][李廣（？—前119），隴西成紀人。西漢名將，號「飛將軍」。見《史記·李將軍列傳》。]

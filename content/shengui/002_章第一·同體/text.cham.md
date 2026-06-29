@@ -1,15 +1,19 @@
 ---
 id: 2
 title: 章第一·同體
+title-en: Chapter 1: Shared Identity
 contributors:
-  - ref: C004
-    role: author
+- ref: C004
+  role: author
 date:
   dynasty: 唐
 genre: prose
 source:
   textRef: shengui
   relation: section
+hierarchy:
+  chapter: 同體
+  chapterNumber: 1
 ---
 夫人臣之於君也，猶四肢之載{1}元首{/1}，耳目之為心使也。
 
@@ -83,30 +87,30 @@ source:
 
 {1} meaning [元首][頭腦。喻君主。語出《尚書·益稷》。]
 
-{2} allusion source:尚書 [虞書][《尚書》之一部分，記虞舜之事。引文見《益稷》篇。]
+{2} allusion source:shangshu [虞書][《尚書》之一部分，記虞舜之事。引文見《益稷》篇。]
 
 {3} meaning [股肱][大腿與上臂。喻左右輔佐之臣。]
 
 {4} meaning [休戚][歡樂與憂愁。喻同甘共苦。]
 
-{5} allusion source:尚書 [周書][《尚書》之一部分。引文見《泰誓》。]
+{5} allusion source:shangshu [周書][《尚書》之一部分。引文見《泰誓》。]
 
-{6} person [殷紂][商紂王（？—前1046），商朝末代君主，以殘暴亡國。]
+{6} person ref:A215 [殷紂][商紂王（？—前1046），商朝末代君主，以殘暴亡國。]
 
-{7} person [周武][周武王姬發，伐紂建周。]
+{7} person ref:A216 [周武][周武王姬發，伐紂建周。]
 
-{8} event [亂臣十人][周武王十位輔臣。見《論語·泰伯》。]
+{8} event ref:E006 [亂臣十人][周武王十位輔臣。見《論語·泰伯》。]
 
-{9} person [舜][帝舜，上古聖王。]
+{9} person ref:A214 [舜][帝舜，上古聖王。]
 
-{10} person [屠蒯][春秋時晉國樂師，曾以樂諫。見《左傳·昭公九年》。]
+{10} person ref:A202 [屠蒯][春秋時晉國樂師，曾以樂諫。見《左傳·昭公九年》。]
 
-{11} person [軒轅氏][黃帝，姓公孫，名軒轅。傳說中華人文初祖。]
+{11} person ref:A217 [軒轅氏][黃帝，姓公孫，名軒轅。傳說中華人文初祖。]
 
-{12} allusion source:屍子 [屍子][戰國時屍佼所著。原書已佚，有輯本。]
+{12} allusion source:shizi [屍子][戰國時屍佼所著。原書已佚，有輯本。]
 
 {13} meaning [九重][宮禁深處。古代天子所居九重門。]
 
-{14} person [陸景][三國吳人，著有《典語》。]
+{14} person ref:A203 [陸景][三國吳人，著有《典語》。]
 
-{15} allusion source:典語 [典語][三國吳陸景所著政論。]
+{15} allusion source:dianyu [典語][三國吳陸景所著政論。]

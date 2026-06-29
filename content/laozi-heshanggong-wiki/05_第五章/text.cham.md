@@ -1,6 +1,7 @@
 ---
 id: 5
 title: 第五章（虛用）
+title-en: Chapter 5: The Uses of Emptiness
 contributors:
   - ref: Laozi
     role: author
@@ -29,4 +30,3 @@ source:
 {8}多言數窮，{/8}
 
 {9}不如守中。{/9}
-

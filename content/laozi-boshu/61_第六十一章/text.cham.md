@@ -1,6 +1,7 @@
 ---
 id: 61
 title: 第六十一章（處下）
+title-en: Chapter 61: Dwelling Below
 contributors:
   - ref: Laozi
     role: author
@@ -40,4 +41,3 @@ boshuTitle: 處下
 小邦者，不過欲入事人。{/4}
 
 {5}夫皆得亓欲，則大者宜為下。{/5}
-

@@ -1,6 +1,7 @@
 ---
 id: 38
 title: 第三十八章（論德）
+title-en: Chapter 38: Discussing Virtue
 contributors:
   - ref: Laozi
     role: author

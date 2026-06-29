@@ -1,6 +1,7 @@
 ---
 id: 9
 title: 第九章（持盈）
+title-en: Chapter 9: Maintaining Fullness
 contributors:
   - ref: Laozi
     role: author
@@ -24,4 +25,3 @@ boshuTitle: 持盈
 {4}貴富而驕，自遺咎也。{/4}
 
 {5}功述身芮，天之道也。{/5}
-

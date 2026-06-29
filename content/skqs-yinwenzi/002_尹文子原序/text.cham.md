@@ -1,9 +1,12 @@
 ---
 id: 2
 title: 尹文子原序
+title-en: Original Preface to Yinwenzi
 date:
   dynasty: 周
 genre: prose
+hierarchy:
+  type: supplementary
 ---
 
 尹文子者盖出於周之尹氏齊宣王時居稷下與宋鈃彭𫎇田駢同學於公孫龍公孫龍稱之著書一篇多所彌綸荘子曰不累於物不茍於人不忮於衆願天下之安寧以活於民命人我之養畢足而止之以此白心見侮不辱此其道也而劉向亦以其學本於黄老大較刑名家也近為誣矣余黄初末始到京師繆熙伯以此書見示意其玩之而多脱誤聊試條次𢰅定為上下篇亦未能究其詳也仲長統撰

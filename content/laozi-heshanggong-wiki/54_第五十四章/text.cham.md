@@ -1,6 +1,7 @@
 ---
 id: 54
 title: 第五十四章（修觀）
+title-en: Chapter 54: Cultivating Observation
 contributors:
   - ref: Laozi
     role: author
@@ -39,4 +40,3 @@ source:
 {13}以天下觀天下。{/13}
 
 {14}吾何以知天下之然哉，以此。{/14}
-

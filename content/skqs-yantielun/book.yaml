@@ -1,6 +1,22 @@
 id: skqs-yantielun
 title: 鹽鐵論
+title-en: Discourses on Salt and Iron (Siku Quanshu Edition)
 subtitle: 四庫全書本
 genre: prose
 date:
   dynasty: 漢
+layers:
+  - id: zhangzhiang
+    label: 張之象注
+    shortLabel: 注
+    contributor: C015
+    role: annotator
+    nature: zhu
+    displayOrder: 1
+  - id: yinyi
+    label: 音義
+    shortLabel: 音
+    contributor: C010
+    role: annotator
+    nature: yinyi
+    displayOrder: 2

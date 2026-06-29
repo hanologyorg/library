@@ -1,6 +1,7 @@
 ---
 id: 39
 title: 第三十九章（法本）
+title-en: Chapter 39: The Foundation of Law
 contributors:
   - ref: Laozi
     role: author

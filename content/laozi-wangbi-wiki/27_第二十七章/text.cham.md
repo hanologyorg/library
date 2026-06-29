@@ -1,6 +1,7 @@
 ---
 id: 27
 title: 第二十七章
+title-en: Chapter 27
 contributors:
   - ref: Laozi
     role: author
@@ -29,4 +30,3 @@ source:
 {8}不貴其師，不愛其資，雖智大迷，{/8}
 
 {9}是謂要妙。{/9}
-

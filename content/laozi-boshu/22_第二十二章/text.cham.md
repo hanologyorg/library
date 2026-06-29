@@ -1,6 +1,7 @@
 ---
 id: 22
 title: 第二十二章（執一）
+title-en: Chapter 22: Grasping the One
 contributors:
   - ref: Laozi
     role: author
@@ -44,4 +45,3 @@ boshuTitle: 執一
 {5}古之所謂曲全者，
 
 幾語才，誠全歸之。{/5}
-

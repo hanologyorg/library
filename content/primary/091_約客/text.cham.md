@@ -1,6 +1,7 @@
 ---
 id: 91
 title: 約客
+title-en: Awaiting a Guest
 contributors:
   - ref: A047
     role: author

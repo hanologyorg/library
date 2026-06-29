@@ -1,6 +1,7 @@
 ---
 id: 32
 title: 第三十二章（聖德）
+title-en: Chapter 32: Sage Virtue
 contributors:
   - ref: Laozi
     role: author
@@ -31,4 +32,3 @@ source:
 {9}知之，所以不殆。{/9}
 
 {10}譬道之在天下，猶川谷之與江海。{/10}
-

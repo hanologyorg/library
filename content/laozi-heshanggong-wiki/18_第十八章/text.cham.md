@@ -1,6 +1,7 @@
 ---
 id: 18
 title: 第十八章（俗薄）
+title-en: Chapter 18: The Decline of Custom
 contributors:
   - ref: Laozi
     role: author
@@ -19,4 +20,3 @@ source:
 {3}六親不和，有孝慈。{/3}
 
 {4}國家昏亂，有忠臣。{/4}
-

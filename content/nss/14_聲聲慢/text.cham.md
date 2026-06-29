@@ -1,6 +1,7 @@
 ---
 id: 14
 title: 聲聲慢
+title-en: Slow, Slow Tune
 contributors:
   - ref: A194
     role: author

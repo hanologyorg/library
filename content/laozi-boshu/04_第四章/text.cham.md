@@ -1,6 +1,7 @@
 ---
 id: 4
 title: 第四章（道用）
+title-en: Chapter 4: The Use of the Way
 contributors:
   - ref: Laozi
     role: author
@@ -24,4 +25,3 @@ boshuTitle: 道用
 {3}湛呵，似或存。
 
 吾不知誰子也。象帝之先。{/3}
-

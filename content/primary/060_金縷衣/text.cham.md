@@ -1,6 +1,7 @@
 ---
 id: 60
 title: 金縷衣
+title-en: The Golden-Threaded Robe
 contributors:
   - ref: A033
     role: author
@@ -10,7 +11,7 @@ date:
 genre: poetry
 ---
 
-勸君{1}莫惜{2}{/1}金縷衣{/2}，
+勸君{1}莫惜{/1}{2}金縷衣{/2}，
 
 勸君{3}惜取{/3}少年時！
 

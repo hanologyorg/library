@@ -1,6 +1,7 @@
 ---
 id: 51
 title: 竹枝詞（其一）
+title-en: Bamboo Branch Song, No. 1
 contributors:
   - ref: A027
     role: author
@@ -20,14 +21,8 @@ genre: poetry
 
 {1} meaning [形容江面平靜，沒有波浪。]
 
-{2} meaning [
-一作踏歌。踏歌是當時民間一種歌唱方式，歌者牽手，一邊用腳
-打着節拍，一邊唱歌。
-]
+{2} meaning [一作踏歌。踏歌是當時民間一種歌唱方式，歌者牽手，一邊用腳打着節拍，一邊唱歌。]
 
 {3} meaning [說是。]
 
-{4} meaning [
-是「情」的雙關隱語。「有晴」、「無晴」即是「有情」、「無情」
-的意思。
-]
+{4} meaning [是「情」的雙關隱語。「有晴」、「無晴」即是「有情」、「無情」 的意思。]

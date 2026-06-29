@@ -1,6 +1,7 @@
 ---
 id: 97
 title: 畫雞
+title-en: Painting a Rooster
 contributors:
   - ref: A052
     role: author

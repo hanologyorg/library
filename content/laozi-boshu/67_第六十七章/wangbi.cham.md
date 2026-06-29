@@ -1,9 +1,8 @@
 ---
-type: secondary
 base: text.cham.md
 contributor: A201
-role: commentator
-nature: commentary
+role: annotator
+nature: zhu
 ---
 
 ## 注釋
@@ -18,5 +17,3 @@ nature: commentary
 {4} commentary [且，猶取也。]
 
 {5} commentary [相慜而不避於難，故勝也。]
-
-{5} commentary []

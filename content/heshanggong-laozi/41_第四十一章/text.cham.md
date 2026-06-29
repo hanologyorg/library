@@ -1,6 +1,7 @@
 ---
 id: 41
 title: 第四十一章（同異）
+title-en: Chapter 41: Same and Different
 contributors:
   - ref: Laozi
     role: author

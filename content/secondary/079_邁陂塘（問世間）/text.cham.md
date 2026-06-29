@@ -1,6 +1,7 @@
 ---
 id: 79
 title: 邁陂塘（問世間）
+title-en: Mai Bei Tang (Ask the World)
 contributors:
   - ref: A130
     role: author
@@ -22,9 +23,9 @@ genre: poetry
 
 渺萬里層雲，千山暮雪，隻影向誰去？{12}橫汾路{/12}，寂寞當年
 
-簫鼓，荒煙依舊{14}平楚{/14}。{15}招魂楚些何嗟及{/15}，{16}山鬼{/16}暗啼風雨。
+簫鼓，荒煙依舊{13}平楚{/13}。{14}招魂楚些何嗟及{/14}，{15}山鬼{/15}暗啼風雨。
 
-天也妒，未信與，鶯兒燕子俱黃土。千秋萬古，為留待{17}騷人{/17}，狂
+天也妒，未信與，鶯兒燕子俱黃土。千秋萬古，為留待{16}騷人{/16}，狂
 
 歌痛飲，來訪雁丘處。
 
@@ -34,10 +35,7 @@ genre: poetry
 
 @title pron type:pinyin lang:cmn [bēi]
 
-@title meaning [
-詞牌。又名《買陂塘》、《雙蕖怨》、《摸魚兒》，上片六仄
-韻，下片七仄韻。陂：
-]
+@title meaning [詞牌。又名《買陂塘》、《雙蕖怨》、《摸魚兒》，上片六仄韻，下片七仄韻。陂：]
 
 {2} meaning [即公元1205年，金朝泰和五年]
 
@@ -45,7 +43,7 @@ genre: poetry
 
 {3} pron type:pinyin lang:cmn [bīng]
 
-{3} meaning [今山西太原。幷：]
+{3} meaning [今山西太原。幷：同「并」]
 
 {4} meaning [河流，出自山西寧武，西南注入黃河]
 
@@ -57,13 +55,13 @@ genre: poetry
 
 {6} meaning [此處作墳墓解]
 
-{7} meaning [音樂的意思，即配樂]
+{7} zhiyin [樂的意思，即配樂]
 
 {8} meaning [或作「恨人間」]
 
 {9} pron type:hom lang:yue [交；gaau1]
 
-{9} pron type:pinyin lang:cmn [jiɑ̄o]
+{9} pron type:pinyin lang:cmn [jiāo]
 
 {9} meaning [令到。]
 
@@ -73,16 +71,14 @@ genre: poetry
 
 {12} meaning [當年漢武帝巡幸之處，汾水一帶]
 
-{14} meaning [平林，平原上的樹林]
+{13} meaning [平林，平原上的樹林]
 
-{15} pron type:pinyin lang:cmn [suò]
+{14} pron type:hom lang:yue [疏；so3]
 
-{15} meaning [
-《楚辭．招魂》中多以「些」為句末助詞，後以「楚
-些」為楚辭代稱。何嗟及，即嗟何及，嗟嘆怎及得上。些：○粵[疏]，
-[so3]
-]
+{14} pron type:pinyin lang:cmn [suò]
 
-{16} meaning [山中神女]
+{14} meaning [《楚辭．招魂》中多以「些」為句末助詞，後以「楚些」為楚辭代稱。何嗟及，即嗟何及，嗟嘆怎及得上。些：]
 
-{17} meaning [屈原曾作《離騷》，後以騷人泛指作詩詞的人]
+{15} meaning [山中神女]
+
+{16} meaning [屈原曾作《離騷》，後以騷人泛指作詩詞的人]

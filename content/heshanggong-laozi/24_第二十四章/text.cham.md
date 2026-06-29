@@ -1,6 +1,7 @@
 ---
 id: 24
 title: 第二十四章（苦恩）
+title-en: Chapter 24: Bitter Kindness
 contributors:
   - ref: Laozi
     role: author

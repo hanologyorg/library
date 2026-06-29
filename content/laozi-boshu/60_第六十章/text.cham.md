@@ -1,6 +1,7 @@
 ---
 id: 60
 title: 第六十章（居位）
+title-en: Chapter 60: Dwelling in Position
 contributors:
   - ref: Laozi
     role: author
@@ -26,4 +27,3 @@ boshuTitle: 居位
 聖人亦弗傷也。{/2}
 
 {3}夫兩不相傷，故德交歸焉。{/3}
-

@@ -1,6 +1,7 @@
 ---
 id: 5
 title: 程門立雪
+title-en: Standing in Snow at Master Cheng's Door
 contributors:
   - ref: A102
     role: author

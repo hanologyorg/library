@@ -1,6 +1,7 @@
 ---
 id: 14
 title: 病牛
+title-en: The Sick Ox
 contributors:
   - ref: A042
     role: author

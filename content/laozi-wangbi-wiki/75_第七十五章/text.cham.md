@@ -1,6 +1,7 @@
 ---
 id: 75
 title: 第七十五章
+title-en: Chapter 75
 contributors:
   - ref: Laozi
     role: author
@@ -13,4 +14,3 @@ source:
   relation: section
 ---
 {1}民之饑，以其上食稅之多，是以饑。民之難治，以其上之有為，是以難治。民之輕死，以其上求生之厚，是以輕死。夫唯無以生為者，是賢於貴生。{/1}
-

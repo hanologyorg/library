@@ -1,6 +1,7 @@
 ---
 id: 67
 title: 第六十七章
+title-en: Chapter 67
 contributors:
   - ref: Laozi
     role: author
@@ -27,4 +28,3 @@ source:
 夫慈以戰則勝，{/6}
 
 {7}以守則固。天將救之，以慈衛之。{/7}
-

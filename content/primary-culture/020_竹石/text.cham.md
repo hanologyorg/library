@@ -1,6 +1,7 @@
 ---
 id: 20
 title: 竹石
+title-en: Bamboo and Rock
 contributors:
   - ref: A054
     role: author

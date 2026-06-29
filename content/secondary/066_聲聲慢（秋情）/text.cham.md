@@ -1,6 +1,7 @@
 ---
 id: 66
 title: 聲聲慢（秋情）
+title-en: Sheng Sheng Man (Autumn Sorrow)
 contributors:
   - ref: A125
     role: author

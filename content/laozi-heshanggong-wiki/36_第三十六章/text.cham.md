@@ -1,6 +1,7 @@
 ---
 id: 36
 title: 第三十六章（微明）
+title-en: Chapter 36: Subtle Light
 contributors:
   - ref: Laozi
     role: author
@@ -27,4 +28,3 @@ source:
 {7}魚不可脫於淵，{/7}
 
 {8}國之利器，不可以示人。{/8}
-

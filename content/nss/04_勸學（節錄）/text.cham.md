@@ -1,6 +1,7 @@
 ---
 id: 4
 title: 勸學（節錄）
+title-en: An Exhortation to Learning (Excerpt)
 contributors:
   - ref: A184
     role: author

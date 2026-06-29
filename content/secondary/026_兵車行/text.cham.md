@@ -1,6 +1,7 @@
 ---
 id: 26
 title: 兵車行
+title-en: Song of the War Chariots
 contributors:
   - ref: A020
     role: author

@@ -1,6 +1,7 @@
 ---
 id: 58
 title: 第五十八章（順化）
+title-en: Chapter 58: Following Transformation
 contributors:
   - ref: Laozi
     role: author

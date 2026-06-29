@@ -1,6 +1,7 @@
 ---
 id: 20
 title: 芙蓉樓送辛漸
+title-en: Farewell to Xin Jian at Lotus Tower
 contributors:
   - ref: A017
     role: author
@@ -20,12 +21,6 @@ genre: poetry
 
 {1} meaning [指寒雨入吳]
 
-{2} meaning [
-江北的山。長江下游江北淮南一帶古時屬楚。孤：形容楚山孤零
-零的樣子
-]
+{2} meaning [江北的山。長江下游江北淮南一帶古時屬楚。孤：形容楚山孤零零的樣子]
 
-{3} meaning [
-比喻自己心地純潔，未受世俗塵垢玷污。鮑照《白頭
-吟》：「直如朱絲繩，清如玉壺冰。」
-]
+{3} meaning [比喻自己心地純潔，未受世俗塵垢玷污。鮑照《白頭吟》：「直如朱絲繩，清如玉壺冰。」]

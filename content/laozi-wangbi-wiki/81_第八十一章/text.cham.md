@@ -1,6 +1,7 @@
 ---
 id: 81
 title: 第八十一章
+title-en: Chapter 81
 contributors:
   - ref: Laozi
     role: author
@@ -29,4 +30,3 @@ source:
 {7}天之道，利而不害；{/7}
 
 {8}聖人之道，為而不爭。{/8}
-

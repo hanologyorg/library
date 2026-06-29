@@ -1,6 +1,7 @@
 ---
 id: 35
 title: 秋浦歌
+title-en: Song of Qiupu
 contributors:
   - ref: A018
     role: author

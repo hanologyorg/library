@@ -1,6 +1,7 @@
 ---
 id: 50
 title: 第五十章（生死）
+title-en: Chapter 50: Life and Death
 contributors:
   - ref: Laozi
     role: author
@@ -44,4 +45,3 @@ boshuTitle: 生死
 {5}夫何故也？
 
 以亓无死地焉。{/5}
-

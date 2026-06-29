@@ -1,6 +1,7 @@
 ---
 id: 26
 title: 季札掛劍
+title-en: Ji Zha Hangs His Sword
 contributors:
   - ref: A102
     role: author

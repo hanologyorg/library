@@ -1,6 +1,7 @@
 ---
 id: 3
 title: 逍遙遊（節錄）
+title-en: Free and Easy Wandering (Excerpt)
 contributors:
   - ref: A183
     role: author

@@ -1,6 +1,7 @@
 ---
 id: 47
 title: 第四十七章（鑑遠）
+title-en: Chapter 47: Reflecting Afar
 contributors:
   - ref: Laozi
     role: author
@@ -23,4 +24,3 @@ source:
 {5}不見而名，{/5}
 
 {6}不為而成。{/6}
-

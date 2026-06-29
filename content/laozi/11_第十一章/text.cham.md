@@ -1,6 +1,7 @@
 ---
 id: 11
 title: 第十一章
+title-en: Chapter 11
 contributors:
   - ref: Laozi
     role: author
@@ -19,3 +20,6 @@ source:
 {3}鑿戶牖以為室，當其無，有室之用。{/3}
 
 {4}故有之以為利，無之以為用。{/4}
+
+## 注釋
+

@@ -1,8 +1,8 @@
 ---
 base: text.cham.md
-contributor: 四庫全書館臣
-role: commentator
-nature: commentary
+contributor: C010
+role: annotator
+nature: shu
 ---
 
 
@@ -11,10 +11,10 @@ nature: commentary
 
 {1} meaning [常樅老子師]
 
-{2} meaning [音藥]
+{2} zhiyin [藥]
 
-{3} meaning [音昧]
+{3} zhiyin [昧]
 
-{4} meaning [音賢]
+{4} zhiyin [賢]
 
-{5} meaning [音依]
+{5} zhiyin [依]

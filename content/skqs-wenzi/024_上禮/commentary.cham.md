@@ -1,14 +1,14 @@
 ---
 base: text.cham.md
-contributor: 四庫全書館臣
-role: commentator
-nature: commentary
+contributor: C010
+role: annotator
+nature: shu
 ---
 
 
 
 ## 注釋
 
-{1} meaning [古堯切]
+{1} fanqie upper:古 lower:堯 [音][古堯切]
 
-{2} meaning [音囚]
+{2} zhiyin [囚]

@@ -1,6 +1,7 @@
 ---
 id: 64
 title: 第六十四章
+title-en: Chapter 64
 contributors:
   - ref: Laozi
     role: author
@@ -29,4 +30,3 @@ source:
 {8}學不學，復眾人之所過。{/8}
 
 {9}以輔萬物之自然，而不敢為。{/9}
-

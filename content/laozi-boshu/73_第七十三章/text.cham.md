@@ -1,6 +1,7 @@
 ---
 id: 73
 title: 第七十三章（天網）
+title-en: Chapter 73: Heaven's Net
 contributors:
   - ref: Laozi
     role: author
@@ -34,4 +35,3 @@ boshuTitle: 天網
 彈而善謀。{/3}
 
 {4}天網恢恢，疏而不失。{/4}
-

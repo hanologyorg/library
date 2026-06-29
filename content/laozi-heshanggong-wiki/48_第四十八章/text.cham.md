@@ -1,6 +1,7 @@
 ---
 id: 48
 title: 第四十八章（忘知）
+title-en: Chapter 48: Forgetting Knowledge
 contributors:
   - ref: Laozi
     role: author
@@ -25,4 +26,3 @@ source:
 {6}取天下常以無事，{/6}
 
 {7}及其有事，不足以取天下。{/7}
-

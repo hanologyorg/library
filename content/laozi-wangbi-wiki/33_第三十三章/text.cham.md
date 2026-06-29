@@ -1,6 +1,7 @@
 ---
 id: 33
 title: 第三十三章
+title-en: Chapter 33
 contributors:
   - ref: Laozi
     role: author
@@ -23,4 +24,3 @@ source:
 {5}不失其所者久。{/5}
 
 {6}死而不亡者壽。{/6}
-

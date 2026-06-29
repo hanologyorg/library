@@ -1,8 +1,8 @@
 ---
 base: text.cham.md
-contributor: 四庫全書館臣
-role: commentator
-nature: commentary
+contributor: C010
+role: annotator
+nature: shu
 ---
 
 
@@ -11,6 +11,6 @@ nature: commentary
 
 {1} meaning [上襖下滔]
 
-{2} meaning [音浮]
+{2} zhiyin [浮]
 
-{3} meaning [音遘]
+{3} zhiyin [遘]

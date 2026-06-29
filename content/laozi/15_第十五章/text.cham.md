@@ -1,6 +1,7 @@
 ---
 id: 15
 title: 第十五章
+title-en: Chapter 15
 contributors:
   - ref: Laozi
     role: author
@@ -25,3 +26,6 @@ source:
 {6}孰能濁以靜之徐清？孰能安以久動之徐生？{/6}
 
 {7}保此道者不欲盈。夫唯不盈，故能蔽不新成。{/7}
+
+## 注釋
+

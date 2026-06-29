@@ -1,6 +1,7 @@
 ---
 id: 129
 title: 師說
+title-en: On the Teacher
 contributors:
   - ref: A026
     role: author

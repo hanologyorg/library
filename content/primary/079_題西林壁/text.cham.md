@@ -1,6 +1,7 @@
 ---
 id: 79
 title: 題西林壁
+title-en: Inscribed on the Wall of Xilin Temple
 contributors:
   - ref: A041
     role: author
@@ -22,11 +23,7 @@ genre: poetry
 
 ## 注釋
 
-@title meaning [
-題詩在西林寺的牆壁上。題：書寫。題壁，即寫在牆上。西
-林：即西林寺，在廬山西北麓，始建於東晉，宋代改名乾明寺，是廬山
-著名的古剎之一。
-]
+@title meaning [題詩在西林寺的牆壁上。題：書寫。題壁，即寫在牆上。西林：即西林寺，在廬山西北麓，始建於東晉，宋代改名乾明寺，是廬山著名的古剎之一。]
 
 @title meaning [即西林寺，在廬山西北麓，始建於東晉，宋代改名乾明寺，是廬山]
 
@@ -36,10 +33,7 @@ genre: poetry
 
 {3} meaning [高而陡峭的山。]
 
-{4} meaning [
-從遠處、近處、高處、低處各個不同的角度和位置看
-廬山，所看到的景象並不相同。
-]
+{4} meaning [從遠處、近處、高處、低處各個不同的角度和位置看廬山，所看到的景象並不相同。]
 
 {5} meaning [指廬山的整體面貌。]
 

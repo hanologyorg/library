@@ -1,6 +1,7 @@
 ---
 id: 68
 title: 第六十八章（不爭）
+title-en: Chapter 68: Not Contending
 contributors:
   - ref: Laozi
     role: author
@@ -30,4 +31,3 @@ boshuTitle: 不爭
 是謂天。
 
 古之極也。{/2}
-

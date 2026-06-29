@@ -1,6 +1,7 @@
 ---
 id: 39
 title: 第三十九章（得一）
+title-en: Chapter 39: Obtaining the One
 contributors:
   - ref: Laozi
     role: author
@@ -52,4 +53,3 @@ boshuTitle: 得一
 {5}故：致數與无與。
 
 是故不欲祿祿若玉，硌硌若石。{/5}
-

@@ -1,6 +1,7 @@
 ---
 id: 64
 title: 第六十四章（守微）
+title-en: Chapter 64: Guarding the Subtle
 contributors:
   - ref: Laozi
     role: author
@@ -53,4 +54,3 @@ source:
 {20}以輔萬物之自然。{/20}
 
 {21}而不敢為。{/21}
-

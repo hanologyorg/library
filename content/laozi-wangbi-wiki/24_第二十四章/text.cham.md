@@ -1,6 +1,7 @@
 ---
 id: 24
 title: 第二十四章
+title-en: Chapter 24
 contributors:
   - ref: Laozi
     role: author
@@ -17,4 +18,3 @@ source:
 {2}跨者不行，自見者不明，自是者不彰，自伐者無功，自矜者不長。其在道也，曰餘食贅行。{/2}
 
 {3}物或惡之，故有道者不處。{/3}
-

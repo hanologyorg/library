@@ -1,6 +1,7 @@
 ---
 id: 63
 title: 第六十三章（恩始）
+title-en: Chapter 63: The Origin of Grace
 contributors:
   - ref: Laozi
     role: author
@@ -37,4 +38,3 @@ source:
 {12}是以聖人猶難之，{/12}
 
 {13}故終無難矣。{/13}
-

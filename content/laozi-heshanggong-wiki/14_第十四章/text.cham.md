@@ -1,6 +1,7 @@
 ---
 id: 14
 title: 第十四章（贊玄）
+title-en: Chapter 14: Praising the Mysterious
 contributors:
   - ref: Laozi
     role: author
@@ -41,4 +42,3 @@ source:
 {14}隨之不見其後，{/14}
 
 {15}執古之道，以御今之有，{/15}
-

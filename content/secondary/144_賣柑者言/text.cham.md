@@ -1,6 +1,7 @@
 ---
 id: 144
 title: 賣柑者言
+title-en: The Orange Seller's Words
 contributors:
   - ref: A137
     role: author
@@ -42,7 +43,7 @@ genre: prose
 
 {9} pron type:hom lang:yue [邊；bin1]
 {9} pron type:pinyin lang:cmn [biān]
-{9} meaning [用來填滿祭祀所用禮器。實：填滿。籩豆：祭祀宴饗所用禮器。竹製為籩，木製為豆。籩：]
+{9} meaning [用來填滿祭祀所用禮器。實：填滿。籩豆：祭祀宴饗所用禮器。竹製為籩，木製為豆。籩：竹製禮器]
 
 {10} meaning [通「炫」，炫耀]
 

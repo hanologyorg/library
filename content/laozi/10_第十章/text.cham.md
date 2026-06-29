@@ -1,6 +1,7 @@
 ---
 id: 10
 title: 第十章
+title-en: Chapter 10
 contributors:
   - ref: Laozi
     role: author
@@ -23,3 +24,6 @@ source:
 {5}天門開闔，能為雌乎？{/5}
 
 {6}明白四達，能無知乎？{/6}
+
+## 注釋
+

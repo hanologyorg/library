@@ -1,6 +1,7 @@
 ---
 id: 20
 title: 第二十章（食母）
+title-en: Chapter 20: Nourishing the Mother
 contributors:
   - ref: Laozi
     role: author
@@ -30,4 +31,3 @@ boshuTitle: 食母
 {7}忽呵 亓若海 朢呵 亓若无所止{/7}
 
 {8}眾人皆有以 我獨頑以悝 吾欲獨異於人 而貴食母{/8}
-

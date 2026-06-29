@@ -1,6 +1,7 @@
 ---
 id: 57
 title: 第五十七章（淳風）
+title-en: Chapter 57: Pure Influence
 contributors:
   - ref: Laozi
     role: author
@@ -37,4 +38,3 @@ source:
 {12}我無事而民自富，{/12}
 
 {13}我無欲而民自朴。{/13}
-

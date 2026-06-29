@@ -1,6 +1,7 @@
 ---
 id: 13
 title: 第十三章（厭恥）
+title-en: Chapter 13: Rejecting Shame
 contributors:
   - ref: Laozi
     role: author
@@ -35,4 +36,3 @@ source:
 {11}故貴以身為天下者，則可寄天下，{/11}
 
 {12}愛以身為天下，若可託天下。{/12}
-

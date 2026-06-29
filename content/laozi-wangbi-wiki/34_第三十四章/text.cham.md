@@ -1,6 +1,7 @@
 ---
 id: 34
 title: 第三十四章
+title-en: Chapter 34
 contributors:
   - ref: Laozi
     role: author
@@ -19,4 +20,3 @@ source:
 {3}萬物歸焉而不為主，可名為大。{/3}
 
 {4}以其終不自為大，故能成其大。{/4}
-

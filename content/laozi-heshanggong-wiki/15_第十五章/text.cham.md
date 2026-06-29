@@ -1,6 +1,7 @@
 ---
 id: 15
 title: 第十五章（顯德）
+title-en: Chapter 15: Manifesting Virtue
 contributors:
   - ref: Laozi
     role: author
@@ -41,4 +42,3 @@ source:
 {14}保此道者，不欲盈。{/14}
 
 {15}夫惟不盈，故能蔽不新成。{/15}
-

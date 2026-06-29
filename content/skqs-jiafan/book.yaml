@@ -1,6 +1,18 @@
 id: skqs-jiafan
 title: 家範
+title-en: Family Exemplars (Siku Quanshu Edition)
 subtitle: 四庫全書本
 genre: prose
+contributors:
+  - ref: A258
+    role: author
 date:
   dynasty: 宋
+layers:
+  - id: commentary
+    label: 四庫全書注釋
+    shortLabel: 注
+    contributor: C010
+    role: annotator
+    nature: shu
+    displayOrder: 1

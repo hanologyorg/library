@@ -1,18 +1,18 @@
 ---
 base: text.cham.md
-contributor: 四庫全書館臣
-role: commentator
-nature: commentary
+contributor: C010
+role: annotator
+nature: kaozheng
 ---
 
 
 
-## 注釋
+## 考證
 
-{1} meaning [臣宗楷]
+{1} commentary [臣宗楷]
 
-{2} meaning [臣宗萬]
+{2} commentary [臣宗萬]
 
-{3} meaning [臣邦綏]
+{3} commentary [臣邦綏]
 
-{4} meaning [臣宗萬]
+{4} commentary [臣宗萬]

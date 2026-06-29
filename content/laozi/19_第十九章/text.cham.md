@@ -1,6 +1,7 @@
 ---
 id: 19
 title: 第十九章
+title-en: Chapter 19
 contributors:
   - ref: Laozi
     role: author
@@ -17,3 +18,6 @@ source:
 {2}絕巧棄利，盜賊無有。此三者以為文不足，{/2}
 
 {3}故令有所屬。見素抱樸，少私寡欲。{/3}
+
+## 注釋
+

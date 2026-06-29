@@ -1,6 +1,7 @@
 ---
 id: 68
 title: 第六十八章
+title-en: Chapter 68
 contributors:
   - ref: Laozi
     role: author
@@ -21,4 +22,3 @@ source:
 {4}善用人者為之下，是謂不爭之德，是謂用人之力，{/4}
 
 {5}是謂配天古之極。{/5}
-

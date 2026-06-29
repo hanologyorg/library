@@ -1,6 +1,7 @@
 ---
 id: 29
 title: 閨怨
+title-en: A Lady's Grief
 contributors:
   - ref: A017
     role: author
@@ -11,10 +12,7 @@ genre: poetry
 ---
 
 {1}閨{/1}中少婦不知愁，春日{2}凝妝{/2}上{3}翠樓{/3}。
-
-忽見{4}陌頭{/4}楊柳色，悔{5}教{6}{/5}夫壻{8}{7}{/6}覓{/8}封侯{/7}。
-
-
+忽見{4}陌頭{/4}楊柳色，悔{5}教{/5}{6}夫壻覓封侯{/6}。
 
 ## 注釋
 
@@ -28,15 +26,8 @@ genre: poetry
 
 {5} pron type:hom lang:yue [郊；gaau1]
 
-{5} pron type:pinyin lang:cmn [jiɑ̄o]
+{5} pron type:pinyin lang:cmn [jiāo]
 
 {5} meaning [使。]
 
-{6} meaning [丈夫。]
-
-{7} meaning [
-指依靠從軍來謀取官爵。
-覓：尋找、追求。
-]
-
-{8} meaning [尋找、追求。]
+{6} meaning [丈夫。指依靠從軍來謀取官爵。覓：尋找、追求。]

@@ -1,6 +1,7 @@
 ---
 id: 76
 title: 第七十六章
+title-en: Chapter 76
 contributors:
   - ref: Laozi
     role: author
@@ -22,4 +23,3 @@ source:
 {3}強大處下，{/3}
 
 {4}柔弱處上。{/4}
-

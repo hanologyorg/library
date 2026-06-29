@@ -1,6 +1,7 @@
 ---
 id: 32
 title: 塞翁失馬
+title-en: The Old Man on the Frontier Loses His Horse
 contributors:
   - ref: A102
     role: author

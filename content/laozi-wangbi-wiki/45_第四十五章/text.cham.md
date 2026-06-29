@@ -1,6 +1,7 @@
 ---
 id: 45
 title: 第四十五章
+title-en: Chapter 45
 contributors:
   - ref: Laozi
     role: author
@@ -23,4 +24,3 @@ source:
 {5}大辯若訥，其用不差。{/5}
 
 {6}躁勝寒，靜勝熱。清靜為天下正。{/6}
-

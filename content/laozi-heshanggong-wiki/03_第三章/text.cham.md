@@ -1,6 +1,7 @@
 ---
 id: 3
 title: 第三章（安民）
+title-en: Chapter 3: Pacifying the People
 contributors:
   - ref: Laozi
     role: author
@@ -41,4 +42,3 @@ source:
 {14}為無為，{/14}
 
 {15}則無不治。{/15}
-

@@ -1,6 +1,7 @@
 ---
 id: 147
 title: 滿井遊記
+title-en: Record of an Excursion to Manjing
 contributors:
   - ref: A179
     role: author

@@ -1,6 +1,7 @@
 ---
 id: 2
 title: 第二章
+title-en: Chapter 2
 contributors:
   - ref: Laozi
     role: author
@@ -23,3 +24,6 @@ source:
 {5}萬物作而弗始也，為而弗恃也，成功而弗居也。{/5}
 
 {6}夫唯弗居，是以不去。{/6}
+
+## 注釋
+

@@ -1,6 +1,7 @@
 ---
 id: 4
 title: 第四章
+title-en: Chapter 4
 contributors:
   - ref: Laozi
     role: author
@@ -21,3 +22,6 @@ source:
 {4}湛呵！似或存。{/4}
 
 {5}吾不知誰之子，象帝之先。{/5}
+
+## 注釋
+

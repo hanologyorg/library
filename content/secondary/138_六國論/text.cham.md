@@ -1,6 +1,7 @@
 ---
 id: 138
 title: 六國論
+title-en: Discourse on the Six States
 contributors:
   - ref: A177
     role: author

@@ -1,6 +1,7 @@
 ---
 id: 41
 title: 第四十一章（聞道）
+title-en: Chapter 41: Hearing the Way
 contributors:
   - ref: Laozi
     role: author
@@ -52,4 +53,3 @@ boshuTitle: 聞道
 道殷无名。{/2}
 
 {3}夫唯道，善始且善成。{/3}
-

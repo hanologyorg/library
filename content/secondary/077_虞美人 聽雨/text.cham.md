@@ -1,6 +1,7 @@
 ---
 id: 77
 title: 虞美人 聽雨
+title-en: Yu Mei Ren: Listening to the Rain
 contributors:
   - ref: A128
     role: author

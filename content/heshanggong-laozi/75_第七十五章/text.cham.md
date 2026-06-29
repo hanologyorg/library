@@ -1,6 +1,7 @@
 ---
 id: 75
 title: 第七十五章（貪損）
+title-en: Chapter 75: Greed and Loss
 contributors:
   - ref: Laozi
     role: author

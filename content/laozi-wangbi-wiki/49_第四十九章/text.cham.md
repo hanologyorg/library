@@ -1,6 +1,7 @@
 ---
 id: 49
 title: 第四十九章
+title-en: Chapter 49
 contributors:
   - ref: Laozi
     role: author
@@ -22,4 +23,3 @@ source:
 
 {5}百姓皆注其耳目,
 聖人皆孩之。{/5}
-

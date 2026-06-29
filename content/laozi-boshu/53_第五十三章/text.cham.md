@@ -1,6 +1,7 @@
 ---
 id: 53
 title: 第五十三章（盜竽）
+title-en: Chapter 53: The Robber's Flute
 contributors:
   - ref: Laozi
     role: author
@@ -26,4 +27,3 @@ boshuTitle: 盜竽
 服文采，帶利劍，厭食而齎財有餘，
 
 是謂盜竽，非道也。{/3}
-

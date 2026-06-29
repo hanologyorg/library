@@ -1,6 +1,7 @@
 ---
 id: 16
 title: 第十六章（歸根）
+title-en: Chapter 16: Returning to the Root
 contributors:
   - ref: Laozi
     role: author
@@ -47,4 +48,3 @@ source:
 {17}道乃久。{/17}
 
 {18}沒身不殆。{/18}
-

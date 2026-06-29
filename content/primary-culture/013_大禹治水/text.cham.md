@@ -1,6 +1,7 @@
 ---
 id: 13
 title: 大禹治水
+title-en: Yu the Great Tames the Flood
 contributors:
   - ref: A102
     role: author

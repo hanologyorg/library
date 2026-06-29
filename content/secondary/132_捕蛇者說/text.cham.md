@@ -1,6 +1,7 @@
 ---
 id: 132
 title: 捕蛇者說
+title-en: The Snake Catcher's Tale
 contributors:
   - ref: A030
     role: author
@@ -24,10 +25,7 @@ genre: prose
 
 {1} meaning [即今湖南零陵]
 
-{2} meaning [
-質，體也。《易．繫辭》︰「原始要終，以為質也。」注曰︰
-「質，體也。」黑質，黑色身體
-]
+{2} meaning [質，體也。《易．繫辭》︰「原始要終，以為質也。」注曰︰ 「質，體也。」黑質，黑色身體]
 
 {3} meaning [章，花紋。白章，白色花紋]
 
@@ -53,12 +51,9 @@ genre: prose
 
 {10} pron type:hom lang:yue [聯；lyun4]
 
-{10} pron type:pinyin lang:cmn [luɑ́n]
+{10} pron type:pinyin lang:cmn [luán]
 
-{10} meaning [
-攣︰手足曲病也。；。踠︰曲腳也，足疾
-也。攣踠︰手腳捲曲，不能伸直
-]
+{10} meaning [攣︰手足曲病也。；。踠︰曲腳也，足疾也。攣踠︰手腳捲曲，不能伸直]
 
 {11} meaning [頸朣也。《說文》曰︰「瘻，腫也。」]
 
@@ -66,10 +61,7 @@ genre: prose
 
 {12} pron type:pinyin lang:cmn [lì]
 
-{12} meaning [
-惡瘡疾也。；。《禮記．月令》曰︰「仲冬行春
-令，民多疥癘。」
-]
+{12} meaning [惡瘡疾也。；。《禮記．月令》曰︰「仲冬行春令，民多疥癘。」]
 
 {13} meaning [去︰除也。治癒之意。死肌︰壞死腐爛之肌肉]
 
@@ -83,7 +75,7 @@ genre: prose
 
 {18} pron type:hom lang:yue [檔；dang3]
 
-{18} pron type:pinyin lang:cmn [dɑ̀ng]
+{18} pron type:pinyin lang:cmn [dàng]
 
 {18} meaning [抵也。]
 
@@ -115,16 +107,13 @@ genre: prose
 
 {28} meaning [管事者。指主管徵收毒蛇的官吏]
 
-{29} meaning [
-更︰更改也。若︰你也。復︰恢復也。意謂免除你捕
-蛇之力役，恢復你原來之稅項
-]
+{29} meaning [更︰更改也。若︰你也。復︰恢復也。意謂免除你捕蛇之力役，恢復你原來之稅項]
 
 {30} meaning [汪然︰眼淚盈眶貌。涕︰淚也]
 
 {31} pron type:hom lang:yue [向；hoeng3]
 
-{31} pron type:pinyin lang:cmn [xiɑ̀ng]
+{31} pron type:pinyin lang:cmn [xiàng]
 
 {31} meaning [以前。]
 
@@ -138,7 +127,7 @@ genre: prose
 
 {34} pron type:hom lang:yue [丹；daan1]
 
-{34} pron type:pinyin lang:cmn [dɑ̄n]
+{34} pron type:pinyin lang:cmn [dān]
 
 {34} meaning [竭盡。]
 
@@ -146,21 +135,15 @@ genre: prose
 
 {36} pron type:hom lang:yue [豪；hou4]
 
-{36} pron type:pinyin lang:cmn [hɑ́o]
+{36} pron type:pinyin lang:cmn [háo]
 
-{36} meaning [
-號︰呼號，哭喊。；。轉徙︰輾轉
-遷徙
-]
+{36} meaning [號︰呼號，哭喊。；。轉徙︰輾轉遷徙]
 
 {37} pron type:hom lang:yue [白；baak6]
 
 {37} pron type:pinyin lang:cmn [bó]
 
-{37} meaning [
-頓︰勞累。踣︰仆倒。；。頓踣︰因不堪勞
-累而跌倒也
-]
+{37} meaning [頓︰勞累。踣︰仆倒。；。頓踣︰因不堪勞累而跌倒也]
 
 {38} meaning [呼噓︰呼吸。毒癘︰瘴氣]
 
@@ -168,7 +151,7 @@ genre: prose
 
 {40} pron type:hom lang:yue [攮；nong5]
 
-{40} pron type:pinyin lang:cmn [nɑ̌ng]
+{40} pron type:pinyin lang:cmn [nǎng]
 
 {40} meaning [從前。]
 
@@ -178,10 +161,7 @@ genre: prose
 
 {42} pron type:pinyin lang:cmn [huī]
 
-{42} meaning [
-隳︰衝撞。；。突︰破壞。隳突︰衝撞、破
-壞
-]
+{42} meaning [隳︰衝撞。；。突︰破壞。隳突︰衝撞、破壞]
 
 {43} meaning [小心戒懼]
 
@@ -205,13 +185,7 @@ genre: prose
 
 {51} meaning [指田賦之疾苦，差吏之騷擾]
 
-{52} meaning [
-語出《禮記．檀弓下》︰「孔子過泰山側，有婦人哭於墓
-者而哀。夫子式而聽之。使子貢問之。曰︰『子之哭也，壹似重有憂
-者？』而曰︰『然。昔者吾舅死於虎，吾夫又死焉，今吾子又死焉。』
-夫子曰︰『何為不去也？』曰︰『無苛政。』夫子曰︰『小子識之，苛
-政猛於虎也。』」
-]
+{52} meaning [語出《禮記．檀弓下》︰「孔子過泰山側，有婦人哭於墓者而哀。夫子式而聽之。使子貢問之。曰︰『子之哭也，壹似重有憂者？』而曰︰『然。昔者吾舅死於虎，吾夫又死焉，今吾子又死焉。』 夫子曰︰『何為不去也？』曰︰『無苛政。』夫子曰︰『小子識之，苛政猛於虎也。』」]
 
 {53} meaning [曾經]
 

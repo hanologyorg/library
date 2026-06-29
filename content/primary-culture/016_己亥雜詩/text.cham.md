@@ -1,6 +1,7 @@
 ---
 id: 16
 title: 己亥雜詩
+title-en: Miscellaneous Poems of the Year Jihai
 contributors:
   - ref: A141
     role: author

@@ -1,6 +1,7 @@
 ---
 id: 70
 title: 第七十章（知難）
+title-en: Chapter 70: Knowing Difficulty
 contributors:
   - ref: Laozi
     role: author
@@ -23,4 +24,3 @@ source:
 {5}知我者希，則我者貴。{/5}
 
 {6}是以聖人被褐懷玉。{/6}
-

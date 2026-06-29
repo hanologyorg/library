@@ -1,6 +1,7 @@
 ---
 id: 58
 title: 尋隱者不遇
+title-en: Seeking the Recluse, Not Finding Him
 contributors:
   - ref: A031
     role: author

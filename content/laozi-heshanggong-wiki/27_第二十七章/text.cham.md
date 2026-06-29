@@ -1,6 +1,7 @@
 ---
 id: 27
 title: 第二十七章（巧用）
+title-en: Chapter 27: Skillful Use
 contributors:
   - ref: Laozi
     role: author
@@ -43,4 +44,3 @@ source:
 {15}雖智大迷，{/15}
 
 {16}是謂要妙。{/16}
-

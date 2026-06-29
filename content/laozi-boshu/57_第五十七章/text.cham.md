@@ -1,6 +1,7 @@
 ---
 id: 57
 title: 第五十七章（治邦）
+title-en: Chapter 57: Governing the State
 contributors:
   - ref: Laozi
     role: author
@@ -42,4 +43,3 @@ boshuTitle: 治邦
 我无事而民自富。
 
 我欲不欲而民自樸。{/3}
-

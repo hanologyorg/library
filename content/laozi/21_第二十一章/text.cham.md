@@ -1,6 +1,7 @@
 ---
 id: 21
 title: 第二十一章
+title-en: Chapter 21
 contributors:
   - ref: Laozi
     role: author
@@ -21,3 +22,6 @@ source:
 {4}自古及今，其名不去，以閱眾甫。{/4}
 
 {5}吾何以知眾甫之狀哉？以此。{/5}
+
+## 注釋
+

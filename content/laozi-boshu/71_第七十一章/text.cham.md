@@ -1,6 +1,7 @@
 ---
 id: 71
 title: 第七十一章（知病）
+title-en: Chapter 71: Knowing Disease
 contributors:
   - ref: Laozi
     role: author
@@ -24,4 +25,3 @@ boshuTitle: 知病
 以亓病病也，
 
 是以不病。{/2}
-

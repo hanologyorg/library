@@ -1,6 +1,7 @@
 ---
 id: 12
 title: 第十二章（為腹）
+title-en: Chapter 12: For the Belly
 contributors:
   - ref: Laozi
     role: author
@@ -30,4 +31,3 @@ boshuTitle: 為腹
 為腹不為目。
 
 故去彼取此。{/2}
-

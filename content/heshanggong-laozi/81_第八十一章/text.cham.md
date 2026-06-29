@@ -1,6 +1,7 @@
 ---
 id: 81
 title: 第八十一章（顯質）
+title-en: Chapter 81: Manifesting Simplicity
 contributors:
   - ref: Laozi
     role: author

@@ -2,3 +2,120 @@
 # ID 格式：E + 三位數字
 # 依 CHAM-spec.md §9.4
 
+E001:
+  name: 二世而亡
+  date: -207
+  description: 秦朝僅傳二世而亡。秦始皇、秦二世，前207年滅亡。
+E002:
+  name: 六王
+  date: -202
+  description: 漢初六個異姓王：韓信、彭越、英布等，先後被誅。
+E003:
+  name: 七國之亂
+  date: -154
+  description: 西漢七國之亂。景帝時吳王劉濞等七國以「清君側」為名叛亂，被周亞夫平定。
+E004:
+  name: 周朝之十亂
+  description: 周武王有亂臣十人，指十位輔佐治國的賢臣。見《論語·泰伯》。
+E005:
+  name: 殷室之兩臣
+  description: 商朝的兩位賢臣，指伊尹、傅說。
+E006:
+  name: 亂臣十人
+  description: 周武王十位輔臣。見《論語·泰伯》。
+E007:
+  name: 垓下之戰
+  date: -202
+  description: 楚漢戰爭最後決戰，項羽兵敗自刎於烏江
+E008:
+  name: 赤壁之戰
+  date: 208
+  description: 孫劉聯軍大敗曹操於赤壁，奠定三國鼎立格局
+E009:
+  name: 城濮之戰
+  date: -632
+  description: 晉文公大敗楚軍，確立霸主地位
+E010:
+  name: 長平之戰
+  date: -260
+  description: 秦將白起坑殺趙軍四十餘萬，戰國最大規模殲滅戰
+E011:
+  name: 安史之亂
+  date: 755
+  description: 唐代安祿山、史思明叛亂，歷時八年，唐朝由盛轉衰
+E012:
+  name: 黃巾之亂
+  date: 184
+  description: 東漢末年張角率領黃巾軍起義，東漢名存實亡
+E013:
+  name: 七國之亂
+  date: -154
+  description: 西漢景帝時吳王劉濞等七國以清君側為名叛亂
+E014:
+  name: 永嘉之亂
+  date: 311
+  description: 西晉末年匈奴攻陷洛陽，俘晉懷帝，西晉滅亡
+E015:
+  name: 靖康之難
+  date: 1127
+  description: 金兵攻陷汴京，擄徽欽二帝，北宋滅亡
+E016:
+  name: 侯景之亂
+  date: 548
+  description: 南朝梁將侯景叛亂，攻陷建康，梁武帝餓死
+E017:
+  name: 商鞅變法
+  date: -356
+  description: 秦孝公任用商鞅推行變法，秦國富強
+E018:
+  name: 湯武革命
+  date: -1046
+  description: 商湯伐桀、周武王伐紂，以武力推翻暴政
+E019:
+  name: 牧野之戰
+  date: -1046
+  description: 周武王大敗商紂於牧野，商亡周立
+E020:
+  name: 鹽鐵之議
+  date: -81
+  description: 漢昭帝始元六年召開鹽鐵會議，辯論鹽鐵官營政策
+E021:
+  name: 淝水之戰
+  date: 383
+  description: 東晉謝安、謝玄大敗前秦苻堅，保全江南
+E022:
+  name: 官渡之戰
+  date: 200
+  description: 曹操以少勝多大敗袁紹，統一北方
+E023:
+  name: 楚漢相爭
+  date: -206
+  description: 劉邦與項羽爭奪天下，歷時四年，項羽敗亡
+E024:
+  name: 秦滅六國
+  date: -221
+  description: 秦始皇先後滅韓、趙、魏、楚、燕、齊，統一中國
+E025:
+  name: 文景之治
+  date: -180
+  description: 西漢文帝、景帝時期政治清明，經濟繁榮
+E026:
+  name: 貞觀之治
+  date: 627
+  description: 唐太宗貞觀年間政治清明，國力強盛
+E027:
+  name: 開元之治
+  date: 713
+  description: 唐玄宗開元年間唐朝達到極盛
+E028:
+  name: 崖山海戰
+  date: 1279
+  description: 元軍滅南宋，陸秀夫負幼帝投海，宋朝滅亡
+E029:
+  name: 土木之變
+  date: 1449
+  description: 明英宗親征瓦剌被俘，明朝由盛轉衰
+E030:
+  name: 盤庚遷殷
+  date: -1300
+  description: 商王盤庚遷都至殷，商朝復興

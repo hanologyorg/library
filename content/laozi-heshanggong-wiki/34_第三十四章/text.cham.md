@@ -1,6 +1,7 @@
 ---
 id: 34
 title: 第三十四章（任成）
+title-en: Chapter 34: Trusting Completion
 contributors:
   - ref: Laozi
     role: author
@@ -33,4 +34,3 @@ source:
 {10}是以聖人終不為大，{/10}
 
 {11}故能成其大。{/11}
-

@@ -1,6 +1,7 @@
 ---
 id: 28
 title: 登樓
+title-en: Ascending the Tower
 contributors:
   - ref: A020
     role: author
@@ -28,7 +29,4 @@ genre: poetry
 
 {5} meaning [三國時期蜀漢的後主劉禪]
 
-{6} meaning [
-一作《梁父吟》。據《三國志‧蜀志》，諸葛亮在隆中躬耕時，好為
-《梁父吟》
-]
+{6} meaning [一作《梁父吟》。據《三國志‧蜀志》，諸葛亮在隆中躬耕時，好為 《梁父吟》]

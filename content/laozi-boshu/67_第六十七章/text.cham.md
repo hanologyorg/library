@@ -1,6 +1,7 @@
 ---
 id: 67
 title: 第六十七章（三寶）
+title-en: Chapter 67: Three Treasures
 contributors:
   - ref: Laozi
     role: author
@@ -48,4 +49,3 @@ boshuTitle: 三寶
 {5}夫茲，以戰則勝，以守則固。
 
 天將建之，如以茲垣之。{/5}
-

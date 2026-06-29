@@ -1,0 +1,16 @@
+---
+id: skqs-sanlue
+title: 黃石公三畧
+title-en: Three Strategies of Huang Shigong (Siku Quanshu Edition)
+subtitle: 四庫全書本
+genre: prose
+date:
+  dynasty: 漢
+layers:
+  - id: commentary
+    label: 四庫全書注釋
+    shortLabel: 注
+    contributor: C010
+    role: annotator
+    nature: shu
+    displayOrder: 1

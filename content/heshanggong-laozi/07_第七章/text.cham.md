@@ -1,6 +1,7 @@
 ---
 id: 7
 title: 第七章（韜光）
+title-en: Chapter 7: Concealing the Light
 contributors:
   - ref: Laozi
     role: author

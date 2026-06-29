@@ -1,6 +1,7 @@
 ---
 id: 64
 title: 第六十四章（守微）
+title-en: Chapter 64: Guarding the Subtle
 contributors:
   - ref: Laozi
     role: author

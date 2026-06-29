@@ -1,6 +1,7 @@
 ---
 id: 4
 title: 十五從軍征
+title-en: Enlisted at Fifteen
 contributors:
   - ref: A002
     role: author
@@ -10,7 +11,7 @@ date:
 genre: poetry
 ---
 
-十五{1}從{/1}軍征，八十{2}始得{/2}歸。{3}道逢{4}{/3}鄉里{/4}人，家中有{5}阿誰{/5}？
+十五{1}從{/1}軍征，八十{2}始得{/2}歸。{3}道逢{/3}{4}鄉里{/4}人，家中有{5}阿誰{/5}？
 
 遙望是{6}君{/6}家，松柏{7}{8}冢{/8}纍纍{/7}。兔從{9}狗竇{/9}入，{10}雉{/10}從梁上飛。
 
@@ -38,7 +39,7 @@ genre: poetry
 
 {7} pron type:hom lang:yue [寵；cung2]
 
-{7} pron type:pinyin lang:cmn [zhǒnɡ]
+{7} pron type:pinyin lang:cmn [zhǒng]
 
 {7} meaning [丘墳一個連一個。冢：通「塚」，墳墓。]
 

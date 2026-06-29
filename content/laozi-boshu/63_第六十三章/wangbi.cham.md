@@ -1,9 +1,8 @@
 ---
-type: secondary
 base: text.cham.md
 contributor: A201
-role: commentator
-nature: commentary
+role: annotator
+nature: zhu
 ---
 
 ## 注釋
@@ -12,5 +11,3 @@ nature: commentary
 {2} commentary [小怨則不足以報，大怨則天下之所欲誅，順天下之所同者，德也。]
 
 {6} commentary [以聖人之才猶尚難於細易，況非聖人之才而欲忽於此乎，故曰，猶難之也。]
-
-{6} commentary []

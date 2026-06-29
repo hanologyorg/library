@@ -1,15 +1,19 @@
 ---
 id: 12
 title: 篇第十·務農
+title-en: Part Ten: Promoting Agriculture
 contributors:
-  - ref: C003
-    role: author
+- ref: C003
+  role: author
 date:
   dynasty: 唐
 genre: prose
 source:
   textRef: difan
   relation: section
+hierarchy:
+  chapter: 務農
+  chapterNumber: 10
 ---
 闢土殖榖，曰：「農」。天生聖人，為天下主，以務農立國，以足食為政。凡一毫便於農者，必極力行之也。
 
@@ -39,7 +43,7 @@ source:
 
 ## 注釋
 
-{1} allusion source:詩經 [詩][《詩經》，中國最早的詩歌總集。此處引《小雅·甫田》等篇。]
+{1} allusion source:shijing [詩][《詩經》，中國最早的詩歌總集。此處引《小雅·甫田》等篇。]
 
 {2} date dynasty:周 circa:true [周][周朝，以農業立國。]
 
@@ -47,8 +51,8 @@ source:
 
 {4} date dynasty:漢 circa:true [漢][漢朝，恢復重農政策。文帝、景帝時推行休養生息。]
 
-{5} person [太宗][唐太宗李世民，推行均田制、租庸調法，重視農業。]
+{5} person ref:C003 [太宗][唐太宗李世民，推行均田制、租庸調法，重視農業。]
 
-{6} allusion source:管子 [倉廩實則知禮節，衣食足則誌廉恥][語出《管子·牧民》。謂物質豐足是禮義的基礎。]
+{6} allusion source:guanzi [倉廩實則知禮節，衣食足則誌廉恥][語出《管子·牧民》。謂物質豐足是禮義的基礎。]
 
-{7} place [東郊][古代帝王在國都東郊舉行躬耕典禮，以示重農。]
+{7} place ref:P016 [東郊][古代帝王在國都東郊舉行躬耕典禮，以示重農。]

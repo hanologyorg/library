@@ -1,0 +1,56 @@
+{
+  "顔師古曰": {
+    "file": "yanshigu",
+    "contributor": "C040",
+    "role": "annotator",
+    "nature": "gu",
+    "label": "顏師古注",
+    "shortLabel": "顏",
+    "stripPrefix": true
+  },
+  "顔曰": {
+    "file": "yanshigu",
+    "contributor": "C040",
+    "role": "annotator",
+    "nature": "gu",
+    "label": "顏師古注",
+    "shortLabel": "顏",
+    "stripPrefix": true
+  },
+  "咸曰": {
+    "file": "songxian",
+    "contributor": "C041",
+    "role": "annotator",
+    "nature": "zhu",
+    "label": "宋咸注",
+    "shortLabel": "咸",
+    "stripPrefix": true
+  },
+  "祕曰": {
+    "file": "wumi",
+    "contributor": "C042",
+    "role": "annotator",
+    "nature": "zhu",
+    "label": "吳祕注",
+    "shortLabel": "祕",
+    "stripPrefix": true
+  },
+  "光曰": {
+    "file": "simaguang",
+    "contributor": "A258",
+    "role": "annotator",
+    "nature": "zhu",
+    "label": "司馬光注",
+    "shortLabel": "光",
+    "stripPrefix": true
+  },
+  "宗元曰": {
+    "file": "liuzongyuan",
+    "contributor": "C043",
+    "role": "annotator",
+    "nature": "zhu",
+    "label": "柳宗元注",
+    "shortLabel": "柳",
+    "stripPrefix": true
+  }
+}

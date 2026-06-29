@@ -1,6 +1,7 @@
 ---
 id: 67
 title: 第六十七章（三寶）
+title-en: Chapter 67: Three Treasures
 contributors:
   - ref: Laozi
     role: author

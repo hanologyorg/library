@@ -1,6 +1,7 @@
 ---
 id: 55
 title: 蝶戀花（庭院深深深幾許）
+title-en: Die Lian Hua (How Deep the Courtyard)
 contributors:
   - ref: A038
     role: author
@@ -20,22 +21,16 @@ genre: poetry
 
 {2} meaning [一重又一重]
 
-{3} meaning [
-玉製的馬銜。雕鞍：雕有紋飾的馬鞍。這都是以局部代整體，指
-馬，同時也是指騎馬的人
-]
+{3} meaning [玉製的馬銜。雕鞍：雕有紋飾的馬鞍。這都是以局部代整體，指馬，同時也是指騎馬的人]
 
 {4} meaning [指歌館妓樓]
 
-{5} meaning [
-本是漢代長安的一條街名，因唐代許堯佐寫了《章臺柳傳》，裏
-面記述了妓女柳氏的故事，因此，後人就以之作為歌館妓樓之稱
-]
+{5} meaning [本是漢代長安的一條街名，因唐代許堯佐寫了《章臺柳傳》，裏面記述了妓女柳氏的故事，因此，後人就以之作為歌館妓樓之稱]
 
 {6} pron type:hom lang:yue [諻之去聲；waang6]
 
 {6} pron type:pinyin lang:cmn [hèng]
 
-{6} meaning [雨勢猛烈。橫：]
+{6} meaning [雨勢猛烈。橫：猛烈、肆虐]
 
 {7} meaning [落花]

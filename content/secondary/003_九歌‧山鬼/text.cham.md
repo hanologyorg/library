@@ -1,6 +1,7 @@
 ---
 id: 3
 title: 九歌‧山鬼
+title-en: The Mountain Spirit, from the Nine Songs
 contributors:
   - ref: A101
     role: author
@@ -48,37 +49,25 @@ genre: poetry
 
 {3} pron type:pinyin lang:cmn [bì]
 
-{3} meaning [
-通「披」。 薜荔：蔓生香草，以之做成衣裳，故稱披薜荔。
-薜：；。帶：用作動詞，繫着的意思。女羅，即女
-蘿，又名兔絲、松蘿，蔓生植物
-]
+{3} meaning [通「披」。 薜荔：蔓生香草，以之做成衣裳，故稱披薜荔。 薜：；。帶：用作動詞，繫着的意思。女羅，即女蘿，又名兔絲、松蘿，蔓生植物]
 
 {4} pron type:hom lang:yue [弟；dai6]
 
 {4} pron type:pinyin lang:cmn [dì]
 
-{4} meaning [
-含情微微斜視的眼神。睇：；。宜笑：笑得
-美，故宜於笑
-]
+{4} meaning [含情微微斜視的眼神。睇：；。宜笑：笑得美，故宜於笑]
 
-{5} pron type:pinyin lang:cmn [yɑ̌otiɑ̌o]
+{5} pron type:hom lang:yue [妖；jiu2tiu5]
+{5} pron type:hom lang:yue [秒；miu5tiu5]
+{5} pron type:pinyin lang:cmn [yǎotiǎo]
 
-{5} meaning [
-思慕對象，即下文所提的「公子」。予：山鬼自稱，與下文「余」、
-「我」同。善：美好品行。窈窕：美好樣子；○粵[妖，條之陽上聲]，
-[jiu2tiu5]；亦讀作[秒，條之陽上聲]，[miu5tiu5]
-]
+{5} meaning [思慕對象，即下文所提的「公子」。予：山鬼自稱，與下文「余」、 「我」同。善：美好品行。窈窕：美好樣子]
 
 {6} meaning [毛色紅褐的豹。文狸：毛色有花紋野貓]
 
 {7} meaning [香木。桂旗：桂樹枝做的旗]
 
-{8} meaning [
-同注3。石蘭：一種蘭草，又名山蘭。杜衡：又名馬蹄草。二者皆
-香草
-]
+{8} meaning [同注3。石蘭：一種蘭草，又名山蘭。杜衡：又名馬蹄草。二者皆香草]
 
 {9} pron type:hom lang:yue [惠；wai6]
 
@@ -96,10 +85,7 @@ genre: poetry
 
 {13} pron type:pinyin lang:cmn [míng]
 
-{13} meaning [
-深遠的樣子。冥冥：黑暗，；。杳冥冥，
-形容天色陰暗。羌：發語詞，無義。晝晦：白天卻天色暗晦
-]
+{13} meaning [深遠的樣子。冥冥：黑暗，；。杳冥冥， 形容天色陰暗。羌：發語詞，無義。晝晦：白天卻天色暗晦]
 
 {14} pron type:hom lang:yue [預；jyu6]
 
@@ -109,25 +95,19 @@ genre: poetry
 
 {15} pron type:hom lang:yue [淡；daam6]
 
-{15} pron type:pinyin lang:cmn [dɑ̀n]
+{15} pron type:pinyin lang:cmn [dàn]
 
 {15} meaning [通修。靈脩：山鬼的情人。憺：安樂的樣子；]
 
-{16} meaning [
-年歲。晏：晚。孰：誰人。華：通花，作動詞用，誰能使我再像花
-一樣美
-]
+{16} meaning [年歲。晏：晚。孰：誰人。華：通花，作動詞用，誰能使我再像花一樣美]
 
 {17} meaning [靈芝草，一年開花三次，故名]
 
 {18} pron type:hom lang:yue [蠻；maan4]
 
-{18} pron type:pinyin lang:cmn [mɑ́n]
+{18} pron type:pinyin lang:cmn [mán]
 
-{18} meaning [
-亂石堆積的樣子。葛：蔓生植物。蔓蔓：蔓延的樣子。
-蔓：
-]
+{18} meaning [亂石堆積的樣子。葛：蔓生植物。蔓蔓：蔓延的樣子。 蔓：]
 
 {19} meaning [指所思念的情人。悵：惆悵]
 

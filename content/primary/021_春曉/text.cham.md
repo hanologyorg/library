@@ -1,6 +1,7 @@
 ---
 id: 21
 title: 春曉
+title-en: Spring Dawn
 contributors:
   - ref: A015
     role: author
@@ -26,10 +27,7 @@ genre: poetry
 
 {1} meaning [天亮了都不知道。]
 
-{2} meaning [
-鳥兒的鳴叫聲。本應說「鳥啼」，但為了與第一、四句「曉」、
-「少」押韻而倒裝。
-]
+{2} meaning [鳥兒的鳴叫聲。本應說「鳥啼」，但為了與第一、四句「曉」、 「少」押韻而倒裝。]
 
 {3} meaning [一夜裏。]
 

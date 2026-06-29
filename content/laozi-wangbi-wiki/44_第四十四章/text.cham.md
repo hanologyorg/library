@@ -1,6 +1,7 @@
 ---
 id: 44
 title: 第四十四章
+title-en: Chapter 44
 contributors:
   - ref: Laozi
     role: author
@@ -21,4 +22,3 @@ source:
 {4}是故甚愛必大費，多藏必厚亡，{/4}
 
 {5}知足不辱，知止不殆，可以長久。{/5}
-

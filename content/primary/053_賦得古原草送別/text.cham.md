@@ -1,6 +1,7 @@
 ---
 id: 53
 title: 賦得古原草送別
+title-en: Parting on the Ancient Grasslands
 contributors:
   - ref: A028
     role: author
@@ -22,10 +23,7 @@ genre: poetry
 
 ## 注釋
 
-@title meaning [
-詩體的一種，為考科舉試而寫的習作一般會加上「賦得」二字。
-古原：年代久遠的荒郊平地。
-]
+@title meaning [詩體的一種，為考科舉試而寫的習作一般會加上「賦得」二字。 古原：年代久遠的荒郊平地。]
 
 @title meaning [年代久遠的荒郊平地。]
 

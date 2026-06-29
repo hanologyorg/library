@@ -1,6 +1,7 @@
 ---
 id: 95
 title: 素梅（其五十六）
+title-en: Plain Plum Blossoms, No. 56
 contributors:
   - ref: A050
     role: author
@@ -10,7 +11,7 @@ date:
 genre: poetry
 ---
 
-冰雪林中{1}著{/1}此身，不同桃李{2}混{3}{/2}芳塵{/3}。
+冰雪林中{1}著{/1}此身，不同桃李{2}混{/2}{3}芳塵{/3}。
 
 忽然一夜清香發，{4}散{/4}作{5}乾坤{/5}萬里春。
 

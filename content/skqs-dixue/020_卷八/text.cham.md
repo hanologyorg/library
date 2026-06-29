@@ -1,9 +1,13 @@
 ---
 id: 20
 title: 卷八
+title-en: Scroll Eight
 date:
   dynasty: 宋
 genre: prose
+hierarchy:
+  volume: 8
+  type: content
 ---
 
 欽定四庫全書

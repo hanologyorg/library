@@ -1,15 +1,15 @@
 ---
 base: text.cham.md
-contributor: 四庫全書館臣
-role: commentator
-nature: commentary
+contributor: C010
+role: annotator
+nature: shu
 ---
 
 
 
 ## 注釋
 
-{1} meaning [音桓]
+{1} zhiyin [桓]
 
 {2} meaning [名訥]
 

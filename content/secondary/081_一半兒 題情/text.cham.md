@@ -1,6 +1,7 @@
 ---
 id: 81
 title: 一半兒 題情
+title-en: Yi Ban Er: On Love
 contributors:
   - ref: A131
     role: author
@@ -16,14 +17,9 @@ genre: poetry
 
 {1} pron type:hom lang:yue [環；waan4]
 
-{1} pron type:pinyin lang:cmn [huɑ́n]
+{1} pron type:pinyin lang:cmn [huán]
 
-{1} meaning [
-鬟：指婦女頭髮挽成環形的髮髻。；
-。雲鬟：指如雲團團似的髮。鬢：指近耳旁兩頰上的髮毛。
-；。霧鬢：如霧輕輕似的鬢毛。雲鬟霧鬢：形容婦
-女鬢髮蓬鬆的樣子
-]
+{1} meaning [鬟：指婦女頭髮挽成環形的髮髻。； 。雲鬟：指如雲團團似的髮。鬢：指近耳旁兩頰上的髮毛。 ；。霧鬢：如霧輕輕似的鬢毛。雲鬟霧鬢：形容婦女鬢髮蓬鬆的樣子]
 
 {2} meaning [鴉髻髮型]
 
@@ -37,12 +33,9 @@ genre: poetry
 
 {5} pron type:hom lang:yue [鋼；gong3]
 
-{5} pron type:pinyin lang:cmn [jiɑ̀ng]
+{5} pron type:pinyin lang:cmn [jiàng]
 
-{5} meaning [
-絳：紅色。；。紗：裙紗。絳紗：指紅
-色的羅裙
-]
+{5} meaning [絳：紅色。；。紗：裙紗。絳紗：指紅色的羅裙]
 
 {6} meaning [尋常]
 
